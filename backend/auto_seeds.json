@@ -117,7 +117,7 @@
     "lng": 34.79099050000001,
     "google_place_id": "ChIJ-XCY7Q9LHRURve3z-5jUy_E",
     "wolt_slug": "shawarma-street-tel-aviv",
-    "tenbis_id": null
+    "tenbis_id": 40428
   },
   {
     "id": 13,
@@ -273,7 +273,7 @@
     "lng": 34.7589979,
     "google_place_id": "ChIJ46UQbbpMHRURcy9lluSgFTU",
     "wolt_slug": "pundak-herzel",
-    "tenbis_id": null
+    "tenbis_id": 6943
   },
   {
     "id": 30,
@@ -525,7 +525,7 @@
     "lng": 35.0687014,
     "google_place_id": "ChIJiX5lTsywHRUR0cLu20O-2dQ",
     "wolt_slug": null,
-    "tenbis_id": null
+    "tenbis_id": 47207
   },
   {
     "id": 59,
@@ -752,7 +752,7 @@
     "lat": 31.8278534,
     "lng": 35.2280051,
     "google_place_id": "ChIJ0-1KTKkrAxURWCbmhAOYmeU",
-    "wolt_slug": null,
+    "wolt_slug": "shawarma-stop-beit-hanina",
     "tenbis_id": null
   },
   {
@@ -801,7 +801,7 @@
     "lng": 35.221846299999996,
     "google_place_id": "ChIJ7Rn_NR8pAxURbRhEztwBj6o",
     "wolt_slug": null,
-    "tenbis_id": null
+    "tenbis_id": 43585
   },
   {
     "id": 94,
@@ -1293,7 +1293,7 @@
     "lng": 34.8610877,
     "google_place_id": "ChIJURHWVEoVHRURLuFpYQdcVF4",
     "wolt_slug": "adana-giborei-israel",
-    "tenbis_id": null
+    "tenbis_id": 45357
   },
   {
     "id": 154,
@@ -2313,7 +2313,7 @@
     "lng": 34.9873191,
     "google_place_id": "ChIJeXN56M67HRURrpqC9peTQKI",
     "wolt_slug": "sww-rmh-h-zn-pwrd",
-    "tenbis_id": null
+    "tenbis_id": 43945
   },
   {
     "id": 366,
@@ -2373,7 +2373,7 @@
     "lng": 34.8016776,
     "google_place_id": "ChIJvZguN4BJHRUReh2w6M6yGeU",
     "wolt_slug": "tombiktlv",
-    "tenbis_id": null
+    "tenbis_id": 40272
   },
   {
     "id": 373,
@@ -2385,7 +2385,7 @@
     "lng": 34.801726599999995,
     "google_place_id": "ChIJLYWhxQRJHRUROurgLDOCi0U",
     "wolt_slug": "shawarma-9-ramat-aviv",
-    "tenbis_id": null
+    "tenbis_id": 48340
   },
   {
     "id": 374,
@@ -2421,7 +2421,7 @@
     "lng": 34.762839299999996,
     "google_place_id": "ChIJC8Ki2iVNHRURm50Ensujwvo",
     "wolt_slug": "robert-shawarma",
-    "tenbis_id": null
+    "tenbis_id": 47942
   },
   {
     "id": 377,
@@ -2433,7 +2433,7 @@
     "lng": 34.7958491,
     "google_place_id": "ChIJh_DgNQBJHRURtq4evVns_r0",
     "wolt_slug": "shawarma-asulin",
-    "tenbis_id": null
+    "tenbis_id": 47520
   },
   {
     "id": 378,
@@ -2445,7 +2445,7 @@
     "lng": 34.8394775,
     "google_place_id": "ChIJt362Xa5JHRURHqJ1YQyRRVI",
     "wolt_slug": "shawarma-eliyahu",
-    "tenbis_id": null
+    "tenbis_id": 25130
   },
   {
     "id": 379,
@@ -2613,7 +2613,7 @@
     "lng": 34.8496193,
     "google_place_id": "ChIJDyqyo0NJHRUREfeeNhxroeg",
     "wolt_slug": "shawarma-buya",
-    "tenbis_id": null
+    "tenbis_id": 43252
   },
   {
     "id": 396,
@@ -2973,7 +2973,7 @@
     "lng": 35.225791,
     "google_place_id": "ChIJNagDpa8nAxUROm-ChlBJwLk",
     "wolt_slug": "tubi-shawarma",
-    "tenbis_id": null
+    "tenbis_id": 43909
   },
   {
     "id": 428,
@@ -3201,7 +3201,7 @@
     "lng": 34.9679752,
     "google_place_id": "ChIJt1_8e_zNAhUR5RRYQWNAQIE",
     "wolt_slug": null,
-    "tenbis_id": null
+    "tenbis_id": 45706
   },
   {
     "id": 449,
@@ -3261,7 +3261,7 @@
     "lng": 34.8613705,
     "google_place_id": "ChIJp8EzJYBAHRURr8lMrq1AHuc",
     "wolt_slug": "shawarma-beit-razon-gibori-israel",
-    "tenbis_id": null
+    "tenbis_id": 4591
   },
   {
     "id": 454,

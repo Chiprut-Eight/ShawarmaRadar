@@ -1,3 +1,4 @@
+from datetime import datetime, timezone
 from .base import PoliteScraper
 import urllib.parse
 import re
@@ -125,6 +126,66 @@ def _is_incompatible_venue_name(venue_name: str, query_name: str) -> bool:
             return True
     return False
 
+def _has_hebrew(text: str) -> bool:
+    return any("\u0590" <= ch <= "\u05ff" for ch in (text or ""))
+
+
+def _translit_skeleton(text: str) -> str:
+    """Normalizes Hebrew and Latin text into a shared consonant skeleton for cross-script matching."""
+    s = _normalize_hebrew(text)
+    if not s:
+        return ""
+    he_map = {
+        "א": "", "ה": "", "ע": "", "י": "", "ו": "",
+        "ב": "b", "ג": "g", "ד": "d", "ז": "z", "ח": "h",
+        "ט": "t", "כ": "k", "ך": "k", "ל": "l", "מ": "m", "ם": "m",
+        "נ": "n", "ן": "n", "ס": "s", "פ": "p", "ף": "p",
+        "צ": "c", "ץ": "c", "ק": "k", "ר": "r", "ש": "s", "ת": "t",
+    }
+    en_map = {
+        "a": "", "e": "", "i": "", "o": "", "u": "", "y": "", "h": "",
+        "b": "b", "c": "k", "d": "d", "f": "p", "g": "g", "j": "g",
+        "k": "k", "l": "l", "m": "m", "n": "n", "p": "p", "q": "k",
+        "r": "r", "s": "s", "t": "t", "v": "b", "w": "w", "x": "ks", "z": "z",
+    }
+    s = s.replace("ch", "c").replace("sh", "s").replace("ts", "c").replace("tz", "c").replace("ph", "p").replace("th", "t")
+    out: list[str] = []
+    for ch in s:
+        if ch in he_map:
+            mapped = he_map[ch]
+        elif ch in en_map:
+            mapped = en_map[ch]
+        elif ch.isdigit():
+            mapped = ch
+        else:
+            mapped = ""
+        if mapped and (not out or out[-1] != mapped):
+            out.append(mapped)
+    return "".join(out)
+
+
+def _is_translit_match(brand_a: str, brand_b: str, dist_km: Optional[float] = None) -> bool:
+    sk_a = _translit_skeleton(brand_a)
+    sk_b = _translit_skeleton(brand_b)
+    if not sk_a or not sk_b or sk_a != sk_b:
+        return False
+    if len(sk_a) >= 3:
+        return dist_km is not None and dist_km <= 0.35
+    if len(sk_a) == 2:
+        return dist_km is not None and dist_km <= 0.12
+    return False
+
+
+def _shares_street_name(addr_a: str, addr_b: str, city: str = "") -> bool:
+    if not addr_a or not addr_b:
+        return False
+    city_words = set(re.findall(r"[א-ת]{2,}", _normalize_hebrew(city)))
+    stop = {"רחוב", "שדרות", "דרך", "כיכר", "מתחם", "קניון", "ישראל", "תל", "אביב", "יפו"} | city_words
+    words_a = {w for w in re.findall(r"[א-ת]{3,}", _normalize_hebrew(addr_a)) if w not in stop}
+    words_b = {w for w in re.findall(r"[א-ת]{3,}", _normalize_hebrew(addr_b)) if w not in stop}
+    return bool(words_a & words_b)
+
+
 def _haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     import math
     r = 6371.0
@@ -133,23 +194,54 @@ def _haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     a = math.sin(dlat / 2) ** 2 + math.cos(math.radians(lat1)) * math.cos(math.radians(lat2)) * math.sin(dlon / 2) ** 2
     return r * (2 * math.atan2(math.sqrt(a), math.sqrt(1 - a)))
 
+
+def _parse_10bis_date(raw_date: Any, raw_date_str: Any) -> Optional[datetime]:
+    """Parses 10Bis /Date(ms)/ or string timestamps to UTC datetime, returning None if invalid."""
+    if isinstance(raw_date, str):
+        m = re.search(r"/Date\((\d+)\)/", raw_date)
+        if m:
+            try:
+                return datetime.fromtimestamp(int(m.group(1)) / 1000.0, tz=timezone.utc)
+            except Exception:
+                pass
+        try:
+            dt = datetime.fromisoformat(raw_date.replace("Z", "+00:00"))
+            return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+        except Exception:
+            pass
+    if isinstance(raw_date_str, str) and raw_date_str.strip():
+        for fmt in ("%d/%m/%Y %H:%M", "%d/%m/%Y", "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
+            try:
+                return datetime.strptime(raw_date_str.strip(), fmt).replace(tzinfo=timezone.utc)
+            except Exception:
+                continue
+    return None
+
+
+def _is_shawarma_wolt_compatible(vdata: dict[str, Any]) -> bool:
+    haystack = " ".join([
+        str(vdata.get("name") or ""),
+        str(vdata.get("short_description") or ""),
+        " ".join(str(t) for t in (vdata.get("tags") or [])),
+    ]).lower()
+    return any(tok in haystack for tok in ("shawarma", "middle_eastern", "middle eastern", "grill", "meat", "kebab", "שווארמה", "גריל", "בשר", "שיפוד"))
+
+
+def _is_shawarma_10bis_compatible(item: dict[str, Any]) -> bool:
+    c_keys = " ".join(str(k) for k in (item.get("restaurantCuisineKeysList") or []))
+    c_vals = " ".join(str(v) for v in (item.get("restaurantCuisineTypes") or {}).values())
+    haystack = " ".join([str(item.get("restaurantName") or ""), c_keys, c_vals]).lower()
+    return any(tok in haystack for tok in ("shawarma", "meat", "grill", "middle", "שווארמה", "גריל", "בשר", "שיפוד", "מזרחי"))
+
+
 class WoltTracker(PoliteScraper):
     def __init__(self):
         super().__init__(base_url="https://restaurant-api.wolt.com", delay_seconds=0.35)
         self.city_venues_cache: dict[str, dict[str, dict[str, Any]]] = {}
+        self.coords_venues_cache: dict[tuple[float, float], dict[str, dict[str, Any]]] = {}
 
-    def _preload_city(self, city: str) -> dict[str, dict[str, Any]]:
-        """ Preloads and caches all restaurants for a given city from Wolt discovery """
-        if city in self.city_venues_cache:
-            return self.city_venues_cache[city]
-            
-        coords = CITY_COORDINATES.get(city)
-        if not coords:
-            return {}
-            
-        lat, lon = coords
+    def _fetch_venues_at(self, lat: float, lon: float) -> dict[str, dict[str, Any]]:
         url = f"/v1/pages/restaurants?lat={lat}&lon={lon}"
-        
         venues: dict[str, dict[str, Any]] = {}
         try:
             response = self.get(url)
@@ -182,10 +274,28 @@ class WoltTracker(PoliteScraper):
                                 "lng": v_lng
                             }
         except Exception as e:
-            print(f"Wolt preloading error for {city}: {e}")
-            
+            print(f"Wolt preloading error at ({lat}, {lon}): {e}")
+        return venues
+
+    def _preload_city(self, city: str) -> dict[str, dict[str, Any]]:
+        """ Preloads and caches all restaurants for a given city from Wolt discovery """
+        if city in self.city_venues_cache:
+            return self.city_venues_cache[city]
+
+        coords = CITY_COORDINATES.get(city)
+        if not coords:
+            self.city_venues_cache[city] = {}
+            return {}
+
+        venues = self._fetch_venues_at(coords[0], coords[1])
         self.city_venues_cache[city] = venues
         return venues
+
+    def _preload_coords(self, lat: float, lon: float) -> dict[str, dict[str, Any]]:
+        key = (round(lat, 2), round(lon, 2))
+        if key not in self.coords_venues_cache:
+            self.coords_venues_cache[key] = self._fetch_venues_at(lat, lon)
+        return self.coords_venues_cache[key]
 
     def _extract_brand_core(self, text: str) -> str:
         """
@@ -199,19 +309,31 @@ class WoltTracker(PoliteScraper):
         generic_words = [
             "שווארמה", "השווארמה", "של", "מסעדת", "וגריל", "גריל", "בשרים",
             "ועל", "האש", "על", "ושיפודים", "גחלים", "כיד", "המלך", "בעמ",
-            "כשר", "למהדרין", "shawarma", " ופלאפל", "פלאפל"
+            "כשר", "למהדרין", "shawarma", "פלאפל", "בית", "המקורי", "משלוחים"
         ]
         for gw in generic_words:
             cleaned = re.sub(rf'(?:^|\s){re.escape(gw.strip())}(?=\s|$)', ' ', cleaned)
         cleaned = re.sub(r'\s+', ' ', cleaned).strip()
         return cleaned
 
-    def get_venue_by_slug(self, slug: str, city: str) -> Optional[dict[str, Any]]:
+    def get_venue_by_slug(
+        self,
+        slug: str,
+        city: str,
+        target_lat: Optional[float] = None,
+        target_lng: Optional[float] = None,
+    ) -> Optional[dict[str, Any]]:
         """Deterministic lookup of a Wolt venue by its locked slug."""
         if not slug:
             return None
         city_venues = self._preload_city(city)
-        return city_venues.get(slug)
+        if slug in city_venues:
+            return city_venues[slug]
+        if target_lat and target_lng:
+            near_venues = self._preload_coords(float(target_lat), float(target_lng))
+            if slug in near_venues:
+                return near_venues[slug]
+        return None
 
     def search_venue(
         self,
@@ -222,13 +344,22 @@ class WoltTracker(PoliteScraper):
         target_address: str = ""
     ) -> Optional[dict[str, Any]]:
         """
-        Searches for a venue on Wolt using the discovery cache for the city,
-        combining normalized Hebrew name/brand matching with GPS/address proximity.
+        Searches for a venue on Wolt using city + coordinate-centered discovery caches,
+        combining normalized Hebrew/English brand matching with tight GPS/address proximity fallback.
         """
-        city_venues = self._preload_city(city)
-        if not city_venues:
+        merged_venues: dict[str, dict[str, Any]] = dict(self._preload_city(city))
+        if target_lat and target_lng:
+            city_coords = CITY_COORDINATES.get(city)
+            far_from_center = (
+                not city_coords
+                or _haversine_km(city_coords[0], city_coords[1], float(target_lat), float(target_lng)) > 3.5
+            )
+            if far_from_center or not merged_venues:
+                merged_venues.update(self._preload_coords(float(target_lat), float(target_lng)))
+
+        if not merged_venues:
             return None
-            
+
         query_norm = _normalize_hebrew(query)
         query_core = _normalize_hebrew(re.sub(r'\s*\([^)]*\)\s*', ' ', query))
         query_brand = self._extract_brand_core(query)
@@ -238,7 +369,7 @@ class WoltTracker(PoliteScraper):
 
         candidates: list[tuple[float, dict[str, Any]]] = []
 
-        for _, vdata in city_venues.items():
+        for _, vdata in merged_venues.items():
             v_name_raw = vdata.get("name", "")
             if _is_incompatible_venue_name(v_name_raw, query):
                 continue
@@ -246,8 +377,11 @@ class WoltTracker(PoliteScraper):
             v_brand = self._extract_brand_core(v_name_raw)
             v_addr = _normalize_hebrew(vdata.get("address", ""))
 
+            dist_km: Optional[float] = None
+            if target_lat and target_lng and vdata.get("lat") and vdata.get("lng"):
+                dist_km = _haversine_km(target_lat, target_lng, float(vdata["lat"]), float(vdata["lng"]))
+
             score = 0.0
-            # Name / brand match (strict whole-word / whole-phrase matching only)
             if query_norm == v_name or (query_core and query_core == v_name):
                 score += 100.0
             elif query_core and (_has_whole_phrase(v_name, query_core) or _has_whole_phrase(query_core, v_name)):
@@ -262,18 +396,32 @@ class WoltTracker(PoliteScraper):
                     score += 60.0
 
             if score == 0.0:
-                continue
+                if (
+                    query_brand
+                    and v_brand
+                    and (_has_hebrew(query_brand) != _has_hebrew(v_brand))
+                    and _is_translit_match(query_brand, v_brand, dist_km=dist_km)
+                    and _is_shawarma_wolt_compatible(vdata)
+                ):
+                    score = 70.0
+                elif (
+                    not _has_hebrew(query_core)
+                    and dist_km is not None
+                    and dist_km <= 0.035
+                    and _shares_street_name(target_address, str(vdata.get("address") or ""), city)
+                    and (not addr_num or _has_whole_phrase(v_addr, addr_num))
+                    and _is_shawarma_wolt_compatible(vdata)
+                ):
+                    score = 65.0
+                else:
+                    continue
 
-            # Coordinate / address proximity bonus
-            dist_km = 999.0
-            if target_lat and target_lng and vdata.get("lat") and vdata.get("lng"):
-                dist_km = _haversine_km(target_lat, target_lng, float(vdata["lat"]), float(vdata["lng"]))
+            if dist_km is not None:
                 if dist_km <= 0.15:
                     score += 50.0
                 elif dist_km <= 0.40:
                     score += 25.0
-                elif dist_km > 1.8:
-                    # Different branch or unrelated business across town
+                elif dist_km > 0.7:
                     score -= 40.0
 
             if addr_num and _has_whole_phrase(v_addr, addr_num):
@@ -288,22 +436,15 @@ class WoltTracker(PoliteScraper):
         candidates.sort(key=lambda x: x[0], reverse=True)
         return candidates[0][1]
 
+
 class TenBisTracker(PoliteScraper):
     def __init__(self):
         super().__init__(base_url="https://www.10bis.co.il", delay_seconds=0.3)
         self.city_cache: dict[str, list[dict[str, Any]]] = {}
+        self.coords_cache: dict[tuple[float, float], list[dict[str, Any]]] = {}
         self.reviews_cache: dict[int, list[dict[str, Any]]] = {}
 
-    def _preload_city(self, city: str) -> list[dict[str, Any]]:
-        if city in self.city_cache:
-            return self.city_cache[city]
-
-        coords = CITY_COORDINATES.get(city)
-        if not coords:
-            self.city_cache[city] = []
-            return []
-
-        lat, lon = coords
+    def _fetch_items_at(self, lat: float, lon: float) -> list[dict[str, Any]]:
         by_id: dict[int, dict[str, Any]] = {}
         for mode in ("pickup", "delivery"):
             try:
@@ -314,13 +455,30 @@ class TenBisTracker(PoliteScraper):
                     rlist = data.get("Data", {}).get("restaurantsList", []) or []
                     for item in rlist:
                         rid = item.get("restaurantId")
-                        if rid and rid not in by_id:
+                        if rid and int(rid) not in by_id:
                             by_id[int(rid)] = item
             except Exception as e:
-                print(f"10Bis preload error for {city} ({mode}): {e}")
+                print(f"10Bis preload error at ({lat}, {lon}) ({mode}): {e}")
+        return list(by_id.values())
 
-        self.city_cache[city] = list(by_id.values())
-        return self.city_cache[city]
+    def _preload_city(self, city: str) -> list[dict[str, Any]]:
+        if city in self.city_cache:
+            return self.city_cache[city]
+
+        coords = CITY_COORDINATES.get(city)
+        if not coords:
+            self.city_cache[city] = []
+            return []
+
+        items = self._fetch_items_at(coords[0], coords[1])
+        self.city_cache[city] = items
+        return items
+
+    def _preload_coords(self, lat: float, lon: float) -> list[dict[str, Any]]:
+        key = (round(lat, 2), round(lon, 2))
+        if key not in self.coords_cache:
+            self.coords_cache[key] = self._fetch_items_at(lat, lon)
+        return self.coords_cache[key]
 
     def _extract_brand_core(self, text: str) -> str:
         cleaned = text.lower().strip()
@@ -330,7 +488,7 @@ class TenBisTracker(PoliteScraper):
         generic_words = [
             "שווארמה", "השווארמה", "של", "מסעדת", "וגריל", "גריל", "בשרים",
             "ועל", "האש", "על", "ושיפודים", "גחלים", "כיד", "המלך", "בעמ",
-            "כשר", "למהדרין", "shawarma", "פלאפל"
+            "כשר", "למהדרין", "shawarma", "פלאפל", "בית", "המקורי", "משלוחים"
         ]
         for gw in generic_words:
             cleaned = re.sub(rf'(?:^|\s){re.escape(gw.strip())}(?=\s|$)', ' ', cleaned)
@@ -339,7 +497,8 @@ class TenBisTracker(PoliteScraper):
 
     def fetch_reviews(self, restaurant_id: int) -> list[dict[str, Any]]:
         """
-        Fetches verified customer reviews for a 10Bis restaurantId via GetRestaurantReviews.
+        Fetches verified customer reviews (with parsed dates and normalized 1-5 star ranks)
+        for a 10Bis restaurantId via GetRestaurantReviews.
         """
         if not restaurant_id:
             return []
@@ -354,11 +513,16 @@ class TenBisTracker(PoliteScraper):
                 raw_list = data.get("Data", {}).get("reviewsList", []) or []
                 for rv in raw_list[:20]:
                     txt = (rv.get("reviewText") or "").strip()
-                    rank = rv.get("reviewRank")
-                    if txt or rank:
+                    raw_rank = rv.get("reviewRank")
+                    norm_rank: Optional[float] = None
+                    if raw_rank is not None and float(raw_rank) > 0:
+                        norm_rank = round(min(5.0, max(1.0, float(raw_rank) / 2.0)), 2)
+                    pub_dt = _parse_10bis_date(rv.get("reviewDate"), rv.get("reviewDateString"))
+                    if txt or norm_rank is not None:
                         reviews.append({
                             "text": txt,
-                            "rank": float(rank) if rank is not None else None,
+                            "rank": norm_rank,
+                            "published_at": pub_dt,
                             "source": "10bis"
                         })
         except Exception:
@@ -367,14 +531,23 @@ class TenBisTracker(PoliteScraper):
         self.reviews_cache[restaurant_id] = reviews
         return reviews
 
-    def get_restaurant_by_id(self, restaurant_id: int, city: str) -> Optional[dict[str, Any]]:
+    def get_restaurant_by_id(
+        self,
+        restaurant_id: int,
+        city: str,
+        target_lat: Optional[float] = None,
+        target_lng: Optional[float] = None,
+    ) -> Optional[dict[str, Any]]:
         """Deterministic lookup of a 10Bis restaurant by its locked restaurantId."""
         if not restaurant_id:
             return None
-        city_items = self._preload_city(city)
-        for item in city_items:
+        for item in self._preload_city(city):
             if int(item.get("restaurantId") or 0) == restaurant_id:
                 return self._format_10bis_item(item)
+        if target_lat and target_lng:
+            for item in self._preload_coords(float(target_lat), float(target_lng)):
+                if int(item.get("restaurantId") or 0) == restaurant_id:
+                    return self._format_10bis_item(item)
         return None
 
     def _format_10bis_item(self, best: dict[str, Any]) -> dict[str, Any]:
@@ -408,12 +581,26 @@ class TenBisTracker(PoliteScraper):
     ) -> Optional[dict[str, Any]]:
         """
         Searches for a restaurant on 10Bis using coordinate-based SearchRestaurants discovery,
-        matching by brand name and GPS/address proximity.
+        matching by localized brand names and tight GPS/address proximity.
         """
         if not restaurant_name:
             return None
 
-        city_items = self._preload_city(city)
+        by_id: dict[int, dict[str, Any]] = {
+            int(it["restaurantId"]): it for it in self._preload_city(city) if it.get("restaurantId")
+        }
+        if target_lat and target_lng:
+            city_coords = CITY_COORDINATES.get(city)
+            far_from_center = (
+                not city_coords
+                or _haversine_km(city_coords[0], city_coords[1], float(target_lat), float(target_lng)) > 3.5
+            )
+            if far_from_center or not by_id:
+                for it in self._preload_coords(float(target_lat), float(target_lng)):
+                    if it.get("restaurantId") and int(it["restaurantId"]) not in by_id:
+                        by_id[int(it["restaurantId"])] = it
+
+        city_items = list(by_id.values())
         if not city_items:
             return None
 
@@ -430,36 +617,67 @@ class TenBisTracker(PoliteScraper):
             r_name_raw = (item.get("restaurantName") or "").strip()
             if not r_name_raw or _is_incompatible_venue_name(r_name_raw, restaurant_name):
                 continue
-            r_name = _normalize_hebrew(r_name_raw)
-            r_brand = self._extract_brand_core(r_name_raw)
+
+            loc_names = item.get("localizationNames") or {}
+            alias_names = [r_name_raw]
+            if isinstance(loc_names, dict):
+                for ln in loc_names.values():
+                    if ln and str(ln).strip() not in alias_names:
+                        alias_names.append(str(ln).strip())
+
             r_addr = _normalize_hebrew(item.get("restaurantAddress") or "")
-
-            score = 0.0
-            if query_norm == r_name or (query_core and query_core == r_name):
-                score += 100.0
-            elif query_core and (_has_whole_phrase(r_name, query_core) or _has_whole_phrase(query_core, r_name)):
-                score += 80.0
-            elif query_brand and len(query_brand) >= 2 and r_brand:
-                if query_brand == r_brand:
-                    score += 75.0
-                elif len(query_brand) >= 3 and (
-                    _has_whole_phrase(r_brand, query_brand)
-                    or (len(r_brand) >= 3 and _has_whole_phrase(query_brand, r_brand))
-                ):
-                    score += 60.0
-
-            if score == 0.0:
-                continue
-
             item_lat = item.get("latitude")
             item_lng = item.get("longitude")
+            dist_km: Optional[float] = None
             if target_lat and target_lng and item_lat and item_lng:
                 dist_km = _haversine_km(target_lat, target_lng, float(item_lat), float(item_lng))
+
+            score = 0.0
+            for alias in alias_names:
+                r_name = _normalize_hebrew(alias)
+                r_brand = self._extract_brand_core(alias)
+                alias_score = 0.0
+                if query_norm == r_name or (query_core and query_core == r_name):
+                    alias_score = 100.0
+                elif query_core and (_has_whole_phrase(r_name, query_core) or _has_whole_phrase(query_core, r_name)):
+                    alias_score = 80.0
+                elif query_brand and len(query_brand) >= 2 and r_brand:
+                    if query_brand == r_brand:
+                        alias_score = 75.0
+                    elif len(query_brand) >= 3 and (
+                        _has_whole_phrase(r_brand, query_brand)
+                        or (len(r_brand) >= 3 and _has_whole_phrase(query_brand, r_brand))
+                    ):
+                        alias_score = 60.0
+                if alias_score > score:
+                    score = alias_score
+
+            if score == 0.0:
+                if query_brand and _is_shawarma_10bis_compatible(item) and any(
+                    (_has_hebrew(query_brand) != _has_hebrew(self._extract_brand_core(al)))
+                    and _is_translit_match(query_brand, self._extract_brand_core(al), dist_km=dist_km)
+                    for al in alias_names
+                    if self._extract_brand_core(al)
+                ):
+                    score = 70.0
+                elif (
+                    not _has_hebrew(query_core)
+                    and dist_km is not None
+                    and dist_km <= 0.035
+                    and _shares_street_name(target_address, str(item.get("restaurantAddress") or ""), city)
+                    and (not addr_num or _has_whole_phrase(r_addr, addr_num))
+                    and _is_shawarma_10bis_compatible(item)
+                ):
+                    score = 65.0
+                else:
+                    continue
+
+            if dist_km is not None:
                 if dist_km <= 0.15:
                     score += 50.0
                 elif dist_km <= 0.40:
                     score += 25.0
-                elif dist_km > 1.8:
+                elif dist_km > 0.7:
                     score -= 40.0
 
             if addr_num and _has_whole_phrase(r_addr, addr_num):
@@ -472,24 +690,4 @@ class TenBisTracker(PoliteScraper):
             return None
 
         candidates.sort(key=lambda x: x[0], reverse=True)
-        best = candidates[0][1]
-
-        raw_dec = best.get("reviewsRankDecimal")
-        raw_int = best.get("reviewsRank")
-        rating_val = 0.0
-        if raw_dec and float(raw_dec) > 0:
-            rating_val = float(raw_dec)
-            if rating_val > 5.0:
-                rating_val = rating_val / 2.0
-        elif raw_int and float(raw_int) > 0:
-            rating_val = float(raw_int)
-            if rating_val > 5.0:
-                rating_val = rating_val / 2.0
-
-        return {
-            "restaurantId": int(best.get("restaurantId") or 0),
-            "name": best.get("restaurantName"),
-            "rating": round(min(5.0, max(1.0, rating_val)), 2) if rating_val > 0 else 0.0,
-            "numOfReviews": int(best.get("numOfReviews") or 0),
-            "address": best.get("restaurantAddress")
-        }
+        return self._format_10bis_item(candidates[0][1])
