@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import './Home.css';
-import { Crown, Flame, Navigation } from 'lucide-react';
+import { Crown, Flame, LocateFixed, Navigation } from 'lucide-react';
 import { getNationalRankings, getBundledNationalRankings, type Restaurant } from '../services/firebase';
 import NavigationModal from '../components/NavigationModal';
 
@@ -87,6 +87,18 @@ const Home: React.FC = () => {
           </div>
         )}
       </div>
+
+      {/* Near Me Quick Action Card */}
+      <Link to="/near-me" className="nearme-promo-card">
+        <div className="nearme-promo-content">
+          <h3 className="nearme-promo-title">
+            <LocateFixed size={19} className="nearme-promo-title-icon" />
+            <span>{t('home_nearme_title')}</span>
+          </h3>
+          <p className="nearme-promo-desc">{t('home_nearme_desc')}</p>
+        </div>
+        <span className="nearme-promo-cta">{t('home_nearme_cta')}</span>
+      </Link>
 
       {/* Gamification Promo Card */}
       <Link to="/play" className="game-promo-card">

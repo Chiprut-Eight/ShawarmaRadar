@@ -88,6 +88,9 @@ const resources = {
       "banner_cta": "דרגו אותנו והוסיפו ביקורת",
 
       "nav_near_me": "📍 קרוב אלי",
+      "home_nearme_title": "קרוב אלי — שווארמה מומלצת סביבך",
+      "home_nearme_desc": "מצא את 10 השווארמיות הטובות ביותר לפי מיקום GPS או בחירת עיר",
+      "home_nearme_cta": "אתר קרוב אלי",
       "near_me_title": "10 השווארמיות הטובות ביותר קרוב אליך",
       "near_me_city_title": "השווארמיות המובילות ב-",
       "near_me_subtitle": "מבוסס על מיקומך הנוכחי, ציון המכ\"ם והדירוג בטבלה הארצית",
@@ -271,6 +274,9 @@ const resources = {
       "banner_cta": "Rate us and add a review",
 
       "nav_near_me": "📍 Near Me",
+      "home_nearme_title": "Near Me — Top Shawarma Around You",
+      "home_nearme_desc": "Find the 10 best shawarma spots by GPS location or city",
+      "home_nearme_cta": "Find Nearby",
       "near_me_title": "Top 10 Shawarmas Near You",
       "near_me_city_title": "Top Shawarmas in ",
       "near_me_subtitle": "Based on your location, radar score, and national table ranking",

@@ -121,15 +121,15 @@
   },
   {
     "id": 13,
-    "name": "טורק לחמג'ון ושווארמה",
-    "query": "טורק לחמג'ון ושווארמה תל אביב",
+    "name": "טורק לחמג'ון (נחלת בנימין)",
+    "query": "טורק לחמג'ון (נחלת בנימין) תל אביב",
     "city": "תל אביב",
-    "address": "יגאל אלון 94",
+    "address": "נחלת בנימין 77",
     "lat": 32.0618913,
     "lng": 34.772377399999996,
     "google_place_id": "ChIJ87mRDp1MHRURw9D2LPLGRCE",
     "wolt_slug": "turk-lahmajoun",
-    "tenbis_id": null
+    "tenbis_id": 2752
   },
   {
     "id": 14,
@@ -3634,5 +3634,17 @@
     "google_place_id": "ChIJzappLU-vHRURWxWU8oh8iiA",
     "wolt_slug": null,
     "tenbis_id": null
+  },
+  {
+    "id": 487,
+    "name": "טורק לחמג'ון (יגאל אלון)",
+    "query": "טורק לחמג'ון (יגאל אלון) תל אביב",
+    "city": "תל אביב",
+    "address": "יגאל אלון 94",
+    "lat": 32.0684774,
+    "lng": 34.794143399999996,
+    "google_place_id": "ChIJaTciRwBLHRURGtvgb_uHbg4",
+    "wolt_slug": null,
+    "tenbis_id": 47625
   }
 ]

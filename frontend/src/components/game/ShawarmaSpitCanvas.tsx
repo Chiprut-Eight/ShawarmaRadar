@@ -148,7 +148,7 @@ const ShawarmaSpitCanvas: React.FC<ShawarmaSpitCanvasProps> = ({
     const resize = () => {
       if (!container || !canvas) return;
       width = Math.max(220, container.clientWidth);
-      height = Math.max(280, container.clientHeight);
+      height = Math.max(185, container.clientHeight);
       dpr = Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.round(width * dpr);
       canvas.height = Math.round(height * dpr);
