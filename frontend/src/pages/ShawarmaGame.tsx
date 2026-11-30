@@ -415,23 +415,25 @@ const ShawarmaGame: React.FC = () => {
               <span>{t('game_start_btn')}</span>
             </button>
 
-            <button
-              type="button"
-              className={`intro-sound-btn ${isMuted ? 'is-muted' : ''}`}
-              onClick={toggleMute}
-            >
-              {isMuted ? <Volume2 size={16} /> : <VolumeX size={16} />}
-              <span>{isMuted ? t('game_unmute_sound_btn') : t('game_mute_sound_btn')}</span>
-            </button>
+            <div className="intro-footer-actions">
+              <button
+                type="button"
+                className={`intro-sound-btn ${isMuted ? 'is-muted' : ''}`}
+                onClick={toggleMute}
+              >
+                {isMuted ? <Volume2 size={16} /> : <VolumeX size={16} />}
+                <span>{isMuted ? t('game_unmute_sound_btn') : t('game_mute_sound_btn')}</span>
+              </button>
 
-            <button
-              type="button"
-              className="game-home-link-btn"
-              onClick={() => navigate('/')}
-            >
-              <HomeIcon size={15} />
-              <span>{t('game_go_radar_home_btn')}</span>
-            </button>
+              <button
+                type="button"
+                className="game-home-link-btn"
+                onClick={() => navigate('/')}
+              >
+                <HomeIcon size={15} />
+                <span>{t('game_go_radar_home_btn')}</span>
+              </button>
+            </div>
           </form>
         </section>
       )}
@@ -648,31 +650,35 @@ const ShawarmaGame: React.FC = () => {
               )}
             </div>
 
-            <h1 className="results-rank-title">
-              {isHe ? evaluation.rank.titleHe : evaluation.rank.titleEn}
-            </h1>
-            <p className="results-rank-subtitle">
-              {isHe ? evaluation.rank.subtitleHe : evaluation.rank.subtitleEn}
-            </p>
+            <div className="results-hero-main">
+              <div className="results-rank-copy">
+                <h1 className="results-rank-title">
+                  {isHe ? evaluation.rank.titleHe : evaluation.rank.titleEn}
+                </h1>
+                <p className="results-rank-subtitle">
+                  {isHe ? evaluation.rank.subtitleHe : evaluation.rank.subtitleEn}
+                </p>
+              </div>
 
-            {/* Circular Overall Accuracy Ring */}
-            <div className="results-score-ring-wrap">
-              <svg className="results-score-ring" viewBox="0 0 120 120">
-                <circle className="ring-track" cx="60" cy="60" r="50" />
-                <circle
-                  className="ring-progress"
-                  cx="60"
-                  cy="60"
-                  r="50"
-                  style={{
-                    stroke: evaluation.rank.accentColor,
-                    strokeDashoffset: `${314.16 * (1 - evaluation.overallAccuracy / 100)}`,
-                  }}
-                />
-              </svg>
-              <div className="results-score-center">
-                <span className="results-score-num">{evaluation.overallAccuracy}%</span>
-                <span className="results-score-label">{t('game_overall_accuracy')}</span>
+              {/* Circular Overall Accuracy Ring */}
+              <div className="results-score-ring-wrap">
+                <svg className="results-score-ring" viewBox="0 0 120 120">
+                  <circle className="ring-track" cx="60" cy="60" r="50" />
+                  <circle
+                    className="ring-progress"
+                    cx="60"
+                    cy="60"
+                    r="50"
+                    style={{
+                      stroke: evaluation.rank.accentColor,
+                      strokeDashoffset: `${314.16 * (1 - evaluation.overallAccuracy / 100)}`,
+                    }}
+                  />
+                </svg>
+                <div className="results-score-center">
+                  <span className="results-score-num">{evaluation.overallAccuracy}%</span>
+                  <span className="results-score-label">{t('game_overall_accuracy')}</span>
+                </div>
               </div>
             </div>
           </div>
