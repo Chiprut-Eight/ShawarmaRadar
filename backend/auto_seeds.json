@@ -57,7 +57,7 @@
     "lng": 34.7564663,
     "google_place_id": "ChIJEfNpgspMHRUR3f_parlofls",
     "wolt_slug": "hajkahilexpress",
-    "tenbis_id": null
+    "tenbis_id": 48484
   },
   {
     "id": 8,
@@ -3644,7 +3644,7 @@
     "lat": 32.0684774,
     "lng": 34.794143399999996,
     "google_place_id": "ChIJaTciRwBLHRURGtvgb_uHbg4",
-    "wolt_slug": null,
+    "wolt_slug": "turk-lahmajoun",
     "tenbis_id": 47625
   }
 ]
