@@ -70,7 +70,7 @@ const AdBanner: React.FC<AdBannerProps> = ({ banners, rotationInterval = 5000 })
           </div>
         )}
       </a>
-      <p className="ad-banner-cta">{t('banner_cta')}</p>
+      {currentBanner.imageUrl && <p className="ad-banner-cta">{t('banner_cta')}</p>}
       {banners.length > 1 && (
         <div className="ad-banner-dots">
           {banners.map((_, idx) => (

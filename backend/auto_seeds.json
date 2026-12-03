@@ -3646,5 +3646,17 @@
     "google_place_id": "ChIJaTciRwBLHRURGtvgb_uHbg4",
     "wolt_slug": "turk-lahmajoun",
     "tenbis_id": 47625
+  },
+  {
+    "id": 488,
+    "name": "שווארמה סטקיית העיר",
+    "query": "שווארמה סטקיית העיר טירת כרמל",
+    "city": "טירת כרמל",
+    "address": "ז'בוטינסקי",
+    "lat": 32.7605909,
+    "lng": 34.9636875,
+    "google_place_id": "ChIJb2a-w7qlHRURv0kfLTrbwvk",
+    "wolt_slug": null,
+    "tenbis_id": 30015
   }
 ]

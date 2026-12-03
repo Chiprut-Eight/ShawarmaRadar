@@ -98,7 +98,7 @@
 3. **מודאל ניווט אוניברסלי וקופוני מפרסמים (`NavigationModal.tsx`)**:
    * פתיחה ישירה של **Waze** או **Google Maps** בכל מכשיר + משבצת ייעודית לקופון הטבה למפרסמים בזמן שהלקוח בוחר ניווט.
 4. **מערכת פרסום ובאנרים (`BANNER_GUIDELINES.md`, `AdBanner.tsx`)**:
-   * משבצת באנר עליונה בעמוד הראשי (כיום פעילה עם [`bon-taam-tlv.jpg`](frontend/public/banners/bon-taam-tlv.jpg) המקושר לדירוג בגוגל), משבצת תחתונה פנויה למפרסם נוסף, ובאנרים אזוריים ייעודיים ב-[`RegionalDashboard.tsx`](frontend/src/pages/RegionalDashboard.tsx).
+   * שתי משבצות בעמודים הראשיים + באנרים אזוריים ייעודיים ב-[`RegionalDashboard.tsx`](frontend/src/pages/RegionalDashboard.tsx) — כל משבצת פנויה פותחת ישירות שיחת WhatsApp לפרסום (קובץ הבאנר של `שווארמה בון טעם` שמור ב-[`bon-taam-tlv.jpg`](frontend/public/banners/bon-taam-tlv.jpg) ומושהה זמנית).
    * מסמכי התמחור והמודל העסקי מרוכזים בשורש הפרויקט (`ShawarmaRadar_Advertiser_Pricing_Proposal.docx`, `ShawarmaRadar_Business_Model_And_Pricing.docx`, `ShawarmaRadar_Internal_Revenue_Forecast.docx`).
 5. **חדר בקרה נסתר למנהל (`/admin`) ואנליטיקס חי ב-Firestore**:
    * [`AdminDashboard.tsx`](frontend/src/pages/AdminDashboard.tsx) — מוגן בקוד PIN עם חתימת `SHA-256` (נגיש דרך כתובת `/admin` או הקלדת הקוד בשורת חיפוש העסקים).
