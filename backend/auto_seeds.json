@@ -3658,5 +3658,17 @@
     "google_place_id": "ChIJb2a-w7qlHRURv0kfLTrbwvk",
     "wolt_slug": null,
     "tenbis_id": 30015
+  },
+  {
+    "id": 489,
+    "name": "שווארמה ג'ניה",
+    "query": "שווארמה ג'ניה תל אביב",
+    "city": "תל אביב",
+    "address": "שלבים 6",
+    "lat": 32.0499368,
+    "lng": 34.76455,
+    "google_place_id": "ChIJTyIhRKBMHRURhASuwBTmSk0",
+    "wolt_slug": "falafel-gina-shlabim",
+    "tenbis_id": 11775
   }
 ]
