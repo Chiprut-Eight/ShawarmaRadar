@@ -3670,5 +3670,17 @@
     "google_place_id": "ChIJTyIhRKBMHRURhASuwBTmSk0",
     "wolt_slug": "falafel-gina-shlabim",
     "tenbis_id": 11775
+  },
+  {
+    "id": 490,
+    "name": "נקש שווארמה & גריל",
+    "query": "נקש שווארמה & גריל צפת",
+    "city": "צפת",
+    "address": "דרך השוקולד 6",
+    "lat": 32.961908,
+    "lng": 35.4871518,
+    "google_place_id": "ChIJ8eoFMuojHBURsN3dgn7dg7Q",
+    "wolt_slug": "mifgash-nakash",
+    "tenbis_id": null
   }
 ]
