@@ -3682,5 +3682,29 @@
     "google_place_id": "ChIJ8eoFMuojHBURsN3dgn7dg7Q",
     "wolt_slug": "mifgash-nakash",
     "tenbis_id": null
+  },
+  {
+    "id": 491,
+    "name": "שווארמה פלאפל תנעמי",
+    "query": "שווארמה פלאפל תנעמי כפר סבא",
+    "city": "כפר סבא",
+    "address": "שדרות ששת הימים 53-55",
+    "lat": 32.1766168,
+    "lng": 34.8935058,
+    "google_place_id": "ChIJ6xXsl0c4HRURH_sYIv017c0",
+    "wolt_slug": "shawarma-tanami",
+    "tenbis_id": 42653
+  },
+  {
+    "id": 492,
+    "name": "תפארת הפלאפל והשווארמה",
+    "query": "תפארת הפלאפל והשווארמה כפר סבא",
+    "city": "כפר סבא",
+    "address": "ויצמן 147",
+    "lat": 32.17416,
+    "lng": 34.9137268,
+    "google_place_id": "ChIJ757ISrE5HRURAZc0648KHmE",
+    "wolt_slug": "tiferert-hafalafel-veashawarma",
+    "tenbis_id": null
   }
 ]
