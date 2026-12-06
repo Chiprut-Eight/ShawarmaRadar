@@ -3706,5 +3706,17 @@
     "google_place_id": "ChIJ757ISrE5HRURAZc0648KHmE",
     "wolt_slug": "tiferert-hafalafel-veashawarma",
     "tenbis_id": null
+  },
+  {
+    "id": 493,
+    "name": "ארקדש דונר",
+    "query": "ארקדש דונר רמת גן",
+    "city": "רמת גן",
+    "address": "עוזיאל 55",
+    "lat": 32.0741547,
+    "lng": 34.8232784,
+    "google_place_id": "ChIJwc9ItOxLHRURlxdjaimCjxA",
+    "wolt_slug": null,
+    "tenbis_id": null
   }
 ]
