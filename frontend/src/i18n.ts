@@ -187,7 +187,17 @@ const resources = {
       "share_drawer_story_fallback": "התמונה נשמרה והכיתוב הועתק! פתחו אינסטגרם או פייסבוק והעלו לסטורי ✨",
       "share_drawer_whatsapp_fallback": "התמונה ירדה למכשיר — צרפו אותה בחלון הוואטסאפ שנפתח!",
       "share_drawer_facebook_fallback": "התמונה ירדה והכיתוב הועתק! הדביקו בפייסבוק וצרפו את התמונה 💙",
-      "share_drawer_downloaded": "התמונה נשמרה בהצלחה למכשיר!"
+      "share_drawer_downloaded": "התמונה נשמרה בהצלחה למכשיר!",
+      "spot_share_story_btn": "תמונה לסטורי",
+      "spot_copy_link_btn": "קישור ישיר לעסק",
+      "spot_link_copied": "הקישור הועתק!",
+      "spot_story_generating": "מכין תמונה לסטורי...",
+      "spot_story_share_btn": "שתפו לסטורי / ווצאפ",
+      "spot_story_download_btn": "שמור תמונה",
+      "spot_story_back_btn": "חזרה",
+      "spot_view_full_radar": "למכ\"ם המלא של ישראל",
+      "spot_play_challenge": "שחקו באתגר",
+      "spot_radar_score_label": "ציון המכ\"ם"
     }
   },
   en: {
@@ -374,7 +384,17 @@ const resources = {
       "share_drawer_story_fallback": "Image saved and caption copied! Open Instagram or Facebook and post to Story ✨",
       "share_drawer_whatsapp_fallback": "Image saved — attach it in the WhatsApp window that opened!",
       "share_drawer_facebook_fallback": "Image saved & caption copied! Paste on Facebook and attach the photo 💙",
-      "share_drawer_downloaded": "Victory card saved to your device!"
+      "share_drawer_downloaded": "Victory card saved to your device!",
+      "spot_share_story_btn": "Story Card",
+      "spot_copy_link_btn": "Copy Direct Link",
+      "spot_link_copied": "Link Copied!",
+      "spot_story_generating": "Generating Story card...",
+      "spot_story_share_btn": "Share to Story / WhatsApp",
+      "spot_story_download_btn": "Save PNG",
+      "spot_story_back_btn": "Back",
+      "spot_view_full_radar": "View Full Radar",
+      "spot_play_challenge": "Play Challenge",
+      "spot_radar_score_label": "Radar Score"
     }
   }
 };
