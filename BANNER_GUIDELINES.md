@@ -49,8 +49,14 @@
 ## 4. התנהגות וקישור בלחיצה באתר
 
 * **יעד הלחיצה**:
-  * לחיצה על הבאנר פותחת בלשונית חדשה (`target="_blank"`) את **עמוד העסק בגוגל (Google Maps / Google Business Profile)** של המפרסם, כדי שהמשתמש יוכל לדרג את העסק, להוסיף ביקורת או לנווט אליו.
-  * מתחת לבאנר מוצג הכיתוב הקבוע: *"דרגו אותנו והוסיפו ביקורת"*.
+  * לחיצה על הבאנר פותחת בלשונית חדשה (`target="_blank"`) את **עמוד העסק בגוגל (Google Maps / Google Business Profile)** של המפרסם (מומלץ לכלול `query_place_id=<google_place_id>` לחיבור מדויק לעסק), כדי שהמשתמש יוכל לדרג את העסק, להוסיף ביקורת או לנווט אליו.
+  * מתחת לבאנר עם תמונה פעילה (`imageUrl`) מוצג הכיתוב הקבוע: *"דרגו אותנו והוסיפו ביקורת"*.
 * **מיקומי הבאנרים ב-[`frontend/src/components/Layout.tsx`](file:///c:/Dev/ShawarmaRadar/frontend/src/components/Layout.tsx)**:
-  1. **מיקום עליון (Banner 1)**: מעל חיפוש העסקים (`"האם העסק שלך ברדאר?"`).
+  1. **מיקום עליון (Banner 1)**: מעל חיפוש העסקים (`"האם העסק שלך ברדאר?"`) וכפתור הווצאפ.
   2. **מיקום תחתון (Banner 2)**: מתחת לכפתור `"שלח הודעת ווצאפ עכשיו"` (נשאר פנוי כברירת מחדל למפרסם נוסף).
+* **מיקומי באנרים אזוריים** ב-[`frontend/src/pages/RegionalDashboard.tsx`](file:///c:/Dev/ShawarmaRadar/frontend/src/pages/RegionalDashboard.tsx):
+  * באנר ייעודי לכל אזור (`north`, `center`, `south`, `sharon`, `shfela`) מתחת למלך השווארמה באותו אזור.
+* **אופציית באנר עמוד המשחק** (`/play`, [`ShawarmaGame.tsx`](file:///c:/Dev/ShawarmaRadar/frontend/src/pages/ShawarmaGame.tsx)):
+  * משבצת קומפקטית מתחת למשחק (ניתן להפעלה בתצורה קומפקטית בדומה ל-SushiRadar).
+* **משבצת קופון ניווט** ב-[`frontend/src/components/NavigationModal.tsx`](file:///c:/Dev/ShawarmaRadar/frontend/src/components/NavigationModal.tsx):
+  * הצגת הטבה בלעדית ללקוחות המנווטים לעסק ישירות מהרדאר.
