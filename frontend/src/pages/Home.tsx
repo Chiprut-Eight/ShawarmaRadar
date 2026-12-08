@@ -31,12 +31,12 @@ const Home: React.FC = () => {
   usePageSeo({
     title:
       i18n.language === 'he'
-        ? 'ShawarmaRadar - מלך השווארמה עכשיו | דירוג השווארמיות בישראל'
+        ? 'ShawarmaRadar — מכ"ם השווארמה של ישראל | הדירוג החי'
         : 'ShawarmaRadar - Top Ranked Shawarma Spots in Israel',
     description:
       i18n.language === 'he'
-        ? `מכ"ם השווארמה החי של ישראל — דירוג יומי ושקוף של השווארמיות המובילות. מקום #1 עכשיו: ${nationalKing?.name || ''} (${nationalKing ? nationalKing.bayesian_average.toFixed(1) : ''}%).`
-        : 'Live daily ranking of top shawarma spots across Israel.',
+        ? 'איפה אוכלים היום את השווארמה הכי טובה בארץ? היכנסו למכ"ם החי של ישראל — דירוג יומי ואובייקטיבי של השווארמיות המובילות לפי ביקורות אמת, אזור וקרבה אליכם.'
+        : 'Craving the best shawarma in Israel? Explore the live daily ranking of top shawarma spots by real reviews, city, region, and GPS near you.',
     path: '/',
     jsonLd: [
       buildWebsiteJsonLd(),

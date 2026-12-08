@@ -10,7 +10,7 @@ export const SHAWARMA_FAQ_HE = [
   {
     question: 'איך ShawarmaRadar מחשב ומדרג את השווארמיות הטובות בישראל?',
     answer:
-      'המכ"ם משקלל מדי יום מוניטין ארוך שנים בגוגל (40%), מדדי שביעות רצון ממשלוחים ב-Wolt (30%) וב-10Bis (15%), וניתוח סנטימנט בעברית (NLP) של ביקורות אמת אחרונות (15%), תוך כיול הוגן לשווארמיות מסורתיות שאינן עובדות עם אפליקציות משלוחים.',
+      'המכ"ם משקלל מדי יום מוניטין ארוך שנים בגוגל, מדדי שביעות רצון ממשלוחים ב-Wolt וב-10Bis, וניתוח סנטימנט בעברית (NLP) של ביקורות אמת אחרונות — תוך כיול הוגן לשווארמיות מסורתיות שאינן עובדות עם אפליקציות משלוחים.',
   },
   {
     question: 'כל כמה זמן מתעדכן דירוג השווארמה באתר?',
@@ -33,12 +33,12 @@ export const SHAWARMA_FAQ_EN = [
   {
     question: 'How does ShawarmaRadar rank the best shawarma places in Israel?',
     answer:
-      'ShawarmaRadar daily combines Bayesian Google reputation (40%), Wolt (30%) and 10Bis (15%) ratings with fair calibration for traditional non-delivery spots, plus live Hebrew NLP sentiment on recent customer reviews (15%).',
+      'ShawarmaRadar daily combines long-term Google reputation, Wolt and 10Bis delivery ratings with fair calibration for traditional non-delivery spots, and live Hebrew NLP sentiment on recent customer reviews.',
   },
   {
     question: 'How often are the shawarma rankings updated?',
     answer:
-      'Our autonomous pipeline scans and recalculates rankings every night across 300+ authentic rotating-spit shawarma spots in Israel.',
+      'Our autonomous pipeline scans and recalculates rankings every night across authentic rotating-spit shawarma spots in Israel.',
   },
   {
     question: 'How can I find recommended shawarma near me?',

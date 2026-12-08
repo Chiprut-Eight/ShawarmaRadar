@@ -7,7 +7,6 @@ import {
   Image as ImageIcon,
   Link2,
   MapPin,
-  Navigation,
   Share2,
   Ticket,
   Trophy,
@@ -309,11 +308,6 @@ const NavigationModal: React.FC<NavigationModalProps> = ({ restaurant, onClose }
             <span>{t('nav_coupon_demo_text')}</span>
           </a>
         )}
-
-        <div className="nav-modal-footer">
-          <Navigation size={13} />
-          <span>{t('nav_universal_note')}</span>
-        </div>
       </div>
     </div>
   );

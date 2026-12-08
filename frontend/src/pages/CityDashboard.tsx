@@ -46,8 +46,8 @@ const CityDashboard: React.FC = () => {
       : 'ShawarmaRadar — מלך השווארמה של ישראל',
     description: cityData
       ? isHe
-        ? `דירוג חי ויומי של ${restaurants.length} השווארמיות המובילות ב${cityName}. מקום #1 עכשיו: ${cityKing?.name || ''} (${cityKing ? cityKing.bayesian_average.toFixed(1) : ''}%). ניווט מהיר ב-Waze וב-Google Maps.`
-        : `Live daily ranking of top ${restaurants.length} shawarma spots in ${cityName}. #1 right now: ${cityKing?.name || ''}.`
+        ? `איפה אוכלים שווארמה מצוינת ב${cityName}? גלו את דירוג השווארמיות המובילות ב${cityName} — עדכון יומי חי לפי ביקורות אמת וניווט מהיר ב-Waze.`
+        : `Looking for great shawarma in ${cityName}? Discover the live daily ranking of top shawarma spots in ${cityName} with instant Waze & Google Maps navigation.`
       : 'מכ"ם השווארמה החי של ישראל.',
     path: cityData ? `/city/${citySlug}` : '/near-me',
     jsonLd: cityData
@@ -84,8 +84,8 @@ const CityDashboard: React.FC = () => {
         </h1>
         <p className="city-page-subtitle">
           {isHe
-            ? `${restaurants.length} שווארמיות מדורגות בעיר ${cityName} (${regionLabel}) לפי שקלול ביקורות אמת ודירוג המכ"ם היומי`
-            : `${restaurants.length} ranked shawarma venues in ${cityName} updated daily on ShawarmaRadar`}
+            ? `דירוג השווארמיות המובילות בעיר ${cityName} (${regionLabel}) לפי שקלול ביקורות אמת ודירוג המכ"ם היומי`
+            : `Top ranked shawarma venues in ${cityName} updated daily on ShawarmaRadar`}
         </p>
       </header>
 
@@ -190,7 +190,7 @@ const CityDashboard: React.FC = () => {
           <div className="city-nearby-links">
             {regionCities.map((c) => (
               <Link key={c.slug} to={`/city/${c.slug}`} className="city-nearby-chip">
-                {c.city} ({c.count})
+                {c.city}
               </Link>
             ))}
           </div>

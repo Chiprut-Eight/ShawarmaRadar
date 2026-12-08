@@ -181,15 +181,15 @@ function main() {
   indexedCities.sort((a, b) => b.count - a.count || b.restaurants[0].bayesian_average - a.restaurants[0].bayesian_average);
 
   const routes = [];
-  const top1 = restaurants[0];
 
   // 1. Home (/)
   routes.push({
     path: '/',
     priority: '1.0',
     changefreq: 'daily',
-    title: 'ShawarmaRadar - מלך השווארמה עכשיו | דירוג השווארמיות בישראל',
-    description: `מכ"ם השווארמה החי של ישראל — דירוג יומי ושקוף של ${restaurants.length} שווארמיות בישראל. מקום #1 עכשיו: ${top1?.name || ''} (${top1 ? Number(top1.bayesian_average).toFixed(1) : ''}%).`,
+    title: 'ShawarmaRadar — מכ"ם השווארמה של ישראל | הדירוג החי',
+    description:
+      'איפה אוכלים היום את השווארמה הכי טובה בארץ? היכנסו למכ"ם החי של ישראל — דירוג יומי ואובייקטיבי של השווארמיות המובילות לפי ביקורות אמת, אזור וקרבה אליכם.',
     jsonLd: [
       {
         '@context': 'https://schema.org',
@@ -203,7 +203,7 @@ function main() {
     ],
     bodyHtml: renderSemanticBody(
       'ShawarmaRadar — מלך השווארמה של ישראל',
-      `דירוג יומי ואובייקטיבי של ${restaurants.length} שווארמיות בישראל. מקום #1 היום: ${top1?.name || ''}.`,
+      'דירוג יומי ואובייקטיבי של השווארמיות המובילות בישראל לפי ביקורות אמת, אזור ומיקום GPS.',
       restaurants,
       indexedCities
     ),
@@ -277,13 +277,12 @@ function main() {
   // 5. All Indexed Cities (3+ venues)
   for (const c of indexedCities) {
     const p = `/city/${c.slug}`;
-    const leader = c.restaurants[0];
     routes.push({
       path: p,
       priority: '0.8',
       changefreq: 'daily',
       title: `השווארמיות המומלצות ב${c.city} | דירוג חי — ShawarmaRadar`,
-      description: `דירוג חי ויומי של ${c.count} השווארמיות המובילות ב${c.city}. מקום #1 עכשיו: ${leader.name} (${Number(leader.bayesian_average).toFixed(1)}%).`,
+      description: `איפה אוכלים שווארמה מצוינת ב${c.city}? גלו את דירוג השווארמיות המובילות ב${c.city} — עדכון יומי חי לפי ביקורות אמת וניווט מהיר ב-Waze.`,
       jsonLd: buildItemListJsonLd(
         `השווארמיות המומלצות ב${c.city}`,
         `טבלת הדירוג היומית של שווארמיות ב${c.city} לפי ShawarmaRadar`,
@@ -292,7 +291,7 @@ function main() {
       ),
       bodyHtml: renderSemanticBody(
         `השווארמיות המומלצות ב${c.city}`,
-        `${c.count} שווארמיות מדורגות בעיר ${c.city} לפי ציון המכ"ם היומי של ShawarmaRadar.`,
+        `דירוג השווארמיות המובילות בעיר ${c.city} לפי ציון המכ"ם היומי של ShawarmaRadar.`,
         c.restaurants,
         indexedCities
       ),
