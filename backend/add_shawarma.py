@@ -1,4 +1,5 @@
 import argparse
+import json
 import os
 import sys
 from datetime import datetime, timezone
@@ -145,6 +146,8 @@ def add_verified_shawarma(
             google_ratings_total=eff_g_total,
             wolt_rating=wolt_rating if wolt_rating > 0 else None,
             tenbis_rating=tenbis_rating if tenbis_rating > 0 else None,
+            opening_hours_json=json.dumps(g_data.get("opening_hours") or {}, ensure_ascii=False) if place_id else None,
+            google_meta_json=json.dumps(g_data.get("google_meta") or {}, ensure_ascii=False) if place_id else None,
             google_synced_at=datetime.now(timezone.utc) if place_id else None,
             updated_at=datetime.now(timezone.utc),
         )
@@ -162,6 +165,8 @@ def add_verified_shawarma(
         rest.lng = final_lng
         if place_id:
             rest.google_place_id = place_id
+            rest.opening_hours_json = json.dumps(g_data.get("opening_hours") or {}, ensure_ascii=False)
+            rest.google_meta_json = json.dumps(g_data.get("google_meta") or {}, ensure_ascii=False)
             rest.google_synced_at = datetime.now(timezone.utc)
         if wolt_slug:
             rest.wolt_slug = wolt_slug

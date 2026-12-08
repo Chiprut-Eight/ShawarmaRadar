@@ -12,6 +12,7 @@ import {
 } from '../utils/seo';
 import { SHAWARMA_FAQ_EN, SHAWARMA_FAQ_HE } from '../components/SeoFooterSection';
 import NavigationModal from '../components/NavigationModal';
+import OpeningHoursLine from '../components/OpeningHoursLine';
 
 const Home: React.FC = () => {
   const { t, i18n } = useTranslation();
@@ -108,6 +109,7 @@ const Home: React.FC = () => {
             ) : (
               <div className="king-radar-address">{nationalKing.city}</div>
             )}
+            <OpeningHoursLine openingHours={nationalKing.opening_hours} variant="radar" />
             <div className="king-radar-score">{nationalKing.bayesian_average.toFixed(1)}%</div>
             <div className="radar-nav-cta" style={{ zIndex: 2 }}>
               <Navigation size={14} />
@@ -160,6 +162,7 @@ const Home: React.FC = () => {
               <p className="signal-sub">
                 {place.city} {place.address && place.address !== place.city ? `• ${place.address}` : ''}
               </p>
+              <OpeningHoursLine openingHours={place.opening_hours} variant="card" />
             </div>
 
             <div className="signal-graph hide-mobile">

@@ -25,6 +25,34 @@ const firebaseConfig = {
 const app = getApps().length > 0 ? getApp() : initializeApp(firebaseConfig);
 export const db = getFirestore(app);
 
+export interface OpeningHoursPoint {
+  day: number;
+  hour: number;
+  minute: number;
+}
+
+export interface OpeningHoursPeriod {
+  open: OpeningHoursPoint;
+  close?: OpeningHoursPoint;
+}
+
+export interface OpeningHoursData {
+  periods?: OpeningHoursPeriod[];
+  weekday_text?: string[];
+}
+
+export interface GoogleMetaData {
+  phone?: string;
+  website?: string;
+  price_level?: string;
+  dine_in?: boolean;
+  takeout?: boolean;
+  delivery?: boolean;
+  outdoor_seating?: boolean;
+  wheelchair?: boolean;
+  summary?: string;
+}
+
 export interface Restaurant {
   id: number | string;
   name: string;
@@ -43,6 +71,8 @@ export interface Restaurant {
   wolt_rating?: number | null;
   tenbis_rating?: number | null;
   google_place_id?: string | null;
+  opening_hours?: OpeningHoursData;
+  google_meta?: GoogleMetaData;
 }
 
 export const ISRAEL_CITY_COORDINATES: Record<string, [number, number]> = {
