@@ -5,6 +5,7 @@ import { Globe, Map, Share2, Download, Info as InfoIcon, Activity, MessageCircle
 import AdBanner from './AdBanner';
 import NavigationModal from './NavigationModal';
 import SpotSpotlightModal from './SpotSpotlightModal';
+import SeoFooterSection from './SeoFooterSection';
 import './Layout.css';
 
 import { getAllRankedRestaurants, searchRestaurantLocal, type Restaurant } from '../services/firebase';
@@ -435,6 +436,9 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 
             {/* Banner 2 - Below Business Section */}
             <AdBanner banners={demoBanners} rotationInterval={7000} />
+
+            {/* Collapsed Cities & FAQ SEO Accordion (Hidden on /play and /admin) */}
+            {!isGameRoute && <SeoFooterSection />}
           </>
         )}
       </main>

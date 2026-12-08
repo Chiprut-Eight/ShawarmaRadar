@@ -7,11 +7,24 @@ import {
   ISRAEL_CITY_COORDINATES,
   type Restaurant
 } from '../services/firebase';
+import { usePageSeo } from '../utils/seo';
 import NavigationModal from '../components/NavigationModal';
 import './NearMe.css';
 
 const NearMe: React.FC = () => {
   const { t, i18n } = useTranslation();
+
+  usePageSeo({
+    title:
+      i18n.language === 'he'
+        ? 'שווארמה קרוב אלי | 10 השווארמיות הטובות סביבך — ShawarmaRadar'
+        : 'Shawarma Near Me | Top 10 Shawarma Spots Around You — ShawarmaRadar',
+    description:
+      i18n.language === 'he'
+        ? 'מצאו את 10 השווארמיות המומלצות ביותר קרוב אליכם לפי מיקום GPS או בחירת עיר, עם ניווט ישיר ל-Waze ו-Google Maps.'
+        : 'Find the top 10 shawarma spots near your GPS location or city with Waze & Google Maps navigation.',
+    path: '/near-me',
+  });
 
   const [gpsCoords, setGpsCoords] = useState<[number, number] | null>(null);
   const [selectedCity, setSelectedCity] = useState<string>('');

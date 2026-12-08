@@ -1,9 +1,16 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import './Home.css';
 import { Crown, Flame, LocateFixed, Navigation } from 'lucide-react';
 import { getNationalRankings, getBundledNationalRankings, type Restaurant } from '../services/firebase';
+import {
+  buildFaqJsonLd,
+  buildRestaurantListJsonLd,
+  buildWebsiteJsonLd,
+  usePageSeo,
+} from '../utils/seo';
+import { SHAWARMA_FAQ_EN, SHAWARMA_FAQ_HE } from '../components/SeoFooterSection';
 import NavigationModal from '../components/NavigationModal';
 
 const Home: React.FC = () => {
@@ -15,6 +22,33 @@ const Home: React.FC = () => {
   // Real-time clock for the header
   const [time, setTime] = useState(new Date());
   const [selectedRestaurant, setSelectedRestaurant] = useState<Restaurant | null>(null);
+
+  const topList = useMemo(
+    () => (nationalKing ? [nationalKing, ...runnersUp] : runnersUp),
+    [nationalKing, runnersUp]
+  );
+
+  usePageSeo({
+    title:
+      i18n.language === 'he'
+        ? 'ShawarmaRadar - מלך השווארמה עכשיו | דירוג השווארמיות בישראל'
+        : 'ShawarmaRadar - Top Ranked Shawarma Spots in Israel',
+    description:
+      i18n.language === 'he'
+        ? `מכ"ם השווארמה החי של ישראל — דירוג יומי ושקוף של השווארמיות המובילות. מקום #1 עכשיו: ${nationalKing?.name || ''} (${nationalKing ? nationalKing.bayesian_average.toFixed(1) : ''}%).`
+        : 'Live daily ranking of top shawarma spots across Israel.',
+    path: '/',
+    jsonLd: [
+      buildWebsiteJsonLd(),
+      buildRestaurantListJsonLd({
+        name: '10 השווארמיות המובילות בישראל',
+        description: 'טבלת הדירוג הארצית של שווארמיות בישראל לפי ShawarmaRadar',
+        path: '/',
+        restaurants: topList,
+      }),
+      buildFaqJsonLd(i18n.language === 'he' ? SHAWARMA_FAQ_HE : SHAWARMA_FAQ_EN),
+    ],
+  });
 
   const fetchData = async () => {
     try {

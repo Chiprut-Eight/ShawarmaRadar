@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { MapPin, Navigation, Trophy } from 'lucide-react';
 import './RegionalDashboard.css';
 import { getRegionalRankings, getBundledRegionalRankings, type Restaurant } from '../services/firebase';
+import { buildRestaurantListJsonLd, usePageSeo } from '../utils/seo';
 import NavigationModal from '../components/NavigationModal';
 import AdBanner, { type BannerItem } from '../components/AdBanner';
 
@@ -44,6 +45,24 @@ const RegionalDashboard: React.FC = () => {
   };
 
   const currentRegionName = id ? regionNameMap[id] : '';
+
+  usePageSeo({
+    title:
+      i18n.language === 'he'
+        ? `השווארמיות המומלצות באזור ${currentRegionName} | ShawarmaRadar`
+        : `Best Shawarma in ${currentRegionName} | ShawarmaRadar`,
+    description:
+      i18n.language === 'he'
+        ? `טבלת דירוג השווארמיות המובילות באזור ${currentRegionName} — עדכון יומי חי לפי גוגל, וולט, תן ביס וניתוח ביקורות.`
+        : `Daily live ranking of top shawarma spots in ${currentRegionName}.`,
+    path: `/region/${id || 'center'}`,
+    jsonLd: buildRestaurantListJsonLd({
+      name: `השווארמיות המומלצות באזור ${currentRegionName}`,
+      description: `דירוג השווארמיות באזור ${currentRegionName} לפי ShawarmaRadar`,
+      path: `/region/${id || 'center'}`,
+      restaurants,
+    }),
+  });
 
   const fetchRegionalRankings = async () => {
     if (!id) return;

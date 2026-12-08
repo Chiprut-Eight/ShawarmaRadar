@@ -42,6 +42,7 @@ import PortionIcon from '../components/game/PortionIcon';
 import ShawarmaSpitCanvas from '../components/game/ShawarmaSpitCanvas';
 import ShareDrawer from '../components/game/ShareDrawer';
 import { generateResultShareCard } from '../utils/shareCardGenerator';
+import { buildGameJsonLd, usePageSeo } from '../utils/seo';
 import { trackUserAction } from '../services/analytics';
 import './ShawarmaGame.css';
 
@@ -71,6 +72,15 @@ const ShawarmaGame: React.FC = () => {
   const navigate = useNavigate();
   const isHe = i18n.language === 'he';
   const langKey: 'he' | 'en' = isHe ? 'he' : 'en';
+
+  usePageSeo({
+    title: isHe ? 'אתגר השווארמה הרשמי — חיתוך ושקילה עיוורת | ShawarmaRadar' : 'The Shawarma Challenge | ShawarmaRadar',
+    description: isHe
+      ? 'תפסו את הסכין החשמלית, חתכו מהשיפוד המסתובב ופגעו במשקל המדויק של לאפה, פיתה וחצי פיתה!'
+      : 'Grab the electric knife, slice off the spinning spit, and nail the exact target weights!',
+    path: '/play',
+    jsonLd: buildGameJsonLd(),
+  });
 
   const [phase, setPhase] = useState<GamePhase>('intro');
   const [playerName, setPlayerName] = useState<string>(() => getSavedPlayerName());

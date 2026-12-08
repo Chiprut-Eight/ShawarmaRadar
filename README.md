@@ -100,6 +100,7 @@
 3. **מודאל ניווט אוניברסלי, קופוני מפרסמים ושיתוף עסקים (`NavigationModal.tsx`, `SpotSpotlightModal.tsx`)**:
    * פתיחה ישירה של **Waze** או **Google Maps** בכל מכשיר + משבצת ייעודית לקופון הטבה למפרסמים בזמן שהלקוח בוחר ניווט.
    * **מערכת שיתוף ממוקדת לעסקים בחינם (`/?spot=<id>`)**: זמינה לכל העסקים מתוך חלונית הניווט (העתקת קישור ישיר + יצירת תמונת כבוד `1080×1920` לסטורי), פותחת מסך זרקור מטושטש המסתיר מתחרים ומשתיק את פופאפ הפתיחה, משתמשת ב"תצוגת חוזקות דינמית" (`spotSharing.ts`), ופועלת **ללא** הכיתוב `"מאומת ע\"י"`, ללא תאריך עדכון וללא פירוט מקורות.
+   * **מערכת SEO, דפי ערים (`/city/:slug`) ואינדוקס מלא לגוגל (`scripts/postbuild-seo.mjs`)**: `index.html` בעברית (`lang="he" dir="rtl"`), תמונת שיתוף `1200×630` (`og-cover.jpg`), `robots.txt` (חסימת `/admin`), סכמות `JSON-LD` (`WebSite`, `ItemList`, `Restaurant`, `FAQPage`, `WebApplication`), דפי ערים לכל עיר עם `3+` שווארמיות (`36` ערים מאונדקסות) + אקורדיון FAQ וערים מקופל (`SeoFooterSection.tsx`), פיצול קוד (`React.lazy` + `manualChunks`) להאצת טעינה וייצור HTML סטטי + `sitemap.xml` בכל Build.
 4. **מערכת פרסום ובאנרים (`BANNER_GUIDELINES.md`, `AdBanner.tsx`)**:
    * שתי משבצות בעמודים הראשיים + באנרים אזוריים ייעודיים ב-[`RegionalDashboard.tsx`](frontend/src/pages/RegionalDashboard.tsx) — כל משבצת פנויה פותחת ישירות שיחת WhatsApp לפרסום (קובץ הבאנר של `שווארמה בון טעם` שמור ב-[`bon-taam-tlv.jpg`](frontend/public/banners/bon-taam-tlv.jpg) ומושהה זמנית).
    * מסמכי התמחור והמודל העסקי מרוכזים בשורש הפרויקט (`ShawarmaRadar_Advertiser_Pricing_Proposal.docx`, `ShawarmaRadar_Business_Model_And_Pricing.docx`, `ShawarmaRadar_Internal_Revenue_Forecast.docx`).
@@ -154,20 +155,25 @@ ShawarmaRadar/
 │       ├── wolt.py                                 # לקוח Wolt ו-10Bis לפי מזהים וקואורדינטות GPS
 │       └── social.py                               # עזר היסטורי לאזכורי רשת
 └── frontend/
-    ├── package.json                                # תלויות React 19, TypeScript, Vite, Firebase, i18next
-    ├── index.html                                  # כניסת האפליקציה, GA4 (G-KQ4V7NQQGX) ומטא-תגיות PWA / מובייל
+    ├── package.json                                # תלויות React 19, TypeScript, Vite, Firebase, i18next + postbuild SEO
+    ├── vite.config.ts                              # פיצול chunks (react / firebase / ui) להאצת טעינה
+    ├── scripts/
+    │   └── postbuild-seo.mjs                       # Pre-renderer סטטי לכל הדפים/ערים + sitemap.xml
+    ├── index.html                                  # כניסת האפליקציה (he/RTL, OG, Meta), GA4 ו-PWA
     ├── public/
     │   ├── logo.png                                # אייקון המכ"ם הראשי (512×512 רקע כהה מלא ל-PWA)
     │   ├── logo-banner.png                         # לוגו ראשי רחב (לכרטיסי שיתוף בסטורי)
     │   ├── logo-icon.png                           # סמל המכ"ם הנפרד לכותרת המובייל והדסקטופ
+    │   ├── og-cover.jpg / robots.txt               # תמונת שיתוף 1200×630 והגדרות סריקה לגוגל
     │   ├── pwa-icon-192.png                        # אייקון אפליקציית PWA (192×192 רקע כהה מלא)
     │   ├── pwa-icon-512.png                        # אייקון אפליקציית PWA (512×512 רקע כהה מלא)
     │   ├── manifest.json                           # הגדרות PWA להתקנה כאפליקציה
     │   └── banners/                                # באנרים מאושרים של מפרסמים (כגון bon-taam-tlv.jpg)
     └── src/
-        ├── App.tsx                                 # ניתוב ראשי (/, /near-me, /region/:id, /play, /admin)
+        ├── App.tsx                                 # ניתוב עם React.lazy (/, /near-me, /region/:id, /city/:slug, /play, /admin)
         ├── i18n.ts                                 # מילון תרגום מלא (עברית / אנגלית)
         ├── data/
+        │   ├── city_slugs.json                     # מיפוי שמות ערים בעברית ל-URL slugs באנגלית
         │   ├── restaurants_data.json               # מאגר הנתונים המיוצא לטעינה מיידית ב-0ms
         │   └── king_history.json                   # היסטוריית כהונות ושיאי מקום #1 הארצי
         ├── services/
@@ -177,6 +183,8 @@ ShawarmaRadar/
         │   ├── shawarmaGameConfig.ts               # חוקי המנות (לאפה/פיתה/חצי), שקילה ודרגות תוצאה
         │   └── soundEffects.ts                     # מנוע אפקטים קוליים פרוצדורלי (Web Audio API)
         ├── utils/
+        │   ├── cities.ts                           # שליפת ערים מאונדקסות וסינון עסקים לפי עיר/slug
+        │   ├── seo.ts                              # הוק usePageSeo ומחולל סכמות JSON-LD
         │   ├── shareCardGenerator.ts               # מחולל כרטיס תוצאה PNG 1080×1920 לשיתוף בסטורי
         │   ├── spotSharing.ts                      # קישור ?spot=, תצוגת חוזקות דינמית והעתקה
         │   └── spotShareCardGenerator.ts           # מחולל תמונת כבוד לעסק לסטורי (1080×1920)
@@ -185,6 +193,7 @@ ShawarmaRadar/
         ├── pages/
         │   ├── Home.tsx / Home.css                 # מלך השווארמה, כרטיס משחק, כפתור קרוב אלי ומובילות
         │   ├── RegionalDashboard.tsx / .css        # מכ"ם אזורי + באנרים אזוריים
+        │   ├── CityDashboard.tsx / .css            # דף נחיתה מאונדקס לפי עיר (/city/:slug)
         │   ├── NearMe.tsx / NearMe.css             # דף 10 השווארמיות הקרובות + סינון ערים ו-GPS
         │   ├── ShawarmaGame.tsx / .css             # משחק חיתוך השווארמה האינטראקטיבי (/play)
         │   └── AdminDashboard.tsx / .css           # חדר בקרה נסתר למנהל (/admin)
@@ -193,6 +202,7 @@ ShawarmaRadar/
             ├── AdBanner.tsx / AdBanner.css         # רכיב הצגת באנרים ומדידת קליקים
             ├── NavigationModal.tsx / .css          # מודאל ניווט Waze/Maps + קופון + שיתוף עסק
             ├── SpotSpotlightModal.tsx / .css       # מסך זרקור ממוקד לעסק (?spot=<id>)
+            ├── SeoFooterSection.tsx / .css         # פס ערים ואקורדיון שאלות נפוצות סגור כברירת מחדל
             ├── TensionMeter.tsx / .css             # רכיב מד מתח ויזואלי
             └── game/
                 ├── PortionIcon.tsx                 # איור וקטורי של לאפה, פיתה וחצי פיתה
@@ -225,3 +235,7 @@ ShawarmaRadar/
 4. **משחקיות מותאמת למובייל**: תכנון כל 3 מסכי המשחק (פתיחה, משחק, תוצאות + מגירת שיתוף) להתאמה מלאה לגובה מסך פלאפון (`dvh`, ללא גלילה מיותרת או לחיצה בטעות על אזור המשחק), ושמירת `font-size: 1rem` בשדה שם השחקן למניעת זום ב-iOS.
 5. **צמיחה אורגנית דרך שיתוף עסקים (`/?spot=<id>`)**: לכלול מראש `SpotSpotlightModal` + `spotShareCardGenerator.ts` (תמונת `1080×1920`) בחינם לכל עסק — ללא `"מאומת ע\"י"`, ללא תאריך עדכון וללא פירוט מקורות — ועם תצוגת חוזקות דינמית וכיבוי פופאפ פתיחה בכניסה דרך `?spot=`.
 6. **מוניטיזציה ובאנרים (`BANNER_GUIDELINES.md` + תוכנית פרסום)**: באנר `1024×123` ללא סלוגנים מומצאים וללא לוגו הרדאר, קישור ישיר ל-Google Business עם `query_place_id`, כיתוב CTA רק בבאנר עם תמונה, ואירוח קונפיג מרוכז עבור עמוד ראשי, עמודים אזוריים ועמוד המשחק (`/play`).
+7. **תשתית SEO ואינדוקס בגוגל מובנית מיום ראשון (Zero-Cost)**:
+   * `index.html` בעברית (`lang="he" dir="rtl"`), viewport נגיש (ללא `user-scalable=no`), תמונת OG (`1200×630` `og-cover.jpg`), `robots.txt` (חסימת `/admin`) ו־`Cache-Control` מעודכן ב-`firebase.json`.
+   * הוק `usePageSeo` + הזרקת `JSON-LD` (`WebSite`, `ItemList`, `Restaurant`, `FAQPage`, `WebApplication`) ודפי ערים מאונדקסים (`/city/:slug`) לכל עיר עם `3+` עסקים (מלווים באקורדיון שאלות נפוצות סגור כברירת מחדל ב-`SeoFooterSection`).
+   * פיצול Bundle (`React.lazy` + `manualChunks`) + סקריפט `scripts/postbuild-seo.mjs` היוצר Pre-rendered HTML לכל העמודים והערים ו־`sitemap.xml` מעודכן אוטומטית בכל Build, וחיבור הנכס ל-**Google Search Console**.

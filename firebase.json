@@ -14,7 +14,7 @@
     ],
     "headers": [
       {
-        "source": "/{manifest.json,index.html,logo.png,pwa-icon-192.png,pwa-icon-512.png}",
+        "source": "/{manifest.json,index.html,sitemap.xml,robots.txt,og-cover.jpg,logo.png,pwa-icon-192.png,pwa-icon-512.png}",
         "headers": [
           {
             "key": "Cache-Control",
