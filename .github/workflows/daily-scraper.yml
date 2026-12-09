@@ -2,7 +2,7 @@ name: Daily Shawarma Radar Scan
 
 on:
   schedule:
-    - cron: '0 2 * * *' # רץ בכל לילה ב-2:00
+    - cron: '17 4 * * *' # רץ מדי בוקר ב-04:17 UTC (06:17 שעון ישראל) מחוץ לשעות העומס של GitHub
   workflow_dispatch: # מאפשר הרצה ידנית בלחיצת כפתור
 
 jobs:
@@ -41,7 +41,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: '18'
+          node-version: '20'
           
       - name: Build Frontend
         run: |
