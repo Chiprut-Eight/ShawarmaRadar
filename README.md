@@ -24,7 +24,8 @@
 * **100% חינמי לתמיד (Zero-Cost Architecture / 0 ₪ עלות)**:
   * ללא שרתים בתשלום (ללא Render וללא שרתי VPS).
   * אירוח חינמי ב-**Firebase Hosting**, סטטיסטיקות ונוכחות חיה חינמיות ב-**Cloud Firestore**, ואוטומציה יומית חינמית ב-**GitHub Actions**.
-  * איסוף נתוני גוגל מתבצע דרך **Google Places API (New)** הרשמי תחת המכסה החינמית החודשית המשותפת (`1,000` בקשות חינם בחודש), המוגנת הן במכסות קשיחות בקונסולת Google Cloud (`25` `GetPlaceRequest` ו-`15` `SearchTextRequest` ליום) והן בחסם קשיח שני בקוד ([`backend/google_quota_ledger.json`](backend/google_quota_ledger.json), מקסימום `450` לשווארמה רדאר + `450` לסושי רדאר = `900` בחודש).
+  * איסוף נתוני גוגל מתבצע דרך **Google Places API (New)** הרשמי בפיצול **Dual-SKU חינמי** (`1,000` בקשות חינם בחודש ל-`Enterprise + Atmosphere` ועוד `1,000` חינם בחודש בנפרד ל-`Enterprise`), בחלוקה שווה של `12+12` ליום לכל רדאר (`48/יום` יחד מתחת למכסת `55/day` בקונסולת Google Cloud). ההפרדה מוגנת ב-Allowlist קשיח בקוד (`ENTERPRISE_ALLOWED_FIELDS`) האוסר שדות Atmosphere בקריאות Enterprise, ובמונים נפרדים ב-[`backend/google_quota_ledger.json`](backend/google_quota_ledger.json) (`≤ 425/חודש` לכל SKU לכל רדאר = `≤ 850/חודש` יחד).
+  * **רוטציית שכבות אוטומטית (`Tiered Rotation`) ללא הגבלת כמות עסקים**: במצב מעבר (`4` טופ-12 + `8` השלמת שעות), ולאחר מכן מעבר אוטומטי למצב שגרה (`5` טופ-15 / `3` טופ-16–50 ומובילי אזור / `4` שאר הטבלה), בתוספת סקירת מצב בטלגרם.
 * **רשת הראדרים (קישור דו-כיווני)**:
   * פס ניווט מובנה בתחתית האתר (מעל דיסקליימר הבינה המלאכותית) מחבר ישירות בין **🥙 שווארמה רדאר** לבין האתר האח **🍣 סושי רדאר** (`https://sushiradar-app.web.app`), עם מדידת מעברים ב-GA4 וב-`/admin`.
 * **שווארמיות אמיתיות בלבד (חוק גלגל השווארמה)**:
@@ -233,7 +234,7 @@ ShawarmaRadar/
 
 לפני הקמת אתר רדאר חדש ברשת (למשל פיצות / המבורגרים / פלאפל / ראמן), יש לוודא יישום מראש של כל הלקחים מהמערכות הקיימות:
 
-1. **תשתית Zero-Cost ומכסה משותפת**: Hosting ב-Firebase (Spark) + אוטומציית GitHub Actions + קובץ `google_quota_ledger.json` המתואם עם תקרת `1,000` בקשות החינם החודשיות הכוללת של חשבון Google Cloud (חלוקת סריקה רוטציונית לילית בין כלל הרדארים תוך שמירת תקרת `≤ 25/day`).
+1. **תשתית Zero-Cost, פיצול SKUs ורוטציית שכבות**: Hosting ב-Firebase (Spark) + אוטומציית GitHub Actions בשעות Off-Peak (`17 4` / `43 4` UTC עם `git pull --rebase` לפני `push`) + קובץ `google_quota_ledger.json` המפריד בין `get_place_atmosphere` (`≤ 425/חודש`) ל-`get_place_enterprise` (`≤ 425/חודש` עם Allowlist סגור `ENTERPRISE_ALLOWED_FIELDS`) ומכסת `55/day` ב-Google Cloud. סריקה ברוטציית שכבות אוטומטית (מעבר `4+8` -> שגרה `5/3/4`) בלי תלות בגודל המאגר ודיווח התקדמות בטלגרם.
 2. **איסוף נתונים אמין וכיול פלטפורמות**:
    * זיהוי עסקים פר-סניף עם `google_place_id` נעול והפרדת סניפים מפורשת לפי כתובת/סניף.
    * ניקוי שמות SEO ארוכים מגוגל בשכבת התצוגה תוך שמירת `google_place_id` מקורי.
@@ -254,6 +255,6 @@ ShawarmaRadar/
    * לשמור את חלונית הניווט (`NavigationModal.tsx`) נקייה וללא הערות טכניות מיותרות למשתמש (כגון `"מותאם אוטומטית לאפליקציות בנייד ולדפדפן במחשב"`).
 9. **העשרת שעות פעילות ופרטי עסק רשמיים מגוגל ב-₪0 (Google Places Enrichment + Zero Fabrication)**:
    * משיכת `regularOpeningHours`, `nationalPhoneNumber`, `websiteUri`, `priceLevel`, `dineIn`, `takeout`, `delivery`, `outdoorSeating`, `accessibilityOptions`, ו-`editorialSummary` **בתוך אותן בקשות ליליות קיימות** (`DETAIL_MASK` / `SEARCH_MASK` שכבר רצות ב-`Enterprise + Atmosphere` עם `reviews` — תוספת של **₪0.00**, **ולעולם לא למשוך `photos`** שמתומחר בנפרד).
-   * שמירת הנתונים ב-`opening_hours_json` ו-`google_meta_json` ב-SQLite ותיעדוף עסקים חסרי שעות מהציון הגבוה לנמוך (`bayesian_average DESC`) בתוך מכסת `12`/לילה לכל רדאר.
+   * שמירת הנתונים ב-`opening_hours_json` ו-`google_meta_json` ב-SQLite ותיעדוף אוטומטי (`מעבר 4+8 -> שגרה 5/3/4`) מהציון הגבוה לנמוך (`bayesian_average DESC`), כולל סקירת שכבות ומילוי שעות בדוח הטלגרם היומי.
    * הצגה אסתטית בלי עומס: שורה חיה קומפקטית מתחת לעסק + תגית עדינה בעיגול `#1` (`OpeningHoursLine.tsx`), ואת הלוח השבועי המתקפל, טלפון לחיוג, אתר, רמת מחיר ואופי השירות בתוך חלונית העסק (`PlaceGoogleDetails.tsx`) ובסכמת `JSON-LD` (`Restaurant`) ב-`<head>` עבור סריקת Googlebot.
    * **ללא סינון "פתוח עכשיו"** עד שכלל העסקים במאגר סונכרנו עם שעות פעילות מלאות.
