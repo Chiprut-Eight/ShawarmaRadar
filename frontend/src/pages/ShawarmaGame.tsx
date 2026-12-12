@@ -22,6 +22,7 @@ import {
 import {
   DISH_CONFIGS,
   DISH_MAP,
+  PRE_ROUND_COUNTDOWN_SEC,
   ROUND_DURATION_SEC,
   createEmptyWeights,
   evaluateRound,
@@ -91,6 +92,7 @@ const ShawarmaGame: React.FC = () => {
   const [isNewBest, setIsNewBest] = useState<boolean>(false);
 
   const [roundId, setRoundId] = useState<number>(0);
+  const [preCountdown, setPreCountdown] = useState<number>(0);
   const [activeDish, setActiveDish] = useState<DishId>('laffa');
   const [timeLeft, setTimeLeft] = useState<number>(ROUND_DURATION_SEC);
   const [isSlicingVisual, setIsSlicingVisual] = useState<boolean>(false);
@@ -119,6 +121,8 @@ const ShawarmaGame: React.FC = () => {
   }, []);
 
   const resolvedGender: PlayerGender = gender ?? 'male';
+  const isPreCountdown = phase === 'playing' && preCountdown > 0;
+  const isRoundLive = phase === 'playing' && preCountdown === 0;
 
   const finishRound = useCallback(() => {
     if (roundFinishedRef.current) return;
@@ -144,9 +148,41 @@ const ShawarmaGame: React.FC = () => {
     finishRoundRef.current = finishRound;
   }, [finishRound]);
 
-  // Countdown timer loop during 'playing'
+  // 6-second pre-round briefing countdown before the 30s round clock starts
   useEffect(() => {
-    if (phase !== 'playing') return;
+    if (!isPreCountdown) return;
+
+    const countdownDeadline = Date.now() + PRE_ROUND_COUNTDOWN_SEC * 1000;
+    let lastShown = PRE_ROUND_COUNTDOWN_SEC;
+
+    const timerId = window.setInterval(() => {
+      const remainingMs = countdownDeadline - Date.now();
+      const remainingSec = Math.max(0, Math.ceil(remainingMs / 1000));
+
+      if (remainingSec !== lastShown) {
+        lastShown = remainingSec;
+        setPreCountdown(remainingSec);
+        if (remainingSec > 0 && remainingSec <= 3) {
+          soundRef.current?.playTick(false);
+        } else if (remainingSec === 0) {
+          soundRef.current?.playSwitchDish();
+        }
+      }
+
+      if (remainingMs <= 0) {
+        window.clearInterval(timerId);
+        setPreCountdown(0);
+      }
+    }, 80);
+
+    return () => {
+      window.clearInterval(timerId);
+    };
+  }, [isPreCountdown, roundId]);
+
+  // Countdown timer loop during live 'playing'
+  useEffect(() => {
+    if (!isRoundLive) return;
 
     deadlineRef.current = Date.now() + ROUND_DURATION_SEC * 1000;
     let lastShownSec = ROUND_DURATION_SEC;
@@ -172,7 +208,7 @@ const ShawarmaGame: React.FC = () => {
     return () => {
       window.clearInterval(timerId);
     };
-  }, [phase, roundId]);
+  }, [isRoundLive, roundId]);
 
   // Generate HD PNG share card whenever results arrive or language switches on results screen
   useEffect(() => {
@@ -249,6 +285,7 @@ const ShawarmaGame: React.FC = () => {
       dishWeightsRef.current = createEmptyWeights();
       setDishStatus(createInitialStatus());
       setActiveDish('laffa');
+      setPreCountdown(PRE_ROUND_COUNTDOWN_SEC);
       setTimeLeft(ROUND_DURATION_SEC);
       setForceSlicing(false);
       setIsSlicingVisual(false);
@@ -268,8 +305,14 @@ const ShawarmaGame: React.FC = () => {
     startRound(playerName, gender);
   };
 
+  const handleSkipPreCountdown = useCallback(() => {
+    soundRef.current?.unlock();
+    soundRef.current?.playSwitchDish();
+    setPreCountdown(0);
+  }, []);
+
   const handleSelectDish = (dishId: DishId) => {
-    if (dishId === activeDish) return;
+    if (isPreCountdown || dishId === activeDish) return;
     setForceSlicing(false);
     setActiveDish(dishId);
     soundRef.current?.playSwitchDish();
@@ -503,7 +546,7 @@ const ShawarmaGame: React.FC = () => {
               <ShawarmaSpitCanvas
                 key={roundId}
                 activeDish={activeDish}
-                isPlaying={phase === 'playing'}
+                isPlaying={isRoundLive}
                 forceSlicing={forceSlicing}
                 dishWeightsRef={dishWeightsRef}
                 targetLabel={t('game_target_label', { grams: activeDishConfig.targetGrams })}
@@ -515,7 +558,9 @@ const ShawarmaGame: React.FC = () => {
               <button
                 type="button"
                 className={`hold-slice-btn ${isSlicingVisual ? 'slicing' : ''}`}
+                disabled={isPreCountdown}
                 onPointerDown={(e) => {
+                  if (isPreCountdown) return;
                   e.preventDefault();
                   soundRef.current?.unlock();
                   setForceSlicing(true);
@@ -524,6 +569,7 @@ const ShawarmaGame: React.FC = () => {
                 onPointerCancel={() => setForceSlicing(false)}
                 onPointerLeave={() => setForceSlicing(false)}
                 onKeyDown={(e) => {
+                  if (isPreCountdown) return;
                   if (e.code === 'Space' || e.code === 'Enter') {
                     e.preventDefault();
                     soundRef.current?.unlock();
@@ -555,6 +601,7 @@ const ShawarmaGame: React.FC = () => {
                   <button
                     key={dish.id}
                     type="button"
+                    disabled={isPreCountdown}
                     onClick={() => handleSelectDish(dish.id)}
                     className={`portion-side-card ${isSelected ? 'active' : ''} ${
                       status.hasMeat ? 'filled' : ''
@@ -601,6 +648,7 @@ const ShawarmaGame: React.FC = () => {
               <button
                 type="button"
                 className="game-secondary-btn"
+                disabled={isPreCountdown}
                 onClick={() => handleSelectDish(nextUnfilledDish)}
               >
                 <span>
@@ -617,13 +665,81 @@ const ShawarmaGame: React.FC = () => {
             <button
               type="button"
               className={`game-finish-btn ${allDishesHaveMeat ? 'ready-all' : ''}`}
-              disabled={!anyDishHasMeat}
+              disabled={!anyDishHasMeat || isPreCountdown}
               onClick={finishRound}
             >
               <Flag size={18} />
               <span>{t('game_finish_btn')}</span>
             </button>
           </div>
+
+          {/* Pre-round 6-second briefing popup overlay */}
+          {isPreCountdown && (
+            <div className="pre-round-overlay" role="dialog" aria-modal="true" aria-live="polite">
+              <div className="pre-round-modal">
+                <div className="pre-round-badge">
+                  <Clock size={15} />
+                  <span>{t('game_pre_badge')}</span>
+                </div>
+
+                <p className="pre-round-text">
+                  {t('game_pre_message', { seconds: ROUND_DURATION_SEC })}
+                </p>
+
+                <div className="pre-round-flow">
+                  {DISH_CONFIGS.map((dish, idx) => (
+                    <React.Fragment key={dish.id}>
+                      <div className="pre-round-step">
+                        <span>{isHe ? dish.labelHe : dish.labelEn}</span>
+                        <span className="pre-round-step-grams">
+                          {t('game_grams_value', { grams: dish.targetGrams })}
+                        </span>
+                      </div>
+                      {idx < DISH_CONFIGS.length - 1 &&
+                        (isHe ? (
+                          <ArrowLeft size={14} className="pre-round-arrow" aria-hidden="true" />
+                        ) : (
+                          <ArrowRight size={14} className="pre-round-arrow" aria-hidden="true" />
+                        ))}
+                    </React.Fragment>
+                  ))}
+                </div>
+
+                <p className="pre-round-hint">{t('game_pre_hint')}</p>
+
+                <div className="pre-round-timer-wrap">
+                  <span className="pre-round-starting-label">{t('game_pre_starting_in')}</span>
+                  <div className="pre-round-ring-box">
+                    <svg className="pre-round-ring" viewBox="0 0 76 76">
+                      <circle className="pre-ring-track" cx="38" cy="38" r="32" />
+                      <circle
+                        className="pre-ring-progress"
+                        cx="38"
+                        cy="38"
+                        r="32"
+                        style={{
+                          strokeDasharray: 201.06,
+                          strokeDashoffset: `${201.06 * (1 - preCountdown / PRE_ROUND_COUNTDOWN_SEC)}`,
+                        }}
+                      />
+                    </svg>
+                    <span key={preCountdown} className="pre-round-digits">
+                      {preCountdown}
+                    </span>
+                  </div>
+                </div>
+
+                <button
+                  type="button"
+                  className="pre-round-skip-btn"
+                  onClick={handleSkipPreCountdown}
+                >
+                  <Play size={14} />
+                  <span>{t('game_pre_skip_btn')}</span>
+                </button>
+              </div>
+            </div>
+          )}
         </section>
       )}
 

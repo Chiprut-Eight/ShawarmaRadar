@@ -53,6 +53,7 @@ export const DISH_MAP: Record<DishId, DishConfig> = {
 };
 
 export const ROUND_DURATION_SEC = 30;
+export const PRE_ROUND_COUNTDOWN_SEC = 6;
 export const SLICE_RATE_GPS = 45;
 export const BULLSEYE_TOLERANCE_G = 5;
 
