@@ -23,6 +23,7 @@ REGIONS = {
     "מג'דל שמס": "north", "majd al-shams": "north", "אום אל פחם": "north", "אום אל-פחם": "north", "umm al-fahm": "north",
     "כפר כנא": "north", "מע'אר": "north", "מג'אר": "north", "מעאר": "north", "מגאר": "north", "עראבה": "north", "כפר מנדא": "north", "מג'ד אל כרום": "north",
     "דיר אל אסד": "north", "דיר אל-אסד": "north", "גדיידה מכר": "north", "ג'דיידה-מכר": "north", "כפר קרע": "north",
+    "בענה": "north", "ביענה": "north", "אל בענה": "north", "bi'ina": "north", "biina": "north",
     
     # מרכז (Center)
     "תל אביב": "center", "תל אביב-יפו": "center", "tel aviv": "center", "tel aviv-yafo": "center", "tlv": "center",

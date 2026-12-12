@@ -3718,5 +3718,17 @@
     "google_place_id": "ChIJwc9ItOxLHRURlxdjaimCjxA",
     "wolt_slug": null,
     "tenbis_id": null
+  },
+  {
+    "id": 494,
+    "name": "שווארמה האני",
+    "query": "שווארמה האני בענה",
+    "city": "בענה",
+    "address": "",
+    "lat": 32.9249801,
+    "lng": 35.276046699999995,
+    "google_place_id": "ChIJwVC6fSczHBUReKVF5AD5s94",
+    "wolt_slug": null,
+    "tenbis_id": null
   }
 ]
