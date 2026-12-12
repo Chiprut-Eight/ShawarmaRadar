@@ -681,7 +681,7 @@
   box-shadow: none;
 }
 
-/* Pre-round 6-second briefing overlay (semi-transparent so game remains partially visible) */
+/* Pre-round 10-second briefing overlay (semi-transparent so game remains partially visible) */
 .pre-round-overlay {
   position: absolute;
   inset: 0;

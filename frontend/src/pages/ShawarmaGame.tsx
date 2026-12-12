@@ -148,7 +148,7 @@ const ShawarmaGame: React.FC = () => {
     finishRoundRef.current = finishRound;
   }, [finishRound]);
 
-  // 6-second pre-round briefing countdown before the 30s round clock starts
+  // 10-second pre-round briefing countdown before the 30s round clock starts
   useEffect(() => {
     if (!isPreCountdown) return;
 
@@ -673,7 +673,7 @@ const ShawarmaGame: React.FC = () => {
             </button>
           </div>
 
-          {/* Pre-round 6-second briefing popup overlay */}
+          {/* Pre-round 10-second briefing popup overlay */}
           {isPreCountdown && (
             <div className="pre-round-overlay" role="dialog" aria-modal="true" aria-live="polite">
               <div className="pre-round-modal">
