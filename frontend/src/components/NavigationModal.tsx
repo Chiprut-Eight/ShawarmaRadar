@@ -22,6 +22,7 @@ import {
 } from '../utils/spotShareCardGenerator';
 import './NavigationModal.css';
 import PlaceGoogleDetails from './PlaceGoogleDetails';
+import { useModalBackButton } from '../hooks/useModalBackButton';
 
 interface NavigationModalProps {
   restaurant: Restaurant | null;
@@ -65,6 +66,17 @@ const NavigationModal: React.FC<NavigationModalProps> = ({ restaurant, onClose }
     setStoryCard(null);
     setIsGeneratingStory(false);
   }, [restaurant?.id]);
+
+  const handleRequestClose = useModalBackButton(Boolean(restaurant), onClose, 'nav-modal');
+
+  useEffect(() => {
+    if (!restaurant) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') handleRequestClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [restaurant, handleRequestClose]);
 
   if (!restaurant) return null;
 
@@ -144,13 +156,13 @@ const NavigationModal: React.FC<NavigationModalProps> = ({ restaurant, onClose }
   };
 
   return (
-    <div className="nav-modal-overlay" onClick={onClose}>
+    <div className="nav-modal-overlay" onClick={handleRequestClose}>
       <div
         className="nav-modal-card"
         onClick={(e) => e.stopPropagation()}
         dir={lang === 'he' ? 'rtl' : 'ltr'}
       >
-        <button className="nav-modal-close" onClick={onClose} aria-label={t('btn_close')}>
+        <button className="nav-modal-close" onClick={handleRequestClose} aria-label={t('btn_close')}>
           <X size={20} />
         </button>
 
@@ -236,7 +248,7 @@ const NavigationModal: React.FC<NavigationModalProps> = ({ restaurant, onClose }
                 className="nav-app-btn waze-btn"
                 onClick={() => {
                   void trackUserAction('nav_waze');
-                  onClose();
+                  handleRequestClose();
                 }}
               >
                 <div className="nav-app-icon">🚗</div>
@@ -254,7 +266,7 @@ const NavigationModal: React.FC<NavigationModalProps> = ({ restaurant, onClose }
                 className="nav-app-btn gmaps-btn"
                 onClick={() => {
                   void trackUserAction('nav_gmaps');
-                  onClose();
+                  handleRequestClose();
                 }}
               >
                 <div className="nav-app-icon">🗺️</div>

@@ -402,6 +402,8 @@ def run_daily_scan_sync() -> None:
                 if g_data:
                     if g_data.get("business_status") == "CLOSED_PERMANENTLY":
                         closed_warnings.append(f"{rest.name} ({rest.city}) דווח כסגור לצמיתות בגוגל")
+                    elif g_data.get("business_status") == "CLOSED_TEMPORARILY":
+                        closed_warnings.append(f"{rest.name} ({rest.city}) דווח כסגור זמנית בגוגל — נא לבדוק")
                     else:
                         if g_data.get("place_id"):
                             rest.google_place_id = str(g_data["place_id"])
