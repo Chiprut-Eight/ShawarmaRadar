@@ -65,22 +65,29 @@ const RegionalDashboard: React.FC = () => {
     }),
   });
 
-  const fetchRegionalRankings = async () => {
-    if (!id) return;
-    try {
-      const data = await getRegionalRankings(id);
-      if (data && data.length > 0) {
-        setRestaurants(data);
-      }
-    } catch (error) {
-      console.error("Failed to fetch regional rankings:", error);
-    }
-  };
-
   useEffect(() => {
-    fetchRegionalRankings();
-    const interval = setInterval(fetchRegionalRankings, 60000);
-    return () => clearInterval(interval);
+    if (!id) return;
+    let cancelled = false;
+
+    const fetchRegionalRankings = async () => {
+      try {
+        const data = await getRegionalRankings(id);
+        if (!cancelled && data && data.length > 0) {
+          setRestaurants(data);
+        }
+      } catch (error) {
+        console.error('Failed to fetch regional rankings:', error);
+      }
+    };
+
+    void fetchRegionalRankings();
+    const interval = setInterval(() => {
+      void fetchRegionalRankings();
+    }, 60000);
+    return () => {
+      cancelled = true;
+      clearInterval(interval);
+    };
   }, [id]);
 
   const localKing = restaurants.length > 0 ? restaurants[0] : null;

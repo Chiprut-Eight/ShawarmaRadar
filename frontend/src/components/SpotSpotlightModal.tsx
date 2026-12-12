@@ -21,7 +21,7 @@ import {
   shareOrDownloadSpotCard,
   type GeneratedSpotCard,
 } from '../utils/spotShareCardGenerator';
-import { getActiveNavigationCoupon } from './NavigationModal';
+import { getActiveNavigationCoupon } from '../utils/coupons';
 import PlaceGoogleDetails from './PlaceGoogleDetails';
 import { useModalBackButton } from '../hooks/useModalBackButton';
 import './SpotSpotlightModal.css';

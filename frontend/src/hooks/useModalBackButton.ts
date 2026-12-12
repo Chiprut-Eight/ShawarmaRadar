@@ -15,7 +15,9 @@ export function useModalBackButton(
   modalKey: string
 ): () => void {
   const onCloseRef = useRef(onClose);
-  onCloseRef.current = onClose;
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
 
   const pushedTokenRef = useRef<string | null>(null);
 

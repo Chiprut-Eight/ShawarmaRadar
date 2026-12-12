@@ -10,7 +10,7 @@ import {
   buildWebsiteJsonLd,
   usePageSeo,
 } from '../utils/seo';
-import { SHAWARMA_FAQ_EN, SHAWARMA_FAQ_HE } from '../components/SeoFooterSection';
+import { SHAWARMA_FAQ_EN, SHAWARMA_FAQ_HE } from '../utils/shawarmaFaq';
 import NavigationModal from '../components/NavigationModal';
 import OpeningHoursLine from '../components/OpeningHoursLine';
 
@@ -51,24 +51,29 @@ const Home: React.FC = () => {
     ],
   });
 
-  const fetchData = async () => {
-    try {
-      const rankData = await getNationalRankings();
-      if (rankData.king) {
-        setNationalKing(rankData.king);
-        setRunnersUp(rankData.runnersUp || []);
-      }
-    } catch (error) {
-      console.error('Failed to fetch rankings:', error);
-    }
-  };
-
   useEffect(() => {
-    fetchData();
-    const dataInterval = setInterval(fetchData, 60000);
+    let cancelled = false;
+
+    const fetchData = async () => {
+      try {
+        const rankData = await getNationalRankings();
+        if (!cancelled && rankData.king) {
+          setNationalKing(rankData.king);
+          setRunnersUp(rankData.runnersUp || []);
+        }
+      } catch (error) {
+        console.error('Failed to fetch rankings:', error);
+      }
+    };
+
+    void fetchData();
+    const dataInterval = setInterval(() => {
+      void fetchData();
+    }, 60000);
     const clockInterval = setInterval(() => setTime(new Date()), 1000);
 
     return () => {
+      cancelled = true;
       clearInterval(dataInterval);
       clearInterval(clockInterval);
     };

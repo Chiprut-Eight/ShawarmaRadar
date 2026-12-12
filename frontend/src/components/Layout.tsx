@@ -12,6 +12,11 @@ import { getAllRankedRestaurants, searchRestaurantLocal, type Restaurant } from 
 import { findRestaurantBySpotParam } from '../utils/spotSharing';
 import { trackUserAction } from '../services/analytics';
 
+interface BeforeInstallPromptEvent extends Event {
+  prompt: () => Promise<void>;
+  userChoice: Promise<{ outcome: 'accepted' | 'dismissed'; platform: string }>;
+}
+
 const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { t, i18n } = useTranslation();
   const location = useLocation();
@@ -112,7 +117,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
       window.removeEventListener('resize', updatePopupOffset);
     };
   }, [showWelcomePopup, isAdminRoute, isGameRoute, isSpotlightMode, location.pathname]);
-  const [deferredPrompt, setDeferredPrompt] = useState<any>(null);
+  const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [isRegionMenuOpen, setIsRegionMenuOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement | null>(null);
 
@@ -146,9 +151,9 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   ];
 
   useEffect(() => {
-    const handleBeforeInstallPrompt = (e: any) => {
+    const handleBeforeInstallPrompt = (e: Event) => {
       e.preventDefault();
-      setDeferredPrompt(e);
+      setDeferredPrompt(e as BeforeInstallPromptEvent);
     };
     window.addEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
     return () => window.removeEventListener('beforeinstallprompt', handleBeforeInstallPrompt);
@@ -246,7 +251,7 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
           whatsapp: `https://wa.me/972523445081?text=${encodeURIComponent(whatsappText)}`
         });
       }
-    } catch (e) {
+    } catch {
       setSearchResult({ message: t('search_error'), isFound: false });
     } finally {
       setIsSearching(false);

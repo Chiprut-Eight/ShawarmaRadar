@@ -27,9 +27,15 @@ const NearMe: React.FC = () => {
     path: '/near-me',
   });
 
-  const [gpsCoords, setGpsCoords] = useState<[number, number] | null>(null);
+  const [gpsCoords, setGpsCoords] = useState<[number, number] | null>(() =>
+    typeof navigator !== 'undefined' && !navigator.geolocation
+      ? ISRAEL_CITY_COORDINATES['תל אביב']
+      : null
+  );
   const [selectedCity, setSelectedCity] = useState<string>('');
-  const [locationStatus, setLocationStatus] = useState<'loading' | 'gps' | 'manual'>('loading');
+  const [locationStatus, setLocationStatus] = useState<'loading' | 'gps' | 'manual'>(() =>
+    typeof navigator !== 'undefined' && !navigator.geolocation ? 'manual' : 'loading'
+  );
   const [sortBy, setSortBy] = useState<'national_rank' | 'distance'>('national_rank');
   const [selectedRestaurant, setSelectedRestaurant] = useState<Restaurant | null>(null);
 
@@ -59,8 +65,27 @@ const NearMe: React.FC = () => {
 
   // Run initial GPS lookup ONLY ONCE when entering the screen
   useEffect(() => {
-    requestGpsLocation();
-  }, [requestGpsLocation]);
+    if (typeof navigator === 'undefined' || !navigator.geolocation) return;
+    let cancelled = false;
+
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        if (cancelled) return;
+        setGpsCoords([pos.coords.latitude, pos.coords.longitude]);
+        setLocationStatus('gps');
+      },
+      () => {
+        if (cancelled) return;
+        setGpsCoords((prev) => prev || ISRAEL_CITY_COORDINATES['תל אביב']);
+        setLocationStatus('manual');
+      },
+      { enableHighAccuracy: true, timeout: 6000, maximumAge: 60000 }
+    );
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const handleCitySelect = (city: string) => {
     setSelectedCity(city);
