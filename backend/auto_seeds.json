@@ -773,8 +773,8 @@
     "query": "שווארמה האני אבו גוש",
     "city": "אבו גוש",
     "address": "כביש השלום 22",
-    "lat": 31.810565299999993,
-    "lng": 35.106932199999996,
+    "lat": 31.8108125,
+    "lng": 35.1068125,
     "google_place_id": "ChIJm2hayPbRAhURloZjIA9jANA",
     "wolt_slug": null,
     "tenbis_id": null
@@ -1101,7 +1101,7 @@
     "lng": 34.8984532,
     "google_place_id": "ChIJIaoPM9Y1HRURbEkcp7sHTkY",
     "wolt_slug": null,
-    "tenbis_id": null
+    "tenbis_id": 24921
   },
   {
     "id": 127,
