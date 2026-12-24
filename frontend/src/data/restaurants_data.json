@@ -14,7 +14,7 @@
     "last_score": 94.5,
     "total_reviews": 11,
     "google_rating": 4.9,
-    "google_ratings_total": 395,
+    "google_ratings_total": 396,
     "wolt_rating": null,
     "tenbis_rating": null,
     "opening_hours": {
@@ -447,11 +447,11 @@
     "lng": 34.9868336,
     "google_place_id": "ChIJmQs6EQC7HRURtH9AZf2YUt4",
     "national_rank": 5,
-    "bayesian_average": 88.8,
+    "bayesian_average": 88.9,
     "last_score": 88.2,
     "total_reviews": 9,
     "google_rating": 4.9,
-    "google_ratings_total": 229,
+    "google_ratings_total": 234,
     "wolt_rating": null,
     "tenbis_rating": null,
     "opening_hours": {
@@ -866,7 +866,7 @@
     "google_place_id": "ChIJC6ga_BBLHRURHuwfjmgJCqQ",
     "national_rank": 9,
     "bayesian_average": 88.2,
-    "last_score": 84.0,
+    "last_score": 83.9,
     "total_reviews": 18,
     "google_rating": 4.9,
     "google_ratings_total": 315,
@@ -2145,7 +2145,7 @@
     "lng": 35.0955544,
     "google_place_id": "ChIJf9zQr1nOHRURWbSgDqIWduM",
     "national_rank": 21,
-    "bayesian_average": 86.1,
+    "bayesian_average": 86.0,
     "last_score": 65.8,
     "total_reviews": 5,
     "google_rating": 4.7,
@@ -2355,107 +2355,6 @@
     }
   },
   {
-    "id": 429,
-    "name": "המפנק שווארמה וגריל",
-    "city": "מבשרת ציון",
-    "region": "center",
-    "platform_id": "המפנק_שווארמה_וגריל_מבשרת_ציון",
-    "address": "שדרות החוצבים 11",
-    "lat": 31.793029200000003,
-    "lng": 35.1445807,
-    "google_place_id": "ChIJDR-si6TXAhURXvZ3V9sHw2E",
-    "national_rank": 23,
-    "bayesian_average": 85.9,
-    "last_score": 81.0,
-    "total_reviews": 8,
-    "google_rating": 4.7,
-    "google_ratings_total": 193,
-    "wolt_rating": 8.8,
-    "tenbis_rating": null,
-    "opening_hours": {
-      "periods": [
-        {
-          "open": {
-            "day": 0,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 0,
-            "hour": 23,
-            "minute": 30
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 1,
-            "hour": 23,
-            "minute": 30
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 2,
-            "hour": 23,
-            "minute": 30
-          }
-        },
-        {
-          "open": {
-            "day": 3,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 3,
-            "hour": 23,
-            "minute": 30
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 4,
-            "hour": 23,
-            "minute": 30
-          }
-        }
-      ],
-      "weekday_text": [
-        "יום ראשון: 10:00–23:30",
-        "יום שני: 10:00–23:30",
-        "יום שלישי: 10:00–23:30",
-        "יום רביעי: 10:00–23:30",
-        "יום חמישי: 10:00–23:30",
-        "יום שישי: סגור",
-        "יום שבת: סגור"
-      ]
-    },
-    "google_meta": {
-      "phone": "077-980-0388",
-      "website": "http://hamefanek.mytabit.co.il/",
-      "price_level": "₪₪",
-      "dine_in": true,
-      "takeout": true,
-      "delivery": true,
-      "outdoor_seating": true
-    }
-  },
-  {
     "id": 446,
     "name": "שווארמה רפאל",
     "city": "מודיעין",
@@ -2465,7 +2364,7 @@
     "lat": 31.903435499999997,
     "lng": 35.0071255,
     "google_place_id": "ChIJix2vhbXNAhURi0VHp6WuWEo",
-    "national_rank": 24,
+    "national_rank": 23,
     "bayesian_average": 85.9,
     "last_score": 86.6,
     "total_reviews": 14,
@@ -2591,7 +2490,7 @@
     "lat": 32.7260402,
     "lng": 35.0570264,
     "google_place_id": "ChIJz1aFcuuvHRURtUAoZbEtKig",
-    "national_rank": 25,
+    "national_rank": 24,
     "bayesian_average": 85.8,
     "last_score": 91.8,
     "total_reviews": 5,
@@ -2687,6 +2586,107 @@
     "google_meta": {
       "phone": "052-708-4882",
       "price_level": "₪₪"
+    }
+  },
+  {
+    "id": 429,
+    "name": "המפנק שווארמה וגריל",
+    "city": "מבשרת ציון",
+    "region": "center",
+    "platform_id": "המפנק_שווארמה_וגריל_מבשרת_ציון",
+    "address": "שדרות החוצבים 11",
+    "lat": 31.793029200000003,
+    "lng": 35.1445807,
+    "google_place_id": "ChIJDR-si6TXAhURXvZ3V9sHw2E",
+    "national_rank": 25,
+    "bayesian_average": 85.8,
+    "last_score": 81.0,
+    "total_reviews": 8,
+    "google_rating": 4.7,
+    "google_ratings_total": 193,
+    "wolt_rating": 8.8,
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 23,
+            "minute": 30
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:00–23:30",
+        "יום שני: 10:00–23:30",
+        "יום שלישי: 10:00–23:30",
+        "יום רביעי: 10:00–23:30",
+        "יום חמישי: 10:00–23:30",
+        "יום שישי: סגור",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "077-980-0388",
+      "website": "http://hamefanek.mytabit.co.il/",
+      "price_level": "₪₪",
+      "dine_in": true,
+      "takeout": true,
+      "delivery": true,
+      "outdoor_seating": true
     }
   },
   {
@@ -4418,7 +4418,7 @@
     "last_score": 74.3,
     "total_reviews": 8,
     "google_rating": 4.5,
-    "google_ratings_total": 1402,
+    "google_ratings_total": 1415,
     "wolt_rating": null,
     "tenbis_rating": null,
     "opening_hours": {
@@ -4966,7 +4966,7 @@
     "last_score": 78.2,
     "total_reviews": 18,
     "google_rating": 4.4,
-    "google_ratings_total": 313,
+    "google_ratings_total": 314,
     "wolt_rating": 8.8,
     "tenbis_rating": 4.3,
     "opening_hours": {
@@ -6519,6 +6519,215 @@
     }
   },
   {
+    "id": 364,
+    "name": "בו\"ה שווארמה",
+    "city": "חדרה",
+    "region": "sharon",
+    "platform_id": "בו\"ה_שווארמה_חדרה",
+    "address": "הרברט סמואל 67",
+    "lat": 32.4365322,
+    "lng": 34.919765,
+    "google_place_id": "ChIJ9cDRpHMTHRURL2wprx-tV3I",
+    "national_rank": 61,
+    "bayesian_average": 83.9,
+    "last_score": 78.7,
+    "total_reviews": 5,
+    "google_rating": 4.7,
+    "google_ratings_total": 142,
+    "wolt_rating": null,
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 12,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 12,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 12,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 12,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 12,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 22,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 12:00–22:00",
+        "יום שני: 12:00–22:00",
+        "יום שלישי: 12:00–22:00",
+        "יום רביעי: 12:00–22:00",
+        "יום חמישי: 12:00–22:00",
+        "יום שישי: סגור",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "053-311-4132",
+      "website": "https://buha-hadera.co.il/",
+      "price_level": "₪₪"
+    }
+  },
+  {
+    "id": 45,
+    "name": "שווארמה אמיל",
+    "city": "חיפה",
+    "region": "north",
+    "platform_id": "שווארמה_אמיל_חיפה",
+    "address": "שדרות המגינים 68",
+    "lat": 32.820088399999996,
+    "lng": 34.9944481,
+    "google_place_id": "ChIJWYjmpcq7HRURRHaeMCkFdJ0",
+    "national_rank": 62,
+    "bayesian_average": 83.8,
+    "last_score": 62.1,
+    "total_reviews": 15,
+    "google_rating": 4.5,
+    "google_ratings_total": 2249,
+    "wolt_rating": null,
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 15,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:00–17:00",
+        "יום שני: 10:00–17:00",
+        "יום שלישי: 10:00–17:00",
+        "יום רביעי: 10:00–17:00",
+        "יום חמישי: 10:00–17:00",
+        "יום שישי: 10:00–15:00",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "04-851-7096",
+      "website": "https://www.instagram.com/shawarma.emil/",
+      "price_level": "₪₪",
+      "dine_in": true,
+      "takeout": true,
+      "outdoor_seating": true
+    }
+  },
+  {
     "id": 247,
     "name": "שווארמה אלבאשה",
     "city": "דאלית אל-כרמל",
@@ -6528,8 +6737,8 @@
     "lat": 32.6959154,
     "lng": 35.0505281,
     "google_place_id": "ChIJQyl_nmuvHRURqJuNJ0quzaQ",
-    "national_rank": 61,
-    "bayesian_average": 83.9,
+    "national_rank": 63,
+    "bayesian_average": 83.8,
     "last_score": 95.0,
     "total_reviews": 5,
     "google_rating": 4.4,
@@ -6637,215 +6846,6 @@
       "phone": "052-853-7497",
       "website": "https://shwarmaalbasha.lovable.app/",
       "price_level": "₪₪"
-    }
-  },
-  {
-    "id": 364,
-    "name": "בו\"ה שווארמה",
-    "city": "חדרה",
-    "region": "sharon",
-    "platform_id": "בו\"ה_שווארמה_חדרה",
-    "address": "הרברט סמואל 67",
-    "lat": 32.4365322,
-    "lng": 34.919765,
-    "google_place_id": "ChIJ9cDRpHMTHRURL2wprx-tV3I",
-    "national_rank": 62,
-    "bayesian_average": 83.9,
-    "last_score": 78.7,
-    "total_reviews": 5,
-    "google_rating": 4.7,
-    "google_ratings_total": 142,
-    "wolt_rating": null,
-    "tenbis_rating": null,
-    "opening_hours": {
-      "periods": [
-        {
-          "open": {
-            "day": 0,
-            "hour": 12,
-            "minute": 0
-          },
-          "close": {
-            "day": 0,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 12,
-            "minute": 0
-          },
-          "close": {
-            "day": 1,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 12,
-            "minute": 0
-          },
-          "close": {
-            "day": 2,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 3,
-            "hour": 12,
-            "minute": 0
-          },
-          "close": {
-            "day": 3,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 12,
-            "minute": 0
-          },
-          "close": {
-            "day": 4,
-            "hour": 22,
-            "minute": 0
-          }
-        }
-      ],
-      "weekday_text": [
-        "יום ראשון: 12:00–22:00",
-        "יום שני: 12:00–22:00",
-        "יום שלישי: 12:00–22:00",
-        "יום רביעי: 12:00–22:00",
-        "יום חמישי: 12:00–22:00",
-        "יום שישי: סגור",
-        "יום שבת: סגור"
-      ]
-    },
-    "google_meta": {
-      "phone": "053-311-4132",
-      "website": "https://buha-hadera.co.il/",
-      "price_level": "₪₪"
-    }
-  },
-  {
-    "id": 45,
-    "name": "שווארמה אמיל",
-    "city": "חיפה",
-    "region": "north",
-    "platform_id": "שווארמה_אמיל_חיפה",
-    "address": "שדרות המגינים 68",
-    "lat": 32.820088399999996,
-    "lng": 34.9944481,
-    "google_place_id": "ChIJWYjmpcq7HRURRHaeMCkFdJ0",
-    "national_rank": 63,
-    "bayesian_average": 83.8,
-    "last_score": 62.1,
-    "total_reviews": 15,
-    "google_rating": 4.5,
-    "google_ratings_total": 2249,
-    "wolt_rating": null,
-    "tenbis_rating": null,
-    "opening_hours": {
-      "periods": [
-        {
-          "open": {
-            "day": 0,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 0,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 1,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 2,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 3,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 3,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 4,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 5,
-            "hour": 10,
-            "minute": 0
-          },
-          "close": {
-            "day": 5,
-            "hour": 15,
-            "minute": 0
-          }
-        }
-      ],
-      "weekday_text": [
-        "יום ראשון: 10:00–17:00",
-        "יום שני: 10:00–17:00",
-        "יום שלישי: 10:00–17:00",
-        "יום רביעי: 10:00–17:00",
-        "יום חמישי: 10:00–17:00",
-        "יום שישי: 10:00–15:00",
-        "יום שבת: סגור"
-      ]
-    },
-    "google_meta": {
-      "phone": "04-851-7096",
-      "website": "https://www.instagram.com/shawarma.emil/",
-      "price_level": "₪₪",
-      "dine_in": true,
-      "takeout": true,
-      "outdoor_seating": true
     }
   },
   {
@@ -7535,7 +7535,7 @@
     "google_place_id": "ChIJQ4pU0b60AhURxAodftX2Leg",
     "national_rank": 70,
     "bayesian_average": 83.3,
-    "last_score": 77.0,
+    "last_score": 76.9,
     "total_reviews": 17,
     "google_rating": 4.3,
     "google_ratings_total": 1202,
@@ -9222,7 +9222,7 @@
     "google_place_id": "ChIJpfkfOWs2HRURi2CWDfldNIk",
     "national_rank": 85,
     "bayesian_average": 82.7,
-    "last_score": 69.9,
+    "last_score": 69.8,
     "total_reviews": 23,
     "google_rating": 4.2,
     "google_ratings_total": 587,
@@ -10528,7 +10528,7 @@
     "google_place_id": "ChIJc7XbXtyjAhURl0qQqulKmAI",
     "national_rank": 97,
     "bayesian_average": 82.3,
-    "last_score": 82.7,
+    "last_score": 82.8,
     "total_reviews": 11,
     "google_rating": 4.5,
     "google_ratings_total": 78,
@@ -12981,6 +12981,223 @@
     }
   },
   {
+    "id": 189,
+    "name": "באבאג'ים אקסטרה דונר",
+    "city": "בת ים",
+    "region": "center",
+    "platform_id": "באבאג'ים_אקסטרה_דונר_בת_ים",
+    "address": "רוטשילד 1",
+    "lat": 32.0266647,
+    "lng": 34.7415204,
+    "google_place_id": "ChIJH4_L_AVNHRURftUJ7Wp_74s",
+    "national_rank": 118,
+    "bayesian_average": 81.4,
+    "last_score": 77.7,
+    "total_reviews": 5,
+    "google_rating": 4.3,
+    "google_ratings_total": 1589,
+    "wolt_rating": null,
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 1,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 6,
+            "hour": 22,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: סגור",
+        "יום שני: 11:00–22:00",
+        "יום שלישי: 11:00–22:00",
+        "יום רביעי: 11:00–22:00",
+        "יום חמישי: 11:00–22:00",
+        "יום שישי: 11:00–22:00",
+        "יום שבת: 11:00–22:00"
+      ]
+    },
+    "google_meta": {
+      "phone": "054-948-8193",
+      "website": "https://m.facebook.com/babacimtlv/?locale2=he_IL",
+      "price_level": "₪₪"
+    }
+  },
+  {
+    "id": 70,
+    "name": "שווארמה ולרי הקוסם",
+    "city": "קרית מוצקין",
+    "region": "north",
+    "platform_id": "שווארמה_ולרי_הקוסם_קרית_מוצקין",
+    "address": "שדרות ויצמן 44",
+    "lat": 32.8343153,
+    "lng": 35.0793222,
+    "google_place_id": "ChIJNUYVuaW3HRURsu0lwhvqWkw",
+    "national_rank": 119,
+    "bayesian_average": 81.3,
+    "last_score": 69.2,
+    "total_reviews": 10,
+    "google_rating": 4.6,
+    "google_ratings_total": 212,
+    "wolt_rating": null,
+    "tenbis_rating": 3.6,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 15,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 9:00–17:00",
+        "יום שני: 9:00–17:00",
+        "יום שלישי: 9:00–17:00",
+        "יום רביעי: 9:00–17:00",
+        "יום חמישי: 9:00–17:00",
+        "יום שישי: 9:00–15:00",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "04-647-5055",
+      "price_level": "₪"
+    }
+  },
+  {
     "id": 83,
     "name": "השמן קסטל",
     "city": "מבשרת ציון",
@@ -12990,8 +13207,8 @@
     "lat": 31.793087200000002,
     "lng": 35.1444952,
     "google_place_id": "ChIJVRCjiFjXAhURcjoeWQsi4Mg",
-    "national_rank": 118,
-    "bayesian_average": 81.4,
+    "national_rank": 120,
+    "bayesian_average": 81.3,
     "last_score": 86.8,
     "total_reviews": 8,
     "google_rating": 4.2,
@@ -13104,223 +13321,6 @@
       "delivery": true,
       "outdoor_seating": true,
       "wheelchair": true
-    }
-  },
-  {
-    "id": 189,
-    "name": "באבאג'ים אקסטרה דונר",
-    "city": "בת ים",
-    "region": "center",
-    "platform_id": "באבאג'ים_אקסטרה_דונר_בת_ים",
-    "address": "רוטשילד 1",
-    "lat": 32.0266647,
-    "lng": 34.7415204,
-    "google_place_id": "ChIJH4_L_AVNHRURftUJ7Wp_74s",
-    "national_rank": 119,
-    "bayesian_average": 81.4,
-    "last_score": 77.7,
-    "total_reviews": 5,
-    "google_rating": 4.3,
-    "google_ratings_total": 1589,
-    "wolt_rating": null,
-    "tenbis_rating": null,
-    "opening_hours": {
-      "periods": [
-        {
-          "open": {
-            "day": 1,
-            "hour": 11,
-            "minute": 0
-          },
-          "close": {
-            "day": 1,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 11,
-            "minute": 0
-          },
-          "close": {
-            "day": 2,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 3,
-            "hour": 11,
-            "minute": 0
-          },
-          "close": {
-            "day": 3,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 11,
-            "minute": 0
-          },
-          "close": {
-            "day": 4,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 5,
-            "hour": 11,
-            "minute": 0
-          },
-          "close": {
-            "day": 5,
-            "hour": 22,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 6,
-            "hour": 11,
-            "minute": 0
-          },
-          "close": {
-            "day": 6,
-            "hour": 22,
-            "minute": 0
-          }
-        }
-      ],
-      "weekday_text": [
-        "יום ראשון: סגור",
-        "יום שני: 11:00–22:00",
-        "יום שלישי: 11:00–22:00",
-        "יום רביעי: 11:00–22:00",
-        "יום חמישי: 11:00–22:00",
-        "יום שישי: 11:00–22:00",
-        "יום שבת: 11:00–22:00"
-      ]
-    },
-    "google_meta": {
-      "phone": "054-948-8193",
-      "website": "https://m.facebook.com/babacimtlv/?locale2=he_IL",
-      "price_level": "₪₪"
-    }
-  },
-  {
-    "id": 70,
-    "name": "שווארמה ולרי הקוסם",
-    "city": "קרית מוצקין",
-    "region": "north",
-    "platform_id": "שווארמה_ולרי_הקוסם_קרית_מוצקין",
-    "address": "שדרות ויצמן 44",
-    "lat": 32.8343153,
-    "lng": 35.0793222,
-    "google_place_id": "ChIJNUYVuaW3HRURsu0lwhvqWkw",
-    "national_rank": 120,
-    "bayesian_average": 81.3,
-    "last_score": 69.2,
-    "total_reviews": 10,
-    "google_rating": 4.6,
-    "google_ratings_total": 212,
-    "wolt_rating": null,
-    "tenbis_rating": 3.6,
-    "opening_hours": {
-      "periods": [
-        {
-          "open": {
-            "day": 0,
-            "hour": 9,
-            "minute": 0
-          },
-          "close": {
-            "day": 0,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 1,
-            "hour": 9,
-            "minute": 0
-          },
-          "close": {
-            "day": 1,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 2,
-            "hour": 9,
-            "minute": 0
-          },
-          "close": {
-            "day": 2,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 3,
-            "hour": 9,
-            "minute": 0
-          },
-          "close": {
-            "day": 3,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 4,
-            "hour": 9,
-            "minute": 0
-          },
-          "close": {
-            "day": 4,
-            "hour": 17,
-            "minute": 0
-          }
-        },
-        {
-          "open": {
-            "day": 5,
-            "hour": 9,
-            "minute": 0
-          },
-          "close": {
-            "day": 5,
-            "hour": 15,
-            "minute": 0
-          }
-        }
-      ],
-      "weekday_text": [
-        "יום ראשון: 9:00–17:00",
-        "יום שני: 9:00–17:00",
-        "יום שלישי: 9:00–17:00",
-        "יום רביעי: 9:00–17:00",
-        "יום חמישי: 9:00–17:00",
-        "יום שישי: 9:00–15:00",
-        "יום שבת: סגור"
-      ]
-    },
-    "google_meta": {
-      "phone": "04-647-5055",
-      "price_level": "₪"
     }
   },
   {
@@ -16254,7 +16254,7 @@
     "google_place_id": "ChIJB12q45BLHRUR0C-QeYfvNO0",
     "national_rank": 149,
     "bayesian_average": 80.2,
-    "last_score": 82.9,
+    "last_score": 83.0,
     "total_reviews": 7,
     "google_rating": 4.7,
     "google_ratings_total": 50,
@@ -19124,7 +19124,7 @@
     "google_place_id": "ChIJF75cdGC9AhURk1HSvMB8A0k",
     "national_rank": 176,
     "bayesian_average": 79.1,
-    "last_score": 76.0,
+    "last_score": 76.1,
     "total_reviews": 7,
     "google_rating": 4.4,
     "google_ratings_total": 40,
@@ -21707,7 +21707,7 @@
     "google_place_id": "ChIJLQ6Pi2ujAhUReu6HBjtv6po",
     "national_rank": 201,
     "bayesian_average": 77.2,
-    "last_score": 52.5,
+    "last_score": 52.4,
     "total_reviews": 14,
     "google_rating": 4.1,
     "google_ratings_total": 1993,
@@ -22120,6 +22120,107 @@
     }
   },
   {
+    "id": 30,
+    "name": "דבוש שווארמה קרליבך",
+    "city": "תל אביב",
+    "region": "center",
+    "platform_id": "דבוש_שווארמה_קרליבך_תל_אביב",
+    "address": "קרליבך 1",
+    "lat": 32.066334399999995,
+    "lng": 34.7834256,
+    "google_place_id": "ChIJCQhuZgJLHRUR_foUN4pWHsI",
+    "national_rank": 205,
+    "bayesian_average": 77.1,
+    "last_score": 27.2,
+    "total_reviews": 8,
+    "google_rating": 4.2,
+    "google_ratings_total": 294,
+    "wolt_rating": 8.8,
+    "tenbis_rating": 4.0,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 18,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 18,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 18,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 18,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 18,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 11:00–18:00",
+        "יום שני: 11:00–18:00",
+        "יום שלישי: 11:00–18:00",
+        "יום רביעי: 11:00–18:00",
+        "יום חמישי: 11:00–18:00",
+        "יום שישי: סגור",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "03-691-2175",
+      "website": "https://www.dabush.co.il/",
+      "price_level": "₪",
+      "dine_in": true,
+      "takeout": true,
+      "outdoor_seating": true,
+      "wheelchair": true
+    }
+  },
+  {
     "id": 85,
     "name": "השמן של השוק",
     "city": "ירושלים",
@@ -22129,7 +22230,7 @@
     "lat": 31.784320100000002,
     "lng": 35.2115352,
     "google_place_id": "ChIJY_rNWCfXAhURMszDiKvuaIs",
-    "national_rank": 205,
+    "national_rank": 206,
     "bayesian_average": 77.1,
     "last_score": 67.4,
     "total_reviews": 9,
@@ -22252,7 +22353,7 @@
     "lat": 32.328189,
     "lng": 34.858239999999995,
     "google_place_id": "ChIJsURLN6pqHRUR202hl2juCQE",
-    "national_rank": 206,
+    "national_rank": 207,
     "bayesian_average": 77.0,
     "last_score": 75.8,
     "total_reviews": 6,
@@ -22355,6 +22456,102 @@
     }
   },
   {
+    "id": 145,
+    "name": "השווארמה של אילן",
+    "city": "אשדוד",
+    "region": "south",
+    "platform_id": "השווארמה_של_אילן_אשדוד",
+    "address": "שבי ציון 131",
+    "lat": 31.807984899999997,
+    "lng": 34.6458987,
+    "google_place_id": "ChIJaXdiWwmjAhURMOg9-e1YDEM",
+    "national_rank": 208,
+    "bayesian_average": 76.9,
+    "last_score": 73.2,
+    "total_reviews": 5,
+    "google_rating": 4.1,
+    "google_ratings_total": 139,
+    "wolt_rating": null,
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 0,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 1,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 2,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 3,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 4,
+            "hour": 21,
+            "minute": 30
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 9:30–21:30",
+        "יום שני: 9:30–21:30",
+        "יום שלישי: 9:30–21:30",
+        "יום רביעי: 9:30–21:30",
+        "יום חמישי: 9:30–21:30",
+        "יום שישי: סגור",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "8522090",
+      "price_level": "₪₪"
+    }
+  },
+  {
     "id": 376,
     "name": "שווארמה רוברט",
     "city": "תל אביב",
@@ -22364,7 +22561,7 @@
     "lat": 32.0545654,
     "lng": 34.762839299999996,
     "google_place_id": "ChIJC8Ki2iVNHRURm50Ensujwvo",
-    "national_rank": 207,
+    "national_rank": 209,
     "bayesian_average": 76.8,
     "last_score": 68.9,
     "total_reviews": 28,
@@ -22489,7 +22686,7 @@
     "lat": 32.321064899999996,
     "lng": 34.8676074,
     "google_place_id": "ChIJ-8NTd_4_HRURHzwywWNJ688",
-    "national_rank": 208,
+    "national_rank": 210,
     "bayesian_average": 76.7,
     "last_score": 65.0,
     "total_reviews": 6,
@@ -22598,7 +22795,7 @@
     "lat": 32.1461945,
     "lng": 34.838536,
     "google_place_id": "ChIJgxXkEUdIHRURbdO0To0kO48",
-    "national_rank": 209,
+    "national_rank": 211,
     "bayesian_average": 76.7,
     "last_score": 58.4,
     "total_reviews": 8,
@@ -22707,7 +22904,7 @@
     "lat": 32.0874945,
     "lng": 34.803564699999995,
     "google_place_id": "ChIJva6zVV1LHRURzFCUlwdsmJQ",
-    "national_rank": 210,
+    "national_rank": 212,
     "bayesian_average": 76.7,
     "last_score": 38.1,
     "total_reviews": 6,
@@ -22806,7 +23003,7 @@
     "lat": 31.7749335,
     "lng": 35.1867225,
     "google_place_id": "ChIJN4shNGzXAhURQSGXHLnrLWg",
-    "national_rank": 211,
+    "national_rank": 213,
     "bayesian_average": 76.6,
     "last_score": 53.8,
     "total_reviews": 15,
@@ -22915,9 +23112,9 @@
     "lat": 32.0188856,
     "lng": 34.745067899999995,
     "google_place_id": "ChIJCaP56hazAhUROq1Dc7afzS4",
-    "national_rank": 212,
+    "national_rank": 214,
     "bayesian_average": 76.5,
-    "last_score": 30.4,
+    "last_score": 30.3,
     "total_reviews": 14,
     "google_rating": 4.1,
     "google_ratings_total": 1256,
@@ -23024,9 +23221,9 @@
     "lat": 31.922427899999995,
     "lng": 34.9679752,
     "google_place_id": "ChIJt1_8e_zNAhUR5RRYQWNAQIE",
-    "national_rank": 213,
+    "national_rank": 215,
     "bayesian_average": 76.5,
-    "last_score": 45.0,
+    "last_score": 44.9,
     "total_reviews": 11,
     "google_rating": 4.1,
     "google_ratings_total": 104,
@@ -23137,7 +23334,7 @@
     "lat": 32.0703562,
     "lng": 34.782426099999995,
     "google_place_id": "ChIJo9eX98xLHRURKKmn6xrL-vQ",
-    "national_rank": 214,
+    "national_rank": 216,
     "bayesian_average": 76.4,
     "last_score": 55.2,
     "total_reviews": 17,
@@ -23257,7 +23454,7 @@
     "lat": 31.9637125,
     "lng": 34.7991579,
     "google_place_id": "ChIJ77TjBz-0AhURmwt0DgrUh_k",
-    "national_rank": 215,
+    "national_rank": 217,
     "bayesian_average": 76.4,
     "last_score": 41.8,
     "total_reviews": 10,
@@ -23366,7 +23563,7 @@
     "lat": 32.8266667,
     "lng": 34.987777799999996,
     "google_place_id": "ChIJhRREwM67HRURwLmGxUh-gAk",
-    "national_rank": 216,
+    "national_rank": 218,
     "bayesian_average": 76.3,
     "last_score": 77.0,
     "total_reviews": 5,
@@ -23385,7 +23582,7 @@
     "lat": 32.903727499999995,
     "lng": 35.281296399999995,
     "google_place_id": "ChIJ2xyFHKg1HBURAF7XdBkZ20Q",
-    "national_rank": 217,
+    "national_rank": 219,
     "bayesian_average": 76.3,
     "last_score": 57.3,
     "total_reviews": 19,
@@ -23471,63 +23668,6 @@
     }
   },
   {
-    "id": 449,
-    "name": "אגבבה שווארמה שמש",
-    "city": "באר יעקב",
-    "region": "shfela",
-    "platform_id": "אגבבה_שווארמה_שמש_באר_יעקב",
-    "address": "יהלום 3",
-    "lat": 31.943931,
-    "lng": 34.834510099999996,
-    "google_place_id": "ChIJHaXMW9u1AhURJasP_FR4oco",
-    "national_rank": 218,
-    "bayesian_average": 76.3,
-    "last_score": 63.7,
-    "total_reviews": 5,
-    "google_rating": 4.2,
-    "google_ratings_total": 373,
-    "wolt_rating": 7.4,
-    "tenbis_rating": 4.2
-  },
-  {
-    "id": 24,
-    "name": "שווארמה הכרמל",
-    "city": "תל אביב",
-    "region": "center",
-    "platform_id": "שווארמה_הכרמל_תל_אביב",
-    "address": "דניאל 25",
-    "lat": 32.0676819,
-    "lng": 34.7662055,
-    "google_place_id": "ChIJpx4-X4RMHRURIvq4MnbB3ng",
-    "national_rank": 219,
-    "bayesian_average": 76.2,
-    "last_score": 53.4,
-    "total_reviews": 7,
-    "google_rating": 4.0,
-    "google_ratings_total": 282,
-    "wolt_rating": 8.0,
-    "tenbis_rating": 4.3
-  },
-  {
-    "id": 114,
-    "name": "אקסטרא דונר",
-    "city": "ראשון לציון",
-    "region": "shfela",
-    "platform_id": "אקסטרא_דונר_ראשון_לציון",
-    "address": "רוטשילד 36",
-    "lat": 31.963988599999997,
-    "lng": 34.8031857,
-    "google_place_id": "ChIJJ3pJbcO1AhURful5Ts7AgnA",
-    "national_rank": 220,
-    "bayesian_average": 76.2,
-    "last_score": 77.1,
-    "total_reviews": 5,
-    "google_rating": 4.1,
-    "google_ratings_total": 69,
-    "wolt_rating": null,
-    "tenbis_rating": null
-  },
-  {
     "id": 143,
     "name": "שווארמה גרבולי",
     "city": "אשקלון",
@@ -23537,7 +23677,7 @@
     "lat": 31.659007199999998,
     "lng": 34.6008756,
     "google_place_id": "ChIJObHFneSbAhURELX2DGTBZtM",
-    "national_rank": 221,
+    "national_rank": 220,
     "bayesian_average": 76.2,
     "last_score": 41.7,
     "total_reviews": 7,
@@ -23648,44 +23788,6 @@
     }
   },
   {
-    "id": 30,
-    "name": "דבוש שווארמה קרליבך",
-    "city": "תל אביב",
-    "region": "center",
-    "platform_id": "דבוש_שווארמה_קרליבך_תל_אביב",
-    "address": "קרליבך 1",
-    "lat": 32.066334399999995,
-    "lng": 34.7834256,
-    "google_place_id": "ChIJCQhuZgJLHRUR_foUN4pWHsI",
-    "national_rank": 222,
-    "bayesian_average": 76.1,
-    "last_score": 23.4,
-    "total_reviews": 7,
-    "google_rating": 4.1,
-    "google_ratings_total": 285,
-    "wolt_rating": 8.8,
-    "tenbis_rating": 4.0
-  },
-  {
-    "id": 51,
-    "name": "שווארמה חאזן צומת קרית אתא",
-    "city": "חיפה",
-    "region": "north",
-    "platform_id": "שווארמה_חאזן_צומת_קרית_אתא_חיפה",
-    "address": "חלוצי התעשייה 2 (צומת קרית אתא)",
-    "lat": 32.811150999999995,
-    "lng": 35.068417,
-    "google_place_id": "ChIJRcVarM2wHRURpNB9uRPS4-g",
-    "national_rank": 223,
-    "bayesian_average": 76.1,
-    "last_score": 38.2,
-    "total_reviews": 5,
-    "google_rating": 4.1,
-    "google_ratings_total": 904,
-    "wolt_rating": null,
-    "tenbis_rating": null
-  },
-  {
     "id": 229,
     "name": "שווארמה זוהר",
     "city": "חדרה",
@@ -23695,33 +23797,449 @@
     "lat": 32.4364215,
     "lng": 34.9207155,
     "google_place_id": "ChIJ6R8vmUUSHRURkmgNINqFOD0",
-    "national_rank": 224,
-    "bayesian_average": 76.1,
-    "last_score": 66.5,
+    "national_rank": 221,
+    "bayesian_average": 76.2,
+    "last_score": 66.3,
     "total_reviews": 5,
     "google_rating": 4.2,
-    "google_ratings_total": 61,
+    "google_ratings_total": 62,
     "wolt_rating": null,
-    "tenbis_rating": null
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 21,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 21,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 21,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 21,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 21,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 15,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:00–21:00",
+        "יום שני: 10:00–21:00",
+        "יום שלישי: 10:00–21:00",
+        "יום רביעי: 10:00–21:00",
+        "יום חמישי: 10:00–21:00",
+        "יום שישי: 10:00–15:00",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "04-624-7888",
+      "website": "https://facebook.com/shawarmazohar",
+      "price_level": "₪",
+      "dine_in": true,
+      "takeout": true,
+      "outdoor_seating": true,
+      "wheelchair": true
+    }
   },
   {
-    "id": 438,
-    "name": "אגבבה שווארמה שמש",
-    "city": "רחובות",
-    "region": "shfela",
-    "platform_id": "אגבבה_שווארמה_שמש_רחובות",
-    "address": "הרצל 168",
-    "lat": 31.8950981,
-    "lng": 34.811510399999996,
-    "google_place_id": "ChIJFfOwTZ-3AhURx2IgDVffL2Q",
-    "national_rank": 225,
+    "id": 24,
+    "name": "שווארמה הכרמל",
+    "city": "תל אביב",
+    "region": "center",
+    "platform_id": "שווארמה_הכרמל_תל_אביב",
+    "address": "דניאל 25",
+    "lat": 32.0676819,
+    "lng": 34.7662055,
+    "google_place_id": "ChIJpx4-X4RMHRURIvq4MnbB3ng",
+    "national_rank": 222,
     "bayesian_average": 76.1,
-    "last_score": 59.9,
-    "total_reviews": 18,
+    "last_score": 52.2,
+    "total_reviews": 9,
     "google_rating": 4.0,
-    "google_ratings_total": 221,
-    "wolt_rating": 7.6,
-    "tenbis_rating": 4.4
+    "google_ratings_total": 288,
+    "wolt_rating": 8.0,
+    "tenbis_rating": 4.3,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 1,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 2,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 3,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 4,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 5,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 9,
+            "minute": 30
+          },
+          "close": {
+            "day": 5,
+            "hour": 16,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 9:30–2:00",
+        "יום שני: 9:30–2:00",
+        "יום שלישי: 9:30–2:00",
+        "יום רביעי: 9:30–2:00",
+        "יום חמישי: 9:30–2:00",
+        "יום שישי: 9:30–16:00",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "053-491-9771",
+      "website": "https://wolt.com/he/ISR/tel-aviv/restaurant/shawarma-hacarmel-kosher",
+      "price_level": "₪₪",
+      "dine_in": true,
+      "takeout": true,
+      "delivery": true,
+      "outdoor_seating": true,
+      "wheelchair": true
+    }
+  },
+  {
+    "id": 114,
+    "name": "אקסטרא דונר",
+    "city": "ראשון לציון",
+    "region": "shfela",
+    "platform_id": "אקסטרא_דונר_ראשון_לציון",
+    "address": "רוטשילד 36",
+    "lat": 31.963988599999997,
+    "lng": 34.8031857,
+    "google_place_id": "ChIJJ3pJbcO1AhURful5Ts7AgnA",
+    "national_rank": 223,
+    "bayesian_average": 76.1,
+    "last_score": 74.7,
+    "total_reviews": 6,
+    "google_rating": 4.1,
+    "google_ratings_total": 69,
+    "wolt_rating": null,
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 21,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 15,
+            "minute": 30
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 9:00–21:30",
+        "יום שני: 9:00–21:30",
+        "יום שלישי: 9:00–21:30",
+        "יום רביעי: 9:00–21:30",
+        "יום חמישי: 9:00–21:30",
+        "יום שישי: 9:00–15:30",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "03-620-7673",
+      "price_level": "₪₪",
+      "dine_in": true,
+      "takeout": true,
+      "delivery": true,
+      "outdoor_seating": true,
+      "wheelchair": true
+    }
+  },
+  {
+    "id": 449,
+    "name": "אגבבה שווארמה שמש",
+    "city": "באר יעקב",
+    "region": "shfela",
+    "platform_id": "אגבבה_שווארמה_שמש_באר_יעקב",
+    "address": "יהלום 3",
+    "lat": 31.9438283,
+    "lng": 34.8345821,
+    "google_place_id": "ChIJHaXMW9u1AhURJasP_FR4oco",
+    "national_rank": 224,
+    "bayesian_average": 76.1,
+    "last_score": 60.9,
+    "total_reviews": 6,
+    "google_rating": 4.2,
+    "google_ratings_total": 373,
+    "wolt_rating": 7.4,
+    "tenbis_rating": 4.2,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 17,
+            "minute": 20
+          },
+          "close": {
+            "day": 6,
+            "hour": 23,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 11:00–23:00",
+        "יום שני: 11:00–23:00",
+        "יום שלישי: 11:00–23:00",
+        "יום רביעי: 11:00–23:00",
+        "יום חמישי: 11:00–23:00",
+        "יום שישי: סגור",
+        "יום שבת: 17:20–23:00"
+      ]
+    },
+    "google_meta": {
+      "phone": "08-856-5139",
+      "website": "https://beeryakov.pizzashemesh.co.il/",
+      "price_level": "₪",
+      "dine_in": true,
+      "takeout": true,
+      "delivery": true,
+      "outdoor_seating": true,
+      "wheelchair": true
+    }
   },
   {
     "id": 58,
@@ -23733,7 +24251,7 @@
     "lat": 32.811227599999995,
     "lng": 35.0687014,
     "google_place_id": "ChIJiX5lTsywHRUR0cLu20O-2dQ",
-    "national_rank": 226,
+    "national_rank": 225,
     "bayesian_average": 76.0,
     "last_score": 39.8,
     "total_reviews": 8,
@@ -23858,14 +24376,104 @@
     "lat": 32.7828261,
     "lng": 35.0141285,
     "google_place_id": "ChIJOY2zYs27HRURjkVEB6hk3hY",
-    "national_rank": 227,
+    "national_rank": 226,
     "bayesian_average": 76.0,
     "last_score": 51.3,
     "total_reviews": 5,
     "google_rating": 4.0,
-    "google_ratings_total": 146,
+    "google_ratings_total": 149,
     "wolt_rating": 8.4,
-    "tenbis_rating": null
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 0,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 1,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 2,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 3,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 4,
+            "hour": 22,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 5,
+            "hour": 15,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:30–22:00",
+        "יום שני: 10:30–22:00",
+        "יום שלישי: 10:30–22:00",
+        "יום רביעי: 10:30–22:00",
+        "יום חמישי: 10:30–22:00",
+        "יום שישי: 10:30–15:00",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "04-869-1446",
+      "website": "https://www.facebook.com/twinsshawarmahaifa/",
+      "price_level": "₪₪"
+    }
   },
   {
     "id": 128,
@@ -23877,14 +24485,92 @@
     "lat": 32.090500399999996,
     "lng": 34.8600375,
     "google_place_id": "ChIJzenttoNJHRURquXDGDS864Q",
-    "national_rank": 228,
+    "national_rank": 227,
     "bayesian_average": 76.0,
     "last_score": 33.7,
     "total_reviews": 5,
     "google_rating": 4.3,
-    "google_ratings_total": 366,
+    "google_ratings_total": 368,
     "wolt_rating": 7.8,
-    "tenbis_rating": null
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 0,
+            "hour": 20,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 1,
+            "hour": 20,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 2,
+            "hour": 21,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 3,
+            "hour": 20,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 4,
+            "hour": 20,
+            "minute": 30
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:30–20:30",
+        "יום שני: 10:30–20:30",
+        "יום שלישי: 10:30–21:00",
+        "יום רביעי: 10:30–20:30",
+        "יום חמישי: 10:30–20:30",
+        "יום שישי: סגור",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "077-980-0303",
+      "website": "https://orders.beecommcloud.com/#/init/69d4c19611adc91bb54c9205",
+      "price_level": "₪₪"
+    }
   },
   {
     "id": 436,
@@ -23896,33 +24582,104 @@
     "lat": 31.890243,
     "lng": 34.81283,
     "google_place_id": "ChIJF-RAEgW3AhURFuGsEdEx18I",
-    "national_rank": 229,
+    "national_rank": 228,
     "bayesian_average": 76.0,
     "last_score": 35.9,
     "total_reviews": 11,
     "google_rating": 4.1,
-    "google_ratings_total": 775,
+    "google_ratings_total": 777,
     "wolt_rating": 8.2,
-    "tenbis_rating": 4.2
-  },
-  {
-    "id": 145,
-    "name": "השווארמה של אילן",
-    "city": "אשדוד",
-    "region": "south",
-    "platform_id": "השווארמה_של_אילן_אשדוד",
-    "address": "שבי ציון 131",
-    "lat": 31.807984899999997,
-    "lng": 34.6458987,
-    "google_place_id": "ChIJaXdiWwmjAhURMOg9-e1YDEM",
-    "national_rank": 230,
-    "bayesian_average": 75.9,
-    "last_score": 73.2,
-    "total_reviews": 5,
-    "google_rating": 4.0,
-    "google_ratings_total": 140,
-    "wolt_rating": null,
-    "tenbis_rating": null
+    "tenbis_rating": 4.2,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 9,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 0,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 19,
+            "minute": 0
+          },
+          "close": {
+            "day": 6,
+            "hour": 23,
+            "minute": 30
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 9:00–23:00",
+        "יום שני: 9:00–23:00",
+        "יום שלישי: 9:00–23:00",
+        "יום רביעי: 9:00–23:00",
+        "יום חמישי: 9:00–0:00",
+        "יום שישי: סגור",
+        "יום שבת: 19:00–23:30"
+      ]
+    },
+    "google_meta": {
+      "phone": "08-910-4133",
+      "website": "https://tabitisrael.co.il/tabit-order?siteName=haturki&step=enter",
+      "price_level": "₪₪"
+    }
   },
   {
     "id": 430,
@@ -23934,14 +24691,102 @@
     "lat": 31.967551999999998,
     "lng": 34.7852707,
     "google_place_id": "ChIJu2dQ9ha1AhURckBSQn9i9l0",
-    "national_rank": 231,
+    "national_rank": 229,
     "bayesian_average": 75.9,
     "last_score": 62.7,
     "total_reviews": 7,
     "google_rating": 3.7,
     "google_ratings_total": 23,
     "wolt_rating": 9.0,
-    "tenbis_rating": 4.0
+    "tenbis_rating": 4.0,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 45
+          },
+          "close": {
+            "day": 0,
+            "hour": 19,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 45
+          },
+          "close": {
+            "day": 1,
+            "hour": 19,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 45
+          },
+          "close": {
+            "day": 2,
+            "hour": 19,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 45
+          },
+          "close": {
+            "day": 3,
+            "hour": 19,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 45
+          },
+          "close": {
+            "day": 4,
+            "hour": 19,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 14,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:45–19:30",
+        "יום שני: 10:45–19:30",
+        "יום שלישי: 10:45–19:30",
+        "יום רביעי: 10:45–19:30",
+        "יום חמישי: 10:45–19:30",
+        "יום שישי: 10:00–14:00",
+        "יום שבת: סגור"
+      ]
+    },
+    "google_meta": {
+      "phone": "03-755-5777"
+    }
   },
   {
     "id": 44,
@@ -23953,14 +24798,242 @@
     "lat": 32.8035689,
     "lng": 34.9866844,
     "google_place_id": "ChIJFwOFqqm7HRURA_A5lJEPZh4",
-    "national_rank": 232,
+    "national_rank": 230,
     "bayesian_average": 75.7,
     "last_score": 38.6,
     "total_reviews": 13,
     "google_rating": 4.2,
-    "google_ratings_total": 669,
+    "google_ratings_total": 677,
     "wolt_rating": 8.0,
-    "tenbis_rating": 4.0
+    "tenbis_rating": 4.0,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 0,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 1,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 2,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 3,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 4,
+            "hour": 23,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 10,
+            "minute": 30
+          },
+          "close": {
+            "day": 6,
+            "hour": 2,
+            "minute": 30
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 12,
+            "minute": 0
+          },
+          "close": {
+            "day": 6,
+            "hour": 23,
+            "minute": 30
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:30–23:30",
+        "יום שני: 10:30–23:30",
+        "יום שלישי: 10:30–23:30",
+        "יום רביעי: 10:30–23:30",
+        "יום חמישי: 10:30–23:30",
+        "יום שישי: 10:30–2:30",
+        "יום שבת: 12:00–23:30"
+      ]
+    },
+    "google_meta": {
+      "phone": "04-824-7606",
+      "website": "https://shawarmabilli.co.il/",
+      "price_level": "₪"
+    }
+  },
+  {
+    "id": 51,
+    "name": "שווארמה חאזן צומת קרית אתא",
+    "city": "חיפה",
+    "region": "north",
+    "platform_id": "שווארמה_חאזן_צומת_קרית_אתא_חיפה",
+    "address": "חלוצי התעשייה 2 (צומת קרית אתא)",
+    "lat": 32.811150999999995,
+    "lng": 35.068417,
+    "google_place_id": "ChIJRcVarM2wHRURpNB9uRPS4-g",
+    "national_rank": 231,
+    "bayesian_average": 75.7,
+    "last_score": 33.6,
+    "total_reviews": 6,
+    "google_rating": 4.1,
+    "google_ratings_total": 906,
+    "wolt_rating": null,
+    "tenbis_rating": null,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 2,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 17,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 10,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 1,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 10:00–2:00",
+        "יום שני: 10:00–2:00",
+        "יום שלישי: 10:00–2:00",
+        "יום רביעי: 10:00–2:00",
+        "יום חמישי: 10:00–2:00",
+        "יום שישי: 10:00–17:00",
+        "יום שבת: 10:00–1:00"
+      ]
+    },
+    "google_meta": {
+      "phone": "04-840-5144",
+      "website": "https://israelbusinessguide.com/catalog/hayfa/shawarma_hazan_haifa/",
+      "price_level": "₪₪",
+      "dine_in": true,
+      "takeout": true,
+      "delivery": true,
+      "outdoor_seating": true,
+      "wheelchair": true
+    }
   },
   {
     "id": 73,
@@ -23972,33 +25045,18 @@
     "lat": 31.7822268,
     "lng": 35.21918,
     "google_place_id": "ChIJ35YVbe8pAxUR5ybJFteQ6CI",
-    "national_rank": 233,
+    "national_rank": 232,
     "bayesian_average": 75.7,
     "last_score": 39.9,
     "total_reviews": 5,
     "google_rating": 4.2,
-    "google_ratings_total": 108,
+    "google_ratings_total": 112,
     "wolt_rating": null,
-    "tenbis_rating": null
-  },
-  {
-    "id": 125,
-    "name": "יאשקה שווארמה",
-    "city": "פתח תקווה",
-    "region": "center",
-    "platform_id": "יאשקה_שווארמה_פתח_תקווה",
-    "address": "אבשלום גיסין 15",
-    "lat": 32.0978573,
-    "lng": 34.8818798,
-    "google_place_id": "ChIJKWknaHc3HRUROyPqu1mvS-o",
-    "national_rank": 234,
-    "bayesian_average": 75.7,
-    "last_score": 79.0,
-    "total_reviews": 12,
-    "google_rating": 3.6,
-    "google_ratings_total": 329,
-    "wolt_rating": 8.4,
-    "tenbis_rating": 3.8
+    "tenbis_rating": null,
+    "google_meta": {
+      "website": "https://easy.co.il/page/10058549",
+      "price_level": "₪₪"
+    }
   },
   {
     "id": 137,
@@ -24010,9 +25068,9 @@
     "lat": 32.055143799999996,
     "lng": 34.8633686,
     "google_place_id": "ChIJ0T7r44c1HRUR7AdrAiIVGOg",
-    "national_rank": 235,
+    "national_rank": 233,
     "bayesian_average": 75.6,
-    "last_score": 46.7,
+    "last_score": 46.6,
     "total_reviews": 14,
     "google_rating": 3.6,
     "google_ratings_total": 428,
@@ -24029,7 +25087,7 @@
     "lat": 32.112411099999996,
     "lng": 34.7866265,
     "google_place_id": "ChIJ9V24HwBJHRURAEx_uzpqQj0",
-    "national_rank": 236,
+    "national_rank": 234,
     "bayesian_average": 75.6,
     "last_score": 86.2,
     "total_reviews": 5,
@@ -24048,7 +25106,7 @@
     "lat": 32.119043399999995,
     "lng": 34.7958491,
     "google_place_id": "ChIJh_DgNQBJHRURtq4evVns_r0",
-    "national_rank": 237,
+    "national_rank": 235,
     "bayesian_average": 75.6,
     "last_score": 67.7,
     "total_reviews": 10,
@@ -24067,7 +25125,7 @@
     "lat": 32.3261116,
     "lng": 34.8590328,
     "google_place_id": "ChIJVVVVVapqHRUR6-n2VtFvBYk",
-    "national_rank": 238,
+    "national_rank": 236,
     "bayesian_average": 75.5,
     "last_score": 35.5,
     "total_reviews": 11,
@@ -24086,7 +25144,7 @@
     "lat": 32.1613453,
     "lng": 34.8084548,
     "google_place_id": "ChIJPVxRwPJIHRUR_fZtoXj2c7s",
-    "national_rank": 239,
+    "national_rank": 237,
     "bayesian_average": 75.5,
     "last_score": 56.8,
     "total_reviews": 5,
@@ -24105,7 +25163,7 @@
     "lat": 31.635554399999997,
     "lng": 34.7722249,
     "google_place_id": "ChIJ2Q4PPQ-XAhURL0JwPcnHpq8",
-    "national_rank": 240,
+    "national_rank": 238,
     "bayesian_average": 75.5,
     "last_score": 73.0,
     "total_reviews": 5,
@@ -24124,7 +25182,7 @@
     "lat": 32.317680599999996,
     "lng": 34.8575983,
     "google_place_id": "ChIJo9xsZAZAHRURKxGlTqma8Ik",
-    "national_rank": 241,
+    "national_rank": 239,
     "bayesian_average": 75.4,
     "last_score": 49.9,
     "total_reviews": 5,
@@ -24143,7 +25201,7 @@
     "lat": 31.752477600000002,
     "lng": 35.2137451,
     "google_place_id": "ChIJMc5X1EnXAhURRMwBFYFNGbw",
-    "national_rank": 242,
+    "national_rank": 240,
     "bayesian_average": 75.4,
     "last_score": 35.1,
     "total_reviews": 15,
@@ -24269,7 +25327,7 @@
     "lat": 32.3107191,
     "lng": 34.8697918,
     "google_place_id": "ChIJhxTjfwA_HRURNZMn0Q82UUs",
-    "national_rank": 243,
+    "national_rank": 241,
     "bayesian_average": 75.4,
     "last_score": 50.2,
     "total_reviews": 8,
@@ -24277,6 +25335,120 @@
     "google_ratings_total": 44,
     "wolt_rating": 8.4,
     "tenbis_rating": 4.2
+  },
+  {
+    "id": 438,
+    "name": "אגבבה שווארמה שמש",
+    "city": "רחובות",
+    "region": "shfela",
+    "platform_id": "אגבבה_שווארמה_שמש_רחובות",
+    "address": "הרצל 168",
+    "lat": 31.8950981,
+    "lng": 34.811510399999996,
+    "google_place_id": "ChIJFfOwTZ-3AhURx2IgDVffL2Q",
+    "national_rank": 242,
+    "bayesian_average": 75.3,
+    "last_score": 53.0,
+    "total_reviews": 20,
+    "google_rating": 4.0,
+    "google_ratings_total": 229,
+    "wolt_rating": 7.6,
+    "tenbis_rating": 4.4,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 0,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 0,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 4,
+            "hour": 0,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 0,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 20,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 0,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 11:00–23:00",
+        "יום שני: 11:00–0:00",
+        "יום שלישי: 11:00–0:00",
+        "יום רביעי: 11:00–0:00",
+        "יום חמישי: 11:00–0:00",
+        "יום שישי: סגור",
+        "יום שבת: 20:00–0:00"
+      ]
+    },
+    "google_meta": {
+      "phone": "08-651-2286",
+      "website": "https://shawarmashemesh.co.il/",
+      "price_level": "₪₪",
+      "dine_in": true,
+      "takeout": true,
+      "delivery": true,
+      "outdoor_seating": true,
+      "wheelchair": true
+    }
   },
   {
     "id": 6,
@@ -24288,7 +25460,7 @@
     "lat": 32.0557689,
     "lng": 34.7564663,
     "google_place_id": "ChIJEfNpgspMHRUR3f_parlofls",
-    "national_rank": 244,
+    "national_rank": 243,
     "bayesian_average": 75.2,
     "last_score": 64.8,
     "total_reviews": 8,
@@ -24413,7 +25585,7 @@
     "lat": 32.2560226,
     "lng": 34.8777003,
     "google_place_id": "ChIJh2tPkkM_HRURBuz_lZ9ve1U",
-    "national_rank": 245,
+    "national_rank": 244,
     "bayesian_average": 75.2,
     "last_score": 39.5,
     "total_reviews": 5,
@@ -24432,7 +25604,7 @@
     "lat": 31.988461899999997,
     "lng": 34.7714553,
     "google_place_id": "ChIJ1TlUCoazAhUR1sncZrV9H1I",
-    "national_rank": 246,
+    "national_rank": 245,
     "bayesian_average": 75.2,
     "last_score": 30.7,
     "total_reviews": 5,
@@ -24451,7 +25623,7 @@
     "lat": 32.2832648,
     "lng": 34.8613705,
     "google_place_id": "ChIJp8EzJYBAHRURr8lMrq1AHuc",
-    "national_rank": 247,
+    "national_rank": 246,
     "bayesian_average": 75.1,
     "last_score": 21.9,
     "total_reviews": 8,
@@ -24470,7 +25642,7 @@
     "lat": 32.116531,
     "lng": 34.7969566,
     "google_place_id": "ChIJH_1RQsBJHRUR7BxNZZbaWnM",
-    "national_rank": 248,
+    "national_rank": 247,
     "bayesian_average": 75.0,
     "last_score": 47.8,
     "total_reviews": 9,
@@ -24478,6 +25650,127 @@
     "google_ratings_total": 412,
     "wolt_rating": 7.4,
     "tenbis_rating": null
+  },
+  {
+    "id": 125,
+    "name": "יאשקה שווארמה",
+    "city": "פתח תקווה",
+    "region": "center",
+    "platform_id": "יאשקה_שווארמה_פתח_תקווה",
+    "address": "אבשלום גיסין 15",
+    "lat": 32.0978573,
+    "lng": 34.8818798,
+    "google_place_id": "ChIJKWknaHc3HRUROyPqu1mvS-o",
+    "national_rank": 248,
+    "bayesian_average": 75.0,
+    "last_score": 79.0,
+    "total_reviews": 12,
+    "google_rating": 3.5,
+    "google_ratings_total": 333,
+    "wolt_rating": 8.4,
+    "tenbis_rating": 3.8,
+    "opening_hours": {
+      "periods": [
+        {
+          "open": {
+            "day": 0,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 0,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 1,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 1,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 2,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 2,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 3,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 3,
+            "hour": 23,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 4,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 0,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 5,
+            "hour": 11,
+            "minute": 0
+          },
+          "close": {
+            "day": 5,
+            "hour": 15,
+            "minute": 0
+          }
+        },
+        {
+          "open": {
+            "day": 6,
+            "hour": 18,
+            "minute": 30
+          },
+          "close": {
+            "day": 0,
+            "hour": 0,
+            "minute": 0
+          }
+        }
+      ],
+      "weekday_text": [
+        "יום ראשון: 11:00–23:00",
+        "יום שני: 11:00–23:00",
+        "יום שלישי: 11:00–23:00",
+        "יום רביעי: 11:00–23:00",
+        "יום חמישי: 11:00–0:00",
+        "יום שישי: 11:00–15:00",
+        "יום שבת: 18:30–0:00"
+      ]
+    },
+    "google_meta": {
+      "phone": "03-505-7632",
+      "website": "https://www.yashka.co.il/",
+      "price_level": "₪₪"
+    }
   },
   {
     "id": 123,
@@ -24586,7 +25879,7 @@
     "google_place_id": "ChIJaTciRwBLHRURGtvgb_uHbg4",
     "national_rank": 254,
     "bayesian_average": 74.8,
-    "last_score": 36.2,
+    "last_score": 36.1,
     "total_reviews": 6,
     "google_rating": 4.0,
     "google_ratings_total": 9,
@@ -24605,7 +25898,7 @@
     "google_place_id": "ChIJi7WIQVdKHRURSdsl9ZjeIl0",
     "national_rank": 255,
     "bayesian_average": 74.7,
-    "last_score": 45.7,
+    "last_score": 45.6,
     "total_reviews": 22,
     "google_rating": 3.9,
     "google_ratings_total": 835,
@@ -25023,7 +26316,7 @@
     "google_place_id": "ChIJU-3BXQtIHRUR1-LaSrj4NiE",
     "national_rank": 277,
     "bayesian_average": 72.7,
-    "last_score": 46.5,
+    "last_score": 46.4,
     "total_reviews": 14,
     "google_rating": 3.7,
     "google_ratings_total": 1391,
@@ -25042,7 +26335,7 @@
     "google_place_id": "ChIJUeinfuU5HRUREZZrUPvsc20",
     "national_rank": 278,
     "bayesian_average": 72.7,
-    "last_score": 60.4,
+    "last_score": 60.3,
     "total_reviews": 11,
     "google_rating": 3.6,
     "google_ratings_total": 286,
@@ -25060,8 +26353,8 @@
     "lng": 34.8599537,
     "google_place_id": "ChIJV0T52GFLHRURNB83hvNvaDE",
     "national_rank": 279,
-    "bayesian_average": 72.7,
-    "last_score": 66.1,
+    "bayesian_average": 72.6,
+    "last_score": 66.0,
     "total_reviews": 6,
     "google_rating": 3.9,
     "google_ratings_total": 93,
@@ -25269,7 +26562,7 @@
     "lng": 34.964392,
     "google_place_id": "ChIJAabg0ptJHRUR2YMz-KBmjZM",
     "national_rank": 290,
-    "bayesian_average": 70.3,
+    "bayesian_average": 70.4,
     "last_score": 26.6,
     "total_reviews": 5,
     "google_rating": 3.7,
@@ -25403,7 +26696,7 @@
     "google_place_id": "ChIJ7Rn_NR8pAxURbRhEztwBj6o",
     "national_rank": 297,
     "bayesian_average": 68.9,
-    "last_score": 57.0,
+    "last_score": 56.9,
     "total_reviews": 17,
     "google_rating": 3.4,
     "google_ratings_total": 153,
