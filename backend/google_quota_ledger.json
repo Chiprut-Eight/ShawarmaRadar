@@ -6,10 +6,10 @@
   "2026-12": {
     "get_place": 84,
     "search_text": 9,
-    "get_place_atmosphere": 168,
-    "get_place_enterprise": 168
+    "get_place_atmosphere": 180,
+    "get_place_enterprise": 180
   },
   "_meta": {
-    "last_run_ymd": 20261224
+    "last_run_ymd": 20261225
   }
 }
