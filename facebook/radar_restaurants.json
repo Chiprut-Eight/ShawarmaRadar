@@ -1,0 +1,2805 @@
+{
+  "exported_at": "2026-12-25T19:14:28.554936Z",
+  "total_restaurants": 311,
+  "restaurants": [
+    {
+      "platform_id": "שווארמה_סמי_דאלית_אל-כרמל",
+      "name": "שווארמה סמי",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "כביש 672 (מרכז השוק)",
+      "current_rank": 1,
+      "current_score": 90.8
+    },
+    {
+      "platform_id": "שווארמה_אריק_חיפה",
+      "name": "שווארמה אריק",
+      "city": "חיפה",
+      "region": "north",
+      "address": "החלוץ 32",
+      "current_rank": 2,
+      "current_score": 90.6
+    },
+    {
+      "platform_id": "שווארמה_ובס_דאלית_אל-כרמל",
+      "name": "שווארמה ובס",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "כביש 672 (מול מרכז מסחרי)",
+      "current_rank": 3,
+      "current_score": 89.1
+    },
+    {
+      "platform_id": "שווארמה_אל_אייל_חיפה",
+      "name": "שווארמה אל אייל",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות הנשיא 128",
+      "current_rank": 4,
+      "current_score": 88.8
+    },
+    {
+      "platform_id": "שווארמה_העגל_טירת_כרמל",
+      "name": "שווארמה העגל",
+      "city": "טירת כרמל",
+      "region": "north",
+      "address": "השחרור 15",
+      "current_rank": 5,
+      "current_score": 88.7
+    },
+    {
+      "platform_id": "שווארמה_מיה_(Shawarma_Mia)_תל_אביב",
+      "name": "שווארמה מיה (Shawarma Mia)",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "אלנבי 18",
+      "current_rank": 6,
+      "current_score": 88.7
+    },
+    {
+      "platform_id": "שווארמה_בכיכר_נשר_נשר",
+      "name": "שווארמה בכיכר נשר",
+      "city": "נשר",
+      "region": "north",
+      "address": "ברק 2",
+      "current_rank": 7,
+      "current_score": 88.5
+    },
+    {
+      "platform_id": "נקש_שווארמה_&_גריל_צפת",
+      "name": "נקש שווארמה & גריל",
+      "city": "צפת",
+      "region": "north",
+      "address": "דרך השוקולד 6",
+      "current_rank": 8,
+      "current_score": 88.4
+    },
+    {
+      "platform_id": "שווארמה_אדוארדו_תל_אביב",
+      "name": "שווארמה אדוארדו",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "החשמל 18",
+      "current_rank": 9,
+      "current_score": 88.2
+    },
+    {
+      "platform_id": "שווארמה_סטקיית_העיר_טירת_כרמל",
+      "name": "שווארמה סטקיית העיר",
+      "city": "טירת כרמל",
+      "region": "north",
+      "address": "ז'בוטינסקי",
+      "current_rank": 10,
+      "current_score": 88.1
+    },
+    {
+      "platform_id": "שווארמה_מפגש_הברכה_תל_אביב",
+      "name": "שווארמה מפגש הברכה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "הרצל 98",
+      "current_rank": 11,
+      "current_score": 87.5
+    },
+    {
+      "platform_id": "שיפודי_אל_הנגב_ושווארמה_באר_שבע",
+      "name": "שיפודי אל הנגב ושווארמה",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "שדרות יצחק רגר 23",
+      "current_rank": 12,
+      "current_score": 87.5
+    },
+    {
+      "platform_id": "השווארמה_של_שונק_שדרות",
+      "name": "השווארמה של שונק",
+      "city": "שדרות",
+      "region": "south",
+      "address": "הרצל 32",
+      "current_rank": 13,
+      "current_score": 87.4
+    },
+    {
+      "platform_id": "שווארמה_פלוס_אילת",
+      "name": "שווארמה פלוס",
+      "city": "אילת",
+      "region": "south",
+      "address": "המלאכה 5",
+      "current_rank": 14,
+      "current_score": 87.3
+    },
+    {
+      "platform_id": "הפינה_של_יהודה_שווארמה_טבריה",
+      "name": "הפינה של יהודה שווארמה",
+      "city": "טבריה",
+      "region": "north",
+      "address": "אילת 1",
+      "current_rank": 15,
+      "current_score": 87.0
+    },
+    {
+      "platform_id": "שווארמה_נעמה_כפר_סבא",
+      "name": "שווארמה נעמה",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "address": "ויצמן 78",
+      "current_rank": 16,
+      "current_score": 86.9
+    },
+    {
+      "platform_id": "שווארמה_ענן_דאלית_אל-כרמל",
+      "name": "שווארמה ענן",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "שכונת ח'לת עלי",
+      "current_rank": 17,
+      "current_score": 86.9
+    },
+    {
+      "platform_id": "שווארמה_ג'מיל_מע'אר",
+      "name": "שווארמה ג'מיל",
+      "city": "מע'אר",
+      "region": "north",
+      "address": "דבת אל-זעתר 1",
+      "current_rank": 18,
+      "current_score": 86.8
+    },
+    {
+      "platform_id": "שווארמה_העגל_קרית_מוצקין",
+      "name": "שווארמה העגל",
+      "city": "קרית מוצקין",
+      "region": "north",
+      "address": "שדרות משה גושן 55",
+      "current_rank": 19,
+      "current_score": 86.8
+    },
+    {
+      "platform_id": "שווארמה_אלהלאל_סח'נין",
+      "name": "שווארמה אלהלאל",
+      "city": "סח'נין",
+      "region": "north",
+      "address": "אל-ג'ליל 15",
+      "current_rank": 20,
+      "current_score": 86.4
+    },
+    {
+      "platform_id": "פאפא_לוסקי_שווארמה_נהריה",
+      "name": "פאפא לוסקי שווארמה",
+      "city": "נהריה",
+      "region": "north",
+      "address": "שדרות הגעתון 19",
+      "current_rank": 21,
+      "current_score": 86.1
+    },
+    {
+      "platform_id": "שווארמה_רפאל_מודיעין",
+      "name": "שווארמה רפאל",
+      "city": "מודיעין",
+      "region": "shfela",
+      "address": "דם המכבים 42",
+      "current_rank": 22,
+      "current_score": 86.0
+    },
+    {
+      "platform_id": "Shawarma_11_(שווארמה_11)_דאלית_אל-כרמל",
+      "name": "Shawarma 11 (שווארמה 11)",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "רחוב 2 (מספר 11)",
+      "current_rank": 23,
+      "current_score": 85.9
+    },
+    {
+      "platform_id": "שווארמה_זייד_עוספיא",
+      "name": "שווארמה זייד",
+      "city": "עוספיא",
+      "region": "north",
+      "address": "הרחוב הראשי (שדרות אבא חושי)",
+      "current_rank": 24,
+      "current_score": 85.8
+    },
+    {
+      "platform_id": "המפנק_שווארמה_וגריל_מבשרת_ציון",
+      "name": "המפנק שווארמה וגריל",
+      "city": "מבשרת ציון",
+      "region": "center",
+      "address": "שדרות החוצבים 11",
+      "current_rank": 25,
+      "current_score": 85.8
+    },
+    {
+      "platform_id": "טורק_לחמג'ון_(נחלת_בנימין)_תל_אביב",
+      "name": "טורק לחמג'ון (נחלת בנימין)",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "נחלת בנימין 77",
+      "current_rank": 26,
+      "current_score": 85.7
+    },
+    {
+      "platform_id": "שווארמה_חמדי_אבו_גוש",
+      "name": "שווארמה חמדי",
+      "city": "אבו גוש",
+      "region": "center",
+      "address": "כביש השלום 30",
+      "current_rank": 27,
+      "current_score": 85.7
+    },
+    {
+      "platform_id": "שווארמה_מעזוז_טייבה",
+      "name": "שווארמה מעזוז",
+      "city": "טייבה",
+      "region": "sharon",
+      "address": "נדאא אל-סלאם 4",
+      "current_rank": 28,
+      "current_score": 85.7
+    },
+    {
+      "platform_id": "שווארמה_העגלה_קרית_אתא",
+      "name": "שווארמה העגלה",
+      "city": "קרית אתא",
+      "region": "north",
+      "address": "מורדי הגטאות 6",
+      "current_rank": 29,
+      "current_score": 85.7
+    },
+    {
+      "platform_id": "שווארמה_סאמר_עוספיא",
+      "name": "שווארמה סאמר",
+      "city": "עוספיא",
+      "region": "north",
+      "address": "שדרות אבא חושי 42",
+      "current_rank": 30,
+      "current_score": 85.4
+    },
+    {
+      "platform_id": "בבאדו_שווארמה_(Babado)_ירושלים",
+      "name": "בבאדו שווארמה (Babado)",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "דרך בית לחם 49",
+      "current_rank": 31,
+      "current_score": 85.3
+    },
+    {
+      "platform_id": "באבא_שווארמה_באר_שבע",
+      "name": "באבא שווארמה",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "וינגייט 66",
+      "current_rank": 32,
+      "current_score": 85.3
+    },
+    {
+      "platform_id": "שווארמה_אלענותי_טמרה",
+      "name": "שווארמה אלענותי",
+      "city": "טמרה",
+      "region": "north",
+      "address": "שכונת אל-דריג'את (רחוב אברבנאל)",
+      "current_rank": 33,
+      "current_score": 85.3
+    },
+    {
+      "platform_id": "טומביק_שווארמה_וגריל_(Tombik)_תל_אביב",
+      "name": "טומביק שווארמה וגריל (Tombik)",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "אבא אחימאיר 15",
+      "current_rank": 34,
+      "current_score": 85.2
+    },
+    {
+      "platform_id": "שווארמה_האני_בענה",
+      "name": "שווארמה האני",
+      "city": "בענה",
+      "region": "north",
+      "address": "",
+      "current_rank": 35,
+      "current_score": 85.2
+    },
+    {
+      "platform_id": "שמעון_סטאר_שווארמה_נתניה",
+      "name": "שמעון סטאר שווארמה",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "הנוטע 1",
+      "current_rank": 36,
+      "current_score": 85.1
+    },
+    {
+      "platform_id": "אלוף_השווארמה_אבן_יהודה",
+      "name": "אלוף השווארמה",
+      "city": "אבן יהודה",
+      "region": "sharon",
+      "address": "בני בנימין 2",
+      "current_rank": 37,
+      "current_score": 85.1
+    },
+    {
+      "platform_id": "שווארמה_52_(Shawarma_52)_חיפה",
+      "name": "שווארמה 52 (Shawarma 52)",
+      "city": "חיפה",
+      "region": "north",
+      "address": "צפרירים 2",
+      "current_rank": 38,
+      "current_score": 85.0
+    },
+    {
+      "platform_id": "שווארמה_ראש_העיר_תל_אביב",
+      "name": "שווארמה ראש העיר",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "סלומון 2",
+      "current_rank": 39,
+      "current_score": 84.9
+    },
+    {
+      "platform_id": "שווארמה_אל_ארז_כפר_קאסם",
+      "name": "שווארמה אל ארז",
+      "city": "כפר קאסם",
+      "region": "sharon",
+      "address": "א-סולטאני 72",
+      "current_rank": 40,
+      "current_score": 84.9
+    },
+    {
+      "platform_id": "השווארמה_של_עזריאל_ראש_העין",
+      "name": "השווארמה של עזריאל",
+      "city": "ראש העין",
+      "region": "center",
+      "address": "מרבד הקסמים 5",
+      "current_rank": 41,
+      "current_score": 84.8
+    },
+    {
+      "platform_id": "שווארמה_פלאפל_תנעמי_כפר_סבא",
+      "name": "שווארמה פלאפל תנעמי",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "address": "שדרות ששת הימים 53-55",
+      "current_rank": 42,
+      "current_score": 84.8
+    },
+    {
+      "platform_id": "שווארמה_בלאק_אנגוס_טמרה",
+      "name": "שווארמה בלאק אנגוס",
+      "city": "טמרה",
+      "region": "north",
+      "address": "שכונת אל-דריג'את",
+      "current_rank": 43,
+      "current_score": 84.7
+    },
+    {
+      "platform_id": "שווארמה_ענותי_חיפה",
+      "name": "שווארמה ענותי",
+      "city": "חיפה",
+      "region": "north",
+      "address": "דרך יפו 138",
+      "current_rank": 44,
+      "current_score": 84.6
+    },
+    {
+      "platform_id": "שפע_שווארמה_נהריה",
+      "name": "שפע שווארמה",
+      "city": "נהריה",
+      "region": "north",
+      "address": "שדרות הגעתון 20",
+      "current_rank": 45,
+      "current_score": 84.6
+    },
+    {
+      "platform_id": "שווארמה_הסולטאן_עבדאללה_טהה_כפר_קאסם",
+      "name": "שווארמה הסולטאן עבדאללה טהה",
+      "city": "כפר קאסם",
+      "region": "sharon",
+      "address": "א-סולטאני 15",
+      "current_rank": 46,
+      "current_score": 84.5
+    },
+    {
+      "platform_id": "שווארמה_אחים_סמארה_טירה",
+      "name": "שווארמה אחים סמארה",
+      "city": "טירה",
+      "region": "sharon",
+      "address": "מתחם קניון טירה (כביש 554)",
+      "current_rank": 47,
+      "current_score": 84.5
+    },
+    {
+      "platform_id": "שווארמה_לוין_טבריה",
+      "name": "שווארמה לוין",
+      "city": "טבריה",
+      "region": "north",
+      "address": "הגליל 40",
+      "current_rank": 48,
+      "current_score": 84.3
+    },
+    {
+      "platform_id": "שווארמה_חאזן_(פורד)_חיפה",
+      "name": "שווארמה חאזן (פורד)",
+      "city": "חיפה",
+      "region": "north",
+      "address": "דרך יפו 140",
+      "current_rank": 49,
+      "current_score": 84.2
+    },
+    {
+      "platform_id": "שווארמה_נדב_פתח_תקווה",
+      "name": "שווארמה נדב",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "חיים עוזר 38",
+      "current_rank": 50,
+      "current_score": 84.2
+    },
+    {
+      "platform_id": "שווארמה_שמש_ויצמן_נס_ציונה",
+      "name": "שווארמה שמש ויצמן",
+      "city": "נס ציונה",
+      "region": "shfela",
+      "address": "ויצמן 24",
+      "current_rank": 51,
+      "current_score": 84.2
+    },
+    {
+      "platform_id": "BBQ_Mirage_(ברביקיו_מיראז'_שווארמה)_עוספיא",
+      "name": "BBQ Mirage (ברביקיו מיראז' שווארמה)",
+      "city": "עוספיא",
+      "region": "north",
+      "address": "כביש 672 הראשי",
+      "current_rank": 52,
+      "current_score": 84.2
+    },
+    {
+      "platform_id": "שווארמה_קריטי_ובניו_רחובות",
+      "name": "שווארמה קריטי ובניו",
+      "city": "רחובות",
+      "region": "shfela",
+      "address": "הרצל 135",
+      "current_rank": 53,
+      "current_score": 84.1
+    },
+    {
+      "platform_id": "Shawarma_el_Amal_(שווארמה_אל-עמל)_דאלית_אל-כרמל",
+      "name": "Shawarma el Amal (שווארמה אל-עמל)",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "אזור התעשייה מסעף סואניה",
+      "current_rank": 54,
+      "current_score": 84.1
+    },
+    {
+      "platform_id": "שווארמה_פרג'_מע'אר",
+      "name": "שווארמה פרג'",
+      "city": "מע'אר",
+      "region": "north",
+      "address": "שכונת ראס אל-חארי 47",
+      "current_rank": 55,
+      "current_score": 84.1
+    },
+    {
+      "platform_id": "שווארמה_קמרה_כפר_יונה",
+      "name": "שווארמה קמרה",
+      "city": "כפר יונה",
+      "region": "sharon",
+      "address": "הגליל 2",
+      "current_rank": 56,
+      "current_score": 84.1
+    },
+    {
+      "platform_id": "שווארמה_הלב_הרחב_אילת",
+      "name": "שווארמה הלב הרחב",
+      "city": "אילת",
+      "region": "south",
+      "address": "חיל ההנדסה 6",
+      "current_rank": 57,
+      "current_score": 84.1
+    },
+    {
+      "platform_id": "אצל_סמי_שווארמה_רהט",
+      "name": "אצל סמי שווארמה",
+      "city": "רהט",
+      "region": "south",
+      "address": "עומר אל-מוח'תאר 24",
+      "current_rank": 58,
+      "current_score": 84.0
+    },
+    {
+      "platform_id": "שווארמה_אלבאשה_דאלית_אל-כרמל",
+      "name": "שווארמה אלבאשה",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "כביש 672 מרכז הכפר",
+      "current_rank": 59,
+      "current_score": 83.9
+    },
+    {
+      "platform_id": "בו\"ה_שווארמה_חדרה",
+      "name": "בו\"ה שווארמה",
+      "city": "חדרה",
+      "region": "sharon",
+      "address": "הרברט סמואל 67",
+      "current_rank": 60,
+      "current_score": 83.9
+    },
+    {
+      "platform_id": "השמן_-_תלפיות_ירושלים",
+      "name": "השמן - תלפיות",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "התנופה 6",
+      "current_rank": 61,
+      "current_score": 83.7
+    },
+    {
+      "platform_id": "שווארמה_תומר_יבנה",
+      "name": "שווארמה תומר",
+      "city": "יבנה",
+      "region": "shfela",
+      "address": "שדרות העצמאות 15",
+      "current_rank": 62,
+      "current_score": 83.7
+    },
+    {
+      "platform_id": "שווארמה_אמיר_חיפה",
+      "name": "שווארמה אמיר",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות ההסתדרות 56",
+      "current_rank": 63,
+      "current_score": 83.6
+    },
+    {
+      "platform_id": "שווארמה_אמיל_חיפה",
+      "name": "שווארמה אמיל",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות המגינים 68",
+      "current_rank": 64,
+      "current_score": 83.6
+    },
+    {
+      "platform_id": "שווארמה_שמש_ישפרו_סנטר_נס_ציונה",
+      "name": "שווארמה שמש ישפרו סנטר",
+      "city": "נס ציונה",
+      "region": "shfela",
+      "address": "הפטיש 6",
+      "current_rank": 65,
+      "current_score": 83.6
+    },
+    {
+      "platform_id": "שווארמה_אדם_על_גחלים_סח'נין",
+      "name": "שווארמה אדם על גחלים",
+      "city": "סח'נין",
+      "region": "north",
+      "address": "אל-ג'ליל 22",
+      "current_rank": 66,
+      "current_score": 83.5
+    },
+    {
+      "platform_id": "יונס_אקספרס_משמר_השרון",
+      "name": "יונס אקספרס",
+      "city": "משמר השרון",
+      "region": "sharon",
+      "address": "כביש 4 (מתחם דור אלון)",
+      "current_rank": 67,
+      "current_score": 83.4
+    },
+    {
+      "platform_id": "שווארמה_אבו_ראמי_קלנסווה",
+      "name": "שווארמה אבו ראמי",
+      "city": "קלנסווה",
+      "region": "sharon",
+      "address": "עומר בן אל-חטאב 12",
+      "current_rank": 68,
+      "current_score": 83.4
+    },
+    {
+      "platform_id": "שווארמה_חאזן_(העיר_התחתית)_חיפה",
+      "name": "שווארמה חאזן (העיר התחתית)",
+      "city": "חיפה",
+      "region": "north",
+      "address": "דרך יפו 19",
+      "current_rank": 69,
+      "current_score": 83.4
+    },
+    {
+      "platform_id": "שווארמה_האני_נצרת",
+      "name": "שווארמה האני",
+      "city": "נצרת",
+      "region": "north",
+      "address": "שדרות פאולוס השישי 87",
+      "current_rank": 70,
+      "current_score": 83.3
+    },
+    {
+      "platform_id": "שווארמה_אצל_איתן_שדרות",
+      "name": "שווארמה אצל איתן",
+      "city": "שדרות",
+      "region": "south",
+      "address": "יגאל אלון 4",
+      "current_rank": 71,
+      "current_score": 83.3
+    },
+    {
+      "platform_id": "מוטפאק_(Mutfak)_תל_אביב",
+      "name": "מוטפאק (Mutfak)",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "דרך שלמה 110",
+      "current_rank": 72,
+      "current_score": 83.2
+    },
+    {
+      "platform_id": "שווארמה_גנאם_חיפה",
+      "name": "שווארמה גנאם",
+      "city": "חיפה",
+      "region": "north",
+      "address": "עספור 19",
+      "current_rank": 73,
+      "current_score": 83.2
+    },
+    {
+      "platform_id": "מנגל_שווארמה_ועל_האש_חיפה",
+      "name": "מנגל שווארמה ועל האש",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות מוריה 54",
+      "current_rank": 74,
+      "current_score": 83.2
+    },
+    {
+      "platform_id": "באבוש_שווארמה_ירושלים",
+      "name": "באבוש שווארמה",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "דרך חברון 101",
+      "current_rank": 75,
+      "current_score": 83.1
+    },
+    {
+      "platform_id": "כיפה_אדומה_שווארמה_רעננה",
+      "name": "כיפה אדומה שווארמה",
+      "city": "רעננה",
+      "region": "sharon",
+      "address": "אחוזה 87",
+      "current_rank": 76,
+      "current_score": 83.1
+    },
+    {
+      "platform_id": "שווארמה_מומי_אילת",
+      "name": "שווארמה מומי",
+      "city": "אילת",
+      "region": "south",
+      "address": "שדרות ששת הימים 318",
+      "current_rank": 77,
+      "current_score": 83.1
+    },
+    {
+      "platform_id": "שווארמה_בטעם_של_עוד_חולון",
+      "name": "שווארמה בטעם של עוד",
+      "city": "חולון",
+      "region": "center",
+      "address": "האורגים 1",
+      "current_rank": 78,
+      "current_score": 83.0
+    },
+    {
+      "platform_id": "שווארמה_אבו_מחפוד_אום_אל-פחם",
+      "name": "שווארמה אבו מחפוד",
+      "city": "אום אל-פחם",
+      "region": "north",
+      "address": "שכונת אל-ביר (הרחוב הראשי)",
+      "current_rank": 79,
+      "current_score": 83.0
+    },
+    {
+      "platform_id": "שווארמה_ואיל_אלנח'יל_כפר_כנא",
+      "name": "שווארמה ואיל אלנח'יל",
+      "city": "כפר כנא",
+      "region": "north",
+      "address": "טאהא חוסיין (כביש 754)",
+      "current_rank": 80,
+      "current_score": 83.0
+    },
+    {
+      "platform_id": "שאבו_שווארמה_(Shabu)_תל_אביב",
+      "name": "שאבו שווארמה (Shabu)",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "הירקון 296",
+      "current_rank": 81,
+      "current_score": 82.9
+    },
+    {
+      "platform_id": "שווארמה_החמישייה_אבן_יהודה",
+      "name": "שווארמה החמישייה",
+      "city": "אבן יהודה",
+      "region": "sharon",
+      "address": "המייסדים 56",
+      "current_rank": 82,
+      "current_score": 82.9
+    },
+    {
+      "platform_id": "שווארמה_אורלוב_-_לב_השווארמה_פתח_תקווה",
+      "name": "שווארמה אורלוב - לב השווארמה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "זאב אורלוב 55",
+      "current_rank": 83,
+      "current_score": 82.7
+    },
+    {
+      "platform_id": "שווארמה_אחים_חלילי_לוד",
+      "name": "שווארמה אחים חלילי",
+      "city": "לוד",
+      "region": "shfela",
+      "address": "אליהו גולומב 35",
+      "current_rank": 84,
+      "current_score": 82.7
+    },
+    {
+      "platform_id": "הקוסם_תל_אביב",
+      "name": "הקוסם",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "שלמה המלך 1",
+      "current_rank": 85,
+      "current_score": 82.6
+    },
+    {
+      "platform_id": "שווארמה_מסוב_ירושלים",
+      "name": "שווארמה מסוב",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "יפו 234",
+      "current_rank": 86,
+      "current_score": 82.6
+    },
+    {
+      "platform_id": "שווארמה_סאפי_דאלית_אל-כרמל",
+      "name": "שווארמה סאפי",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "כביש עוקף דאלית אל-כרמל",
+      "current_rank": 87,
+      "current_score": 82.6
+    },
+    {
+      "platform_id": "בגטוס_שווארמה_(לשעבר_בוטרא)_אשדוד",
+      "name": "בגטוס שווארמה (לשעבר בוטרא)",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "אדר 4",
+      "current_rank": 88,
+      "current_score": 82.6
+    },
+    {
+      "platform_id": "פונדק_הרצל_שווארמה_כיד_המלך_תל_אביב",
+      "name": "פונדק הרצל שווארמה כיד המלך",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "שדרות ירושלים 67",
+      "current_rank": 89,
+      "current_score": 82.5
+    },
+    {
+      "platform_id": "שווארמה_אצל_אמיר_נתניה",
+      "name": "שווארמה אצל אמיר",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "דוד פנקס 36",
+      "current_rank": 90,
+      "current_score": 82.5
+    },
+    {
+      "platform_id": "שווארמה_הפינה_הלבנה_יהוד-מונוסון",
+      "name": "שווארמה הפינה הלבנה",
+      "city": "יהוד-מונוסון",
+      "region": "center",
+      "address": "הרצל 7",
+      "current_rank": 91,
+      "current_score": 82.5
+    },
+    {
+      "platform_id": "גרל'ה_שווארמה_ראשון_לציון",
+      "name": "גרל'ה שווארמה",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "בנימין שמוטקין 1",
+      "current_rank": 92,
+      "current_score": 82.3
+    },
+    {
+      "platform_id": "שווארמה_שעבי_נצרת",
+      "name": "שווארמה שעבי",
+      "city": "נצרת",
+      "region": "north",
+      "address": "תופיק זיאד 37",
+      "current_rank": 93,
+      "current_score": 82.3
+    },
+    {
+      "platform_id": "השווארמה_שלי_מהדרין_קרית_מלאכי",
+      "name": "השווארמה שלי מהדרין",
+      "city": "קרית מלאכי",
+      "region": "south",
+      "address": "רש\"י 7",
+      "current_rank": 94,
+      "current_score": 82.3
+    },
+    {
+      "platform_id": "שווארמה_האני_אבו_גוש",
+      "name": "שווארמה האני",
+      "city": "אבו גוש",
+      "region": "center",
+      "address": "כביש השלום 22",
+      "current_rank": 95,
+      "current_score": 82.2
+    },
+    {
+      "platform_id": "בר_בשר_ושווארמה_קרית_מוצקין",
+      "name": "בר בשר ושווארמה",
+      "city": "קרית מוצקין",
+      "region": "north",
+      "address": "שדרות ויצמן 10",
+      "current_rank": 96,
+      "current_score": 82.2
+    },
+    {
+      "platform_id": "שווארמה_אליאס_תל_אביב",
+      "name": "שווארמה אליאס",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "שונצינו 4",
+      "current_rank": 97,
+      "current_score": 82.1
+    },
+    {
+      "platform_id": "שווארמה_אבו_אדם_קלנסווה",
+      "name": "שווארמה אבו אדם",
+      "city": "קלנסווה",
+      "region": "sharon",
+      "address": "כביש 5614 (כניסה ראשית)",
+      "current_rank": 98,
+      "current_score": 82.1
+    },
+    {
+      "platform_id": "שווארמה_בובליל_נתיבות",
+      "name": "שווארמה בובליל",
+      "city": "נתיבות",
+      "region": "south",
+      "address": "יוסף סמלו 43",
+      "current_rank": 99,
+      "current_score": 82.1
+    },
+    {
+      "platform_id": "שווארמה_אנגוס_(Angus_Shawarma)_באקה_אל-ע'רביה",
+      "name": "שווארמה אנגוס (Angus Shawarma)",
+      "city": "באקה אל-ע'רביה",
+      "region": "sharon",
+      "address": "אל-קודס 40",
+      "current_rank": 100,
+      "current_score": 82.0
+    },
+    {
+      "platform_id": "רטרו_שווארמה_דאלית_אל-כרמל",
+      "name": "רטרו שווארמה",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "ביירות 1",
+      "current_rank": 101,
+      "current_score": 81.9
+    },
+    {
+      "platform_id": "טובי'ס_שווארמה_התע\"ש_כפר_סבא",
+      "name": "טובי'ס שווארמה התע\"ש",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "address": "התע\"ש 10",
+      "current_rank": 102,
+      "current_score": 81.9
+    },
+    {
+      "platform_id": "אצל_הטורקי_(דואניאס)_אור_יהודה",
+      "name": "אצל הטורקי (דואניאס)",
+      "city": "אור יהודה",
+      "region": "center",
+      "address": "הראשונים 2",
+      "current_rank": 103,
+      "current_score": 81.9
+    },
+    {
+      "platform_id": "השווארמה_זוילי_לוד",
+      "name": "השווארמה זוילי",
+      "city": "לוד",
+      "region": "shfela",
+      "address": "שדרות הציונות 1 (לוד סנטר)",
+      "current_rank": 104,
+      "current_score": 81.9
+    },
+    {
+      "platform_id": "שווארמה_מלאבס_פתח_תקווה",
+      "name": "שווארמה מלאבס",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "חיים עוזר 4",
+      "current_rank": 105,
+      "current_score": 81.8
+    },
+    {
+      "platform_id": "שווארמה_אחים_ג'יוסי_ג'לג'וליה",
+      "name": "שווארמה אחים ג'יוסי",
+      "city": "ג'לג'וליה",
+      "region": "sharon",
+      "address": "אל באיארה 23",
+      "current_rank": 106,
+      "current_score": 81.8
+    },
+    {
+      "platform_id": "דודא_לה_מפגש_העיר_רמת_גן",
+      "name": "דודא לה מפגש העיר",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "שדרות ירושלים 10",
+      "current_rank": 107,
+      "current_score": 81.8
+    },
+    {
+      "platform_id": "שווארמה_סאמר_טירה",
+      "name": "שווארמה סאמר",
+      "city": "טירה",
+      "region": "sharon",
+      "address": "טארק עבד אל-חי (מתחם השוק)",
+      "current_rank": 108,
+      "current_score": 81.8
+    },
+    {
+      "platform_id": "שווארמה_בית_רצון_(שער_הגיא)_נתניה",
+      "name": "שווארמה בית רצון (שער הגיא)",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "שער הגיא 5",
+      "current_rank": 109,
+      "current_score": 81.8
+    },
+    {
+      "platform_id": "מפגש_רמב\"ם_תל_אביב",
+      "name": "מפגש רמב\"ם",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "רמב\"ם 3",
+      "current_rank": 110,
+      "current_score": 81.6
+    },
+    {
+      "platform_id": "בגט_אבו_האני_ובניו_נצרת",
+      "name": "בגט אבו האני ובניו",
+      "city": "נצרת",
+      "region": "north",
+      "address": "שדרות פאולוס השישי 91",
+      "current_rank": 111,
+      "current_score": 81.6
+    },
+    {
+      "platform_id": "שווארמה_בון_טעם_תל_אביב",
+      "name": "שווארמה בון טעם",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "אלנבי 56",
+      "current_rank": 112,
+      "current_score": 81.5
+    },
+    {
+      "platform_id": "שווארמה_סבאח_חיפה",
+      "name": "שווארמה סבאח",
+      "city": "חיפה",
+      "region": "north",
+      "address": "דרך אלנבי 37",
+      "current_rank": 113,
+      "current_score": 81.5
+    },
+    {
+      "platform_id": "שווארמה_הנביאים_-_עיוני_נתניה",
+      "name": "שווארמה הנביאים - עיוני",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "שדרות גיבורי ישראל 14",
+      "current_rank": 114,
+      "current_score": 81.5
+    },
+    {
+      "platform_id": "שווארמה_9_באקה_אל-ע'רביה",
+      "name": "שווארמה 9",
+      "city": "באקה אל-ע'רביה",
+      "region": "sharon",
+      "address": "אל-קודס 9",
+      "current_rank": 115,
+      "current_score": 81.5
+    },
+    {
+      "platform_id": "טורקישווארמה_פתח_תקווה",
+      "name": "טורקישווארמה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "חיים עוזר 26",
+      "current_rank": 116,
+      "current_score": 81.4
+    },
+    {
+      "platform_id": "באבאג'ים_אקסטרה_דונר_בת_ים",
+      "name": "באבאג'ים אקסטרה דונר",
+      "city": "בת ים",
+      "region": "center",
+      "address": "רוטשילד 1",
+      "current_rank": 117,
+      "current_score": 81.4
+    },
+    {
+      "platform_id": "שווארמה_המפגש_אשדוד",
+      "name": "שווארמה המפגש",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "רוגוזין 9",
+      "current_rank": 118,
+      "current_score": 81.4
+    },
+    {
+      "platform_id": "שווארמה_ולרי_הקוסם_קרית_מוצקין",
+      "name": "שווארמה ולרי הקוסם",
+      "city": "קרית מוצקין",
+      "region": "north",
+      "address": "שדרות ויצמן 44",
+      "current_rank": 119,
+      "current_score": 81.3
+    },
+    {
+      "platform_id": "שווארמה_פייר_חיפה",
+      "name": "שווארמה פייר",
+      "city": "חיפה",
+      "region": "north",
+      "address": "דרך יפו 44",
+      "current_rank": 120,
+      "current_score": 81.2
+    },
+    {
+      "platform_id": "שווארמה_ראש_העיר_אשקלון",
+      "name": "שווארמה ראש העיר",
+      "city": "אשקלון",
+      "region": "south",
+      "address": "הרצל 31",
+      "current_rank": 121,
+      "current_score": 81.2
+    },
+    {
+      "platform_id": "השווארמה_שלי_בכפר_כפר_סבא",
+      "name": "השווארמה שלי בכפר",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "address": "ויצמן 158",
+      "current_rank": 122,
+      "current_score": 81.2
+    },
+    {
+      "platform_id": "רפי_בצומת_שווארמה_חדרה",
+      "name": "רפי בצומת שווארמה",
+      "city": "חדרה",
+      "region": "sharon",
+      "address": "קומבה 29 (אזור התעשייה)",
+      "current_rank": 123,
+      "current_score": 81.2
+    },
+    {
+      "platform_id": "שווארמה_אל_שייח'_כפר_קרע",
+      "name": "שווארמה אל שייח'",
+      "city": "כפר קרע",
+      "region": "north",
+      "address": "הכביש הראשי (כביש 65)",
+      "current_rank": 124,
+      "current_score": 81.2
+    },
+    {
+      "platform_id": "שווארמה_ראמי_סח'נין",
+      "name": "שווארמה ראמי",
+      "city": "סח'נין",
+      "region": "north",
+      "address": "אל-ג'ליל 8",
+      "current_rank": 125,
+      "current_score": 81.2
+    },
+    {
+      "platform_id": "אשתנור_שווארמה_גריל_ירושלים",
+      "name": "אשתנור שווארמה גריל",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "יפו 210",
+      "current_rank": 126,
+      "current_score": 81.2
+    },
+    {
+      "platform_id": "שווארמה_פונדק_הים_נתניה",
+      "name": "שווארמה פונדק הים",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "שדרות פנחס לבון 30",
+      "current_rank": 127,
+      "current_score": 81.1
+    },
+    {
+      "platform_id": "השמן_קסטל_מבשרת_ציון",
+      "name": "השמן קסטל",
+      "city": "מבשרת ציון",
+      "region": "center",
+      "address": "שדרות החוצבים 11",
+      "current_rank": 128,
+      "current_score": 81.0
+    },
+    {
+      "platform_id": "שווארמה_ויקטור_פתח_תקווה",
+      "name": "שווארמה ויקטור",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "בן ציון גליס 43",
+      "current_rank": 129,
+      "current_score": 81.0
+    },
+    {
+      "platform_id": "שווארמה_שאולי_חדרה",
+      "name": "שווארמה שאולי",
+      "city": "חדרה",
+      "region": "sharon",
+      "address": "דוד שמעוני 51 (כיכר המשטרה)",
+      "current_rank": 130,
+      "current_score": 81.0
+    },
+    {
+      "platform_id": "שווארמה_אבו_מחפוד_כפר_קאסם",
+      "name": "שווארמה אבו מחפוד",
+      "city": "כפר קאסם",
+      "region": "sharon",
+      "address": "עלי בן אבו טאלב 11",
+      "current_rank": 131,
+      "current_score": 81.0
+    },
+    {
+      "platform_id": "באגט_שלומי_שווארמה_טבריה",
+      "name": "באגט שלומי שווארמה",
+      "city": "טבריה",
+      "region": "north",
+      "address": "הבנים 11",
+      "current_rank": 132,
+      "current_score": 80.9
+    },
+    {
+      "platform_id": "המשביע_באר_שבע",
+      "name": "המשביע",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "חיים יחיל 18",
+      "current_rank": 133,
+      "current_score": 80.8
+    },
+    {
+      "platform_id": "שווארמה_וטאבון_אלחדיד_דאלית_אל-כרמל",
+      "name": "שווארמה וטאבון אלחדיד",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "כביש 672 הראשי",
+      "current_rank": 134,
+      "current_score": 80.8
+    },
+    {
+      "platform_id": "שווארמה_אדנה_נתניה",
+      "name": "שווארמה אדנה",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "שדרות גיבורי ישראל 32",
+      "current_rank": 135,
+      "current_score": 80.7
+    },
+    {
+      "platform_id": "השווארמה_של_מלכה_כרמיאל",
+      "name": "השווארמה של מלכה",
+      "city": "כרמיאל",
+      "region": "north",
+      "address": "שדרות נשיאי ישראל 7",
+      "current_rank": 136,
+      "current_score": 80.7
+    },
+    {
+      "platform_id": "שווארמה_בשדרה_רמת_השרון",
+      "name": "שווארמה בשדרה",
+      "city": "רמת השרון",
+      "region": "sharon",
+      "address": "סוקולוב 69",
+      "current_rank": 137,
+      "current_score": 80.6
+    },
+    {
+      "platform_id": "שווארמה_ענאן_חדרה",
+      "name": "שווארמה ענאן",
+      "city": "חדרה",
+      "region": "sharon",
+      "address": "הרברט סמואל 1",
+      "current_rank": 138,
+      "current_score": 80.6
+    },
+    {
+      "platform_id": "דונר_יהוד_יהוד-מונוסון",
+      "name": "דונר יהוד",
+      "city": "יהוד-מונוסון",
+      "region": "center",
+      "address": "אברהם גירון 15",
+      "current_rank": 139,
+      "current_score": 80.6
+    },
+    {
+      "platform_id": "שווארמה_אדם_חיפה",
+      "name": "שווארמה אדם",
+      "city": "חיפה",
+      "region": "north",
+      "address": "הבנקים 2",
+      "current_rank": 140,
+      "current_score": 80.6
+    },
+    {
+      "platform_id": "שווארמה_לב_העיר_באר_שבע",
+      "name": "שווארמה לב העיר",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "שער הגיא 1",
+      "current_rank": 141,
+      "current_score": 80.5
+    },
+    {
+      "platform_id": "פינת_השווארמה_תל_אביב",
+      "name": "פינת השווארמה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "אצ\"ל 2",
+      "current_rank": 142,
+      "current_score": 80.4
+    },
+    {
+      "platform_id": "שווארמה_סמי_ובניו_רמת_גן",
+      "name": "שווארמה סמי ובניו",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "דרך בן גוריון 173",
+      "current_rank": 143,
+      "current_score": 80.4
+    },
+    {
+      "platform_id": "פינתי_שווארמה_תחנה_מרכזית_ירושלים",
+      "name": "פינתי שווארמה תחנה מרכזית",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "יפו 224",
+      "current_rank": 144,
+      "current_score": 80.4
+    },
+    {
+      "platform_id": "חג'_כחיל_תל_אביב",
+      "name": "חג' כחיל",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "יפת 93",
+      "current_rank": 145,
+      "current_score": 80.3
+    },
+    {
+      "platform_id": "שווארמה_אשר_ראשון_לציון",
+      "name": "שווארמה אשר",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "רוטשילד 58",
+      "current_rank": 146,
+      "current_score": 80.3
+    },
+    {
+      "platform_id": "שווארמוס_עפולה",
+      "name": "שווארמוס",
+      "city": "עפולה",
+      "region": "north",
+      "address": "קהילת ציון 4",
+      "current_rank": 147,
+      "current_score": 80.3
+    },
+    {
+      "platform_id": "שווארמה_ואצ'אצ'_(Vachach)_רמת_גן",
+      "name": "שווארמה ואצ'אצ' (Vachach)",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "היצירה 1 (מתחם הבורסה)",
+      "current_rank": 148,
+      "current_score": 80.2
+    },
+    {
+      "platform_id": "שווארמה_שמעוני_יבנה",
+      "name": "שווארמה שמעוני",
+      "city": "יבנה",
+      "region": "shfela",
+      "address": "הירמוך 1",
+      "current_rank": 149,
+      "current_score": 80.2
+    },
+    {
+      "platform_id": "שווארמה_גרבולי_שדרות",
+      "name": "שווארמה גרבולי",
+      "city": "שדרות",
+      "region": "south",
+      "address": "יגאל אלון 1",
+      "current_rank": 150,
+      "current_score": 80.2
+    },
+    {
+      "platform_id": "מפגש_התאומים_פתח_תקווה",
+      "name": "מפגש התאומים",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "המפלסים 19",
+      "current_rank": 151,
+      "current_score": 80.1
+    },
+    {
+      "platform_id": "בא_לי_שווארמה_תל_אביב",
+      "name": "בא לי שווארמה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "שדרות ירושלים 83",
+      "current_rank": 152,
+      "current_score": 80.0
+    },
+    {
+      "platform_id": "שווארמה_טייב_אשדוד",
+      "name": "שווארמה טייב",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "מנגו 3",
+      "current_rank": 153,
+      "current_score": 80.0
+    },
+    {
+      "platform_id": "שווארמה_חלום_יוסף_גבעתיים",
+      "name": "שווארמה חלום יוסף",
+      "city": "גבעתיים",
+      "region": "center",
+      "address": "בורוכוב 54",
+      "current_rank": 154,
+      "current_score": 80.0
+    },
+    {
+      "platform_id": "שווארמה_המלכים_חריש",
+      "name": "שווארמה המלכים",
+      "city": "חריש",
+      "region": "sharon",
+      "address": "צאלון 1",
+      "current_rank": 155,
+      "current_score": 80.0
+    },
+    {
+      "platform_id": "שווארמה_אלוואכד_נצרת",
+      "name": "שווארמה אלוואכד",
+      "city": "נצרת",
+      "region": "north",
+      "address": "שדרות פאולוס השישי 91",
+      "current_rank": 156,
+      "current_score": 79.9
+    },
+    {
+      "platform_id": "שווארמה_מושיקו_ירושלים",
+      "name": "שווארמה מושיקו",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "בן יהודה 15",
+      "current_rank": 157,
+      "current_score": 79.8
+    },
+    {
+      "platform_id": "שווארמלה_חיפה",
+      "name": "שווארמלה",
+      "city": "חיפה",
+      "region": "north",
+      "address": "חניתה 40",
+      "current_rank": 158,
+      "current_score": 79.7
+    },
+    {
+      "platform_id": "אקה_שווארמה_ירושלים",
+      "name": "אקה שווארמה",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "השיקמה 6",
+      "current_rank": 159,
+      "current_score": 79.7
+    },
+    {
+      "platform_id": "הגלגל_של_שרדר_נהריה",
+      "name": "הגלגל של שרדר",
+      "city": "נהריה",
+      "region": "north",
+      "address": "שדרות הנשיא בן צבי 1",
+      "current_rank": 160,
+      "current_score": 79.7
+    },
+    {
+      "platform_id": "אגבבה_שווארמה_שמש_גן_יבנה",
+      "name": "אגבבה שווארמה שמש",
+      "city": "גן יבנה",
+      "region": "south",
+      "address": "עופרה 16",
+      "current_rank": 161,
+      "current_score": 79.7
+    },
+    {
+      "platform_id": "פנינת_השווארמה_תל_אביב",
+      "name": "פנינת השווארמה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "מקווה ישראל 4",
+      "current_rank": 162,
+      "current_score": 79.6
+    },
+    {
+      "platform_id": "הטאבון_והשווארמה_בת_ים",
+      "name": "הטאבון והשווארמה",
+      "city": "בת ים",
+      "region": "center",
+      "address": "בלפור 94",
+      "current_rank": 163,
+      "current_score": 79.6
+    },
+    {
+      "platform_id": "שווארמה_הרצל_50_רמלה",
+      "name": "שווארמה הרצל 50",
+      "city": "רמלה",
+      "region": "shfela",
+      "address": "הרצל 50",
+      "current_rank": 164,
+      "current_score": 79.5
+    },
+    {
+      "platform_id": "שווארמה_ברכת_השם_קרית_ים",
+      "name": "שווארמה ברכת השם",
+      "city": "קרית ים",
+      "region": "north",
+      "address": "שדרות ירושלים 13",
+      "current_rank": 165,
+      "current_score": 79.3
+    },
+    {
+      "platform_id": "מנה_וחצי_ירושלים",
+      "name": "מנה וחצי",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "רבן יוחנן בן זכאי 7",
+      "current_rank": 166,
+      "current_score": 79.2
+    },
+    {
+      "platform_id": "הנכד_של_אברם_-_שווארמה_ראשון_לציון",
+      "name": "הנכד של אברם - שווארמה",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "ברשבסקי 7",
+      "current_rank": 167,
+      "current_score": 79.2
+    },
+    {
+      "platform_id": "סמי_שווארמה_קרית_אתא",
+      "name": "סמי שווארמה",
+      "city": "קרית אתא",
+      "region": "north",
+      "address": "העצמאות 51",
+      "current_rank": 168,
+      "current_score": 79.2
+    },
+    {
+      "platform_id": "השווארמה_של_רונן_(שאול_המלך)_באר_שבע",
+      "name": "השווארמה של רונן (שאול המלך)",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "משה שרת 24",
+      "current_rank": 169,
+      "current_score": 79.2
+    },
+    {
+      "platform_id": "שווארמה_טובול_אשקלון",
+      "name": "שווארמה טובול",
+      "city": "אשקלון",
+      "region": "south",
+      "address": "שדרות ירושלים 119",
+      "current_rank": 170,
+      "current_score": 79.1
+    },
+    {
+      "platform_id": "שווארמה_ופלאפל_הפינה_קרית_ים",
+      "name": "שווארמה ופלאפל הפינה",
+      "city": "קרית ים",
+      "region": "north",
+      "address": "שדרות משה שרת 4",
+      "current_rank": 171,
+      "current_score": 79.1
+    },
+    {
+      "platform_id": "המיצלה_שווארמה_הוד_השרון",
+      "name": "המיצלה שווארמה",
+      "city": "הוד השרון",
+      "region": "sharon",
+      "address": "החרש 8",
+      "current_rank": 172,
+      "current_score": 79.0
+    },
+    {
+      "platform_id": "שווארמה_סבאח_טירת_כרמל",
+      "name": "שווארמה סבאח",
+      "city": "טירת כרמל",
+      "region": "north",
+      "address": "הרצל 39",
+      "current_rank": 173,
+      "current_score": 78.9
+    },
+    {
+      "platform_id": "שווארמה_בעיר_קרית_ים",
+      "name": "שווארמה בעיר",
+      "city": "קרית ים",
+      "region": "north",
+      "address": "שדרות ירושלים 79",
+      "current_rank": 174,
+      "current_score": 78.9
+    },
+    {
+      "platform_id": "שווארמה_איציק_קרית_גת",
+      "name": "שווארמה איציק",
+      "city": "קרית גת",
+      "region": "south",
+      "address": "שדרות לכיש 177",
+      "current_rank": 175,
+      "current_score": 78.9
+    },
+    {
+      "platform_id": "שווארמה_צנעני_ירושלים",
+      "name": "שווארמה צנעני",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "רחובות הבוכרים 4",
+      "current_rank": 176,
+      "current_score": 78.7
+    },
+    {
+      "platform_id": "בוטרא_שווארמה_תל_אביב",
+      "name": "בוטרא שווארמה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "הארבעה 28",
+      "current_rank": 177,
+      "current_score": 78.6
+    },
+    {
+      "platform_id": "מאמיס_שווארמה_פתח_תקווה",
+      "name": "מאמיס שווארמה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "הנביאים 47",
+      "current_rank": 178,
+      "current_score": 78.6
+    },
+    {
+      "platform_id": "שווארמה_שי_חדרה",
+      "name": "שווארמה שי",
+      "city": "חדרה",
+      "region": "sharon",
+      "address": "הלל יפה 11",
+      "current_rank": 179,
+      "current_score": 78.5
+    },
+    {
+      "platform_id": "שווארמה_חאזן_(צ'ק_פוסט)_חיפה",
+      "name": "שווארמה חאזן (צ'ק פוסט)",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות ההסתדרות 58",
+      "current_rank": 180,
+      "current_score": 78.4
+    },
+    {
+      "platform_id": "שובארו_שווארמה_עכו",
+      "name": "שובארו שווארמה",
+      "city": "עכו",
+      "region": "north",
+      "address": "בן עמי 32",
+      "current_rank": 181,
+      "current_score": 78.4
+    },
+    {
+      "platform_id": "שווארמה_אלחיר_טמרה",
+      "name": "שווארמה אלחיר",
+      "city": "טמרה",
+      "region": "north",
+      "address": "אל-קודס 5",
+      "current_rank": 182,
+      "current_score": 78.3
+    },
+    {
+      "platform_id": "שווארמה_אסלי_בני_דרור_בני_דרור",
+      "name": "שווארמה אסלי בני דרור",
+      "city": "בני דרור",
+      "region": "sharon",
+      "address": "גלבוע 1 (קניון דרורים)",
+      "current_rank": 183,
+      "current_score": 78.3
+    },
+    {
+      "platform_id": "שווארמה_בן_שימול_אילת",
+      "name": "שווארמה בן שימול",
+      "city": "אילת",
+      "region": "south",
+      "address": "דרבן 2",
+      "current_rank": 184,
+      "current_score": 78.3
+    },
+    {
+      "platform_id": "שווארמה_נחלת_יצחק_תל_אביב",
+      "name": "שווארמה נחלת יצחק",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "נחלת יצחק 7",
+      "current_rank": 185,
+      "current_score": 78.2
+    },
+    {
+      "platform_id": "שווארמה_קטנה_וטעימה_חיפה",
+      "name": "שווארמה קטנה וטעימה",
+      "city": "חיפה",
+      "region": "north",
+      "address": "גת 4",
+      "current_rank": 186,
+      "current_score": 78.0
+    },
+    {
+      "platform_id": "שווארמה_סטריט_רמת_גן",
+      "name": "שווארמה סטריט",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "ביאליק 77",
+      "current_rank": 187,
+      "current_score": 78.0
+    },
+    {
+      "platform_id": "שעבי_אבולעפיה_תל_אביב",
+      "name": "שעבי אבולעפיה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "הירקון 296 (נמל תל אביב)",
+      "current_rank": 188,
+      "current_score": 77.9
+    },
+    {
+      "platform_id": "שווארמה_פלפלת_חיפה",
+      "name": "שווארמה פלפלת",
+      "city": "חיפה",
+      "region": "north",
+      "address": "דרך ההגנה 20",
+      "current_rank": 189,
+      "current_score": 77.8
+    },
+    {
+      "platform_id": "שווארמה_רסקו_באר_שבע",
+      "name": "שווארמה רסקו",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "שדרות יצחק רגר 28",
+      "current_rank": 190,
+      "current_score": 77.8
+    },
+    {
+      "platform_id": "שווארמה_אלמוכתאר_רהט",
+      "name": "שווארמה אלמוכתאר",
+      "city": "רהט",
+      "region": "south",
+      "address": "עומר אל-מוח'תאר 10",
+      "current_rank": 191,
+      "current_score": 77.8
+    },
+    {
+      "platform_id": "שווארמה_יוסי_1988_רמלה",
+      "name": "שווארמה יוסי 1988",
+      "city": "רמלה",
+      "region": "shfela",
+      "address": "צה\"ל 1",
+      "current_rank": 192,
+      "current_score": 77.8
+    },
+    {
+      "platform_id": "הרכבת_-_שווארמה_וגריל_ירושלים",
+      "name": "הרכבת - שווארמה וגריל",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "גנרל פייר קניג 30",
+      "current_rank": 193,
+      "current_score": 77.7
+    },
+    {
+      "platform_id": "תפארת_הפלאפל_והשווארמה_כפר_סבא",
+      "name": "תפארת הפלאפל והשווארמה",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "address": "ויצמן 147",
+      "current_rank": 194,
+      "current_score": 77.7
+    },
+    {
+      "platform_id": "שווארמה_9_רמת_אביב_תל_אביב",
+      "name": "שווארמה 9 רמת אביב",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "אבא אחימאיר 17",
+      "current_rank": 195,
+      "current_score": 77.6
+    },
+    {
+      "platform_id": "שווארמה_בויה_(Buya)_פתח_תקווה",
+      "name": "שווארמה בויה (Buya)",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "היצירה 5",
+      "current_rank": 196,
+      "current_score": 77.6
+    },
+    {
+      "platform_id": "שווארמה_פאשה_אשדוד",
+      "name": "שווארמה פאשה",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "הבנאים 3",
+      "current_rank": 197,
+      "current_score": 77.5
+    },
+    {
+      "platform_id": "שווארמה_לב_התחנה_לוד",
+      "name": "שווארמה לב התחנה",
+      "city": "לוד",
+      "region": "shfela",
+      "address": "כיכר הפלמ\"ח 4",
+      "current_rank": 198,
+      "current_score": 77.5
+    },
+    {
+      "platform_id": "בית_השווארמה_והגריל_של_משה_קרית_אתא",
+      "name": "בית השווארמה והגריל של משה",
+      "city": "קרית אתא",
+      "region": "north",
+      "address": "דרך חיפה 30 (קניון שער הצפון)",
+      "current_rank": 199,
+      "current_score": 77.4
+    },
+    {
+      "platform_id": "שווארמה_גרבולי_אשקלון",
+      "name": "שווארמה גרבולי",
+      "city": "אשקלון",
+      "region": "south",
+      "address": "יפה נוף 25",
+      "current_rank": 200,
+      "current_score": 77.4
+    },
+    {
+      "platform_id": "שווארמה_אבוחצירא_קרית_ביאליק",
+      "name": "שווארמה אבוחצירא",
+      "city": "קרית ביאליק",
+      "region": "north",
+      "address": "החרושת 4",
+      "current_rank": 201,
+      "current_score": 77.4
+    },
+    {
+      "platform_id": "השמן_של_השוק_ירושלים",
+      "name": "השמן של השוק",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "אגריפס 115 (שוק מחנה יהודה)",
+      "current_rank": 202,
+      "current_score": 77.3
+    },
+    {
+      "platform_id": "באבי'ס_שווארמה_אשדוד",
+      "name": "באבי'ס שווארמה",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "הבנאים 3",
+      "current_rank": 203,
+      "current_score": 77.2
+    },
+    {
+      "platform_id": "שווארמה_נובי_אשקלון",
+      "name": "שווארמה נובי",
+      "city": "אשקלון",
+      "region": "south",
+      "address": "כיכר צפניה 10",
+      "current_rank": 204,
+      "current_score": 77.2
+    },
+    {
+      "platform_id": "יאשקה_שווארמה_רמת_השרון",
+      "name": "יאשקה שווארמה",
+      "city": "רמת השרון",
+      "region": "sharon",
+      "address": "טרומפלדור 5",
+      "current_rank": 205,
+      "current_score": 77.2
+    },
+    {
+      "platform_id": "איציק_הגדול_שווארמה_תל_אביב",
+      "name": "איציק הגדול שווארמה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "שדרות ירושלים 2",
+      "current_rank": 206,
+      "current_score": 77.2
+    },
+    {
+      "platform_id": "בן_שווארמה_וגריל_בר_מודיעין",
+      "name": "בן שווארמה וגריל בר",
+      "city": "מודיעין",
+      "region": "shfela",
+      "address": "השדרה המרכזית 15",
+      "current_rank": 207,
+      "current_score": 77.2
+    },
+    {
+      "platform_id": "שווארמה_הכבש_ה-15_נתניה",
+      "name": "שווארמה הכבש ה-15",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "שדרות בנימין 2",
+      "current_rank": 208,
+      "current_score": 77.0
+    },
+    {
+      "platform_id": "אפנדי_דונר_(Efendi_Doner)_רמת_גן",
+      "name": "אפנדי דונר (Efendi Doner)",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "תובל 18",
+      "current_rank": 209,
+      "current_score": 77.0
+    },
+    {
+      "platform_id": "שווארמה_המושל_רמת_גן",
+      "name": "שווארמה המושל",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "אבא הלל 2",
+      "current_rank": 210,
+      "current_score": 76.9
+    },
+    {
+      "platform_id": "שווארמה_בילי_בעיר_חיפה",
+      "name": "שווארמה בילי בעיר",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות המגינים 3",
+      "current_rank": 211,
+      "current_score": 76.8
+    },
+    {
+      "platform_id": "שווארמה_רוברט_תל_אביב",
+      "name": "שווארמה רוברט",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "דרך שלמה 19",
+      "current_rank": 212,
+      "current_score": 76.8
+    },
+    {
+      "platform_id": "שווארמה_מיכל_חיפה",
+      "name": "שווארמה מיכל",
+      "city": "חיפה",
+      "region": "north",
+      "address": "חלוצי התעשייה 2",
+      "current_rank": 213,
+      "current_score": 76.7
+    },
+    {
+      "platform_id": "השווארמיה_מאבו_גוש_ראשון_לציון",
+      "name": "השווארמיה מאבו גוש",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "דוד סחרוב 22",
+      "current_rank": 214,
+      "current_score": 76.7
+    },
+    {
+      "platform_id": "דבוש_שווארמה_נתניה",
+      "name": "דבוש שווארמה",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "דרך הרכבת 7",
+      "current_rank": 215,
+      "current_score": 76.7
+    },
+    {
+      "platform_id": "יוני_71_-_שווארמה_וגריל_רמת_השרון",
+      "name": "יוני 71 - שווארמה וגריל",
+      "city": "רמת השרון",
+      "region": "sharon",
+      "address": "סוקולוב 71",
+      "current_rank": 216,
+      "current_score": 76.7
+    },
+    {
+      "platform_id": "השמן_-_בית_הכרם_ירושלים",
+      "name": "השמן - בית הכרם",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "יהושע אביזוהר 8",
+      "current_rank": 217,
+      "current_score": 76.6
+    },
+    {
+      "platform_id": "שווארמה_גריל_בר_ביג_בת_ים",
+      "name": "שווארמה גריל בר ביג",
+      "city": "בת ים",
+      "region": "center",
+      "address": "יוספטל 92",
+      "current_rank": 218,
+      "current_score": 76.5
+    },
+    {
+      "platform_id": "שווארמה_קרליבך_39_תל_אביב",
+      "name": "שווארמה קרליבך 39",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "קרליבך 39",
+      "current_rank": 219,
+      "current_score": 76.4
+    },
+    {
+      "platform_id": "שווארמה_ג'יבלי_חיפה",
+      "name": "שווארמה ג'יבלי",
+      "city": "חיפה",
+      "region": "north",
+      "address": "דרך יפו 134",
+      "current_rank": 220,
+      "current_score": 76.4
+    },
+    {
+      "platform_id": "השמן_ראשון_לציון_ראשון_לציון",
+      "name": "השמן ראשון לציון",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "רוטשילד 61",
+      "current_rank": 221,
+      "current_score": 76.4
+    },
+    {
+      "platform_id": "שווארמה_ברמה_כרמיאל",
+      "name": "שווארמה ברמה",
+      "city": "כרמיאל",
+      "region": "north",
+      "address": "ההגנה 35",
+      "current_rank": 222,
+      "current_score": 76.3
+    },
+    {
+      "platform_id": "שווארמה_הכרמל_תל_אביב",
+      "name": "שווארמה הכרמל",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "דניאל 25",
+      "current_rank": 223,
+      "current_score": 76.2
+    },
+    {
+      "platform_id": "אקסטרא_דונר_ראשון_לציון",
+      "name": "אקסטרא דונר",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "רוטשילד 36",
+      "current_rank": 224,
+      "current_score": 76.2
+    },
+    {
+      "platform_id": "שווארמה_זוהר_חדרה",
+      "name": "שווארמה זוהר",
+      "city": "חדרה",
+      "region": "sharon",
+      "address": "רוטשילד 17",
+      "current_rank": 225,
+      "current_score": 76.2
+    },
+    {
+      "platform_id": "דבוש_שווארמה_קרליבך_תל_אביב",
+      "name": "דבוש שווארמה קרליבך",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "קרליבך 1",
+      "current_rank": 226,
+      "current_score": 76.1
+    },
+    {
+      "platform_id": "שווארמה_חאזן_צומת_קרית_אתא_חיפה",
+      "name": "שווארמה חאזן צומת קרית אתא",
+      "city": "חיפה",
+      "region": "north",
+      "address": "חלוצי התעשייה 2 (צומת קרית אתא)",
+      "current_rank": 227,
+      "current_score": 76.1
+    },
+    {
+      "platform_id": "אגבבה_שווארמה_שמש_רחובות",
+      "name": "אגבבה שווארמה שמש",
+      "city": "רחובות",
+      "region": "shfela",
+      "address": "הרצל 168",
+      "current_rank": 228,
+      "current_score": 76.1
+    },
+    {
+      "platform_id": "שווארמה_התאומים_חיפה",
+      "name": "שווארמה התאומים",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות טרומפלדור 56",
+      "current_rank": 229,
+      "current_score": 76.0
+    },
+    {
+      "platform_id": "ג'מילה_שווארמה_פתח_תקווה",
+      "name": "ג'מילה שווארמה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "תוצרת הארץ 3",
+      "current_rank": 230,
+      "current_score": 76.0
+    },
+    {
+      "platform_id": "השווארמה_של_אילן_אשדוד",
+      "name": "השווארמה של אילן",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "שבי ציון 131",
+      "current_rank": 231,
+      "current_score": 75.9
+    },
+    {
+      "platform_id": "שווארמה_התורכי_רחובות",
+      "name": "שווארמה התורכי",
+      "city": "רחובות",
+      "region": "shfela",
+      "address": "הרצל 99",
+      "current_rank": 232,
+      "current_score": 75.9
+    },
+    {
+      "platform_id": "יאשקה_שווארמה_פתח_תקווה",
+      "name": "יאשקה שווארמה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "אבשלום גיסין 15",
+      "current_rank": 233,
+      "current_score": 75.8
+    },
+    {
+      "platform_id": "שווארמה_עיראקי_ראשון_לציון",
+      "name": "שווארמה עיראקי",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "נפתלי פלטין 4",
+      "current_rank": 234,
+      "current_score": 75.8
+    },
+    {
+      "platform_id": "שווארמה_בילי_(מרכז_הכרמל)_חיפה",
+      "name": "שווארמה בילי (מרכז הכרמל)",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות הנשיא 130",
+      "current_rank": 235,
+      "current_score": 75.7
+    },
+    {
+      "platform_id": "שווארמה_שמעוני_תל_אביב",
+      "name": "שווארמה שמעוני",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "איינשטיין 7",
+      "current_rank": 236,
+      "current_score": 75.7
+    },
+    {
+      "platform_id": "אגבבה_שווארמה_שמש_באר_יעקב",
+      "name": "אגבבה שווארמה שמש",
+      "city": "באר יעקב",
+      "region": "shfela",
+      "address": "יהלום 3",
+      "current_rank": 237,
+      "current_score": 75.7
+    },
+    {
+      "platform_id": "שווארמה_גזית_ירושלים",
+      "name": "שווארמה גזית",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "יפו 43",
+      "current_rank": 238,
+      "current_score": 75.6
+    },
+    {
+      "platform_id": "שווארמה_אלוני_קרית_אונו",
+      "name": "שווארמה אלוני",
+      "city": "קרית אונו",
+      "region": "center",
+      "address": "שלמה המלך 37",
+      "current_rank": 239,
+      "current_score": 75.6
+    },
+    {
+      "platform_id": "שווארמה_אסולין_תל_אביב",
+      "name": "שווארמה אסולין",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "לויטן 1",
+      "current_rank": 240,
+      "current_score": 75.6
+    },
+    {
+      "platform_id": "שף_על_האש_שווארמה_נתניה",
+      "name": "שף על האש שווארמה",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "אחד העם 14",
+      "current_rank": 241,
+      "current_score": 75.5
+    },
+    {
+      "platform_id": "פיירשטיין_שווארמה_על_גחלים_הרצליה",
+      "name": "פיירשטיין שווארמה על גחלים",
+      "city": "הרצליה",
+      "region": "sharon",
+      "address": "שדרות אבא אבן 12",
+      "current_rank": 242,
+      "current_score": 75.5
+    },
+    {
+      "platform_id": "שווארמה_בראשית_אשדוד",
+      "name": "שווארמה בראשית",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "הבנים 5",
+      "current_rank": 243,
+      "current_score": 75.5
+    },
+    {
+      "platform_id": "שווארמה_גריל_זוארץ_קרית_גת",
+      "name": "שווארמה גריל זוארץ",
+      "city": "קרית גת",
+      "region": "south",
+      "address": "אסתר המלכה 11",
+      "current_rank": 244,
+      "current_score": 75.5
+    },
+    {
+      "platform_id": "מפגש_הארזים_שווארמה_נתניה",
+      "name": "מפגש הארזים שווארמה",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "פתח תקווה 82",
+      "current_rank": 245,
+      "current_score": 75.4
+    },
+    {
+      "platform_id": "שווארמה_אקספרס_נתניה",
+      "name": "שווארמה אקספרס",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "טום לנטוס 8",
+      "current_rank": 246,
+      "current_score": 75.4
+    },
+    {
+      "platform_id": "הראשון_בשווארמה_ראשון_לציון",
+      "name": "הראשון בשווארמה",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "גולדה מאיר 1",
+      "current_rank": 247,
+      "current_score": 75.3
+    },
+    {
+      "platform_id": "שווארמה_יונס_נתניה",
+      "name": "שווארמה יונס",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "המחקר 3",
+      "current_rank": 248,
+      "current_score": 75.2
+    },
+    {
+      "platform_id": "שווארמה_בית_רצון_(גיבורי_ישראל)_נתניה",
+      "name": "שווארמה בית רצון (גיבורי ישראל)",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "שדרות גיבורי ישראל 40",
+      "current_rank": 249,
+      "current_score": 75.1
+    },
+    {
+      "platform_id": "טורק_לחמג'ון_(יגאל_אלון)_תל_אביב",
+      "name": "טורק לחמג'ון (יגאל אלון)",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "יגאל אלון 94",
+      "current_rank": 250,
+      "current_score": 75.1
+    },
+    {
+      "platform_id": "יאשקה_שווארמה_תל_אביב",
+      "name": "יאשקה שווארמה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "דיזנגוף 105",
+      "current_rank": 251,
+      "current_score": 75.0
+    },
+    {
+      "platform_id": "דבוש_שווארמה_פתח_תקווה",
+      "name": "דבוש שווארמה",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "דרך יצחק רבין 2",
+      "current_rank": 252,
+      "current_score": 74.9
+    },
+    {
+      "platform_id": "שווארמה_אל_בלד_אבו_גוש",
+      "name": "שווארמה אל בלד",
+      "city": "אבו גוש",
+      "region": "center",
+      "address": "כביש השלום 84",
+      "current_rank": 253,
+      "current_score": 74.9
+    },
+    {
+      "platform_id": "שווארמה_שמש_הבורסה_רמת_גן",
+      "name": "שווארמה שמש הבורסה",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "תובל 9",
+      "current_rank": 254,
+      "current_score": 74.8
+    },
+    {
+      "platform_id": "שווארמה_צבר_קרית_ביאליק",
+      "name": "שווארמה צבר",
+      "city": "קרית ביאליק",
+      "region": "north",
+      "address": "דרך עכו 140",
+      "current_rank": 255,
+      "current_score": 74.8
+    },
+    {
+      "platform_id": "שווארמה_הסולטן_רמת_גן",
+      "name": "שווארמה הסולטן",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "הירדן 94",
+      "current_rank": 256,
+      "current_score": 74.7
+    },
+    {
+      "platform_id": "שווארמה_בוזגלו_ראש_העין",
+      "name": "שווארמה בוזגלו",
+      "city": "ראש העין",
+      "region": "center",
+      "address": "העמל 13",
+      "current_rank": 257,
+      "current_score": 74.7
+    },
+    {
+      "platform_id": "שווארמה_רפאלוס_פתח_תקווה",
+      "name": "שווארמה רפאלוס",
+      "city": "פתח תקווה",
+      "region": "center",
+      "address": "יצחק שדה 34",
+      "current_rank": 258,
+      "current_score": 74.3
+    },
+    {
+      "platform_id": "סמי_בכיכר_שווארמה_חדרה",
+      "name": "סמי בכיכר שווארמה",
+      "city": "חדרה",
+      "region": "sharon",
+      "address": "הרב עוזיאל 7",
+      "current_rank": 259,
+      "current_score": 74.3
+    },
+    {
+      "platform_id": "יונס_אלדיוואן_תל_אביב",
+      "name": "יונס אלדיוואן",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "דרך נמיר 170",
+      "current_rank": 260,
+      "current_score": 74.2
+    },
+    {
+      "platform_id": "שווארמה_בכבוש_בת_ים",
+      "name": "שווארמה בכבוש",
+      "city": "בת ים",
+      "region": "center",
+      "address": "רוטשילד 27",
+      "current_rank": 261,
+      "current_score": 74.2
+    },
+    {
+      "platform_id": "הפונדק_שווארמה_על_גחלים_יהוד-מונוסון",
+      "name": "הפונדק שווארמה על גחלים",
+      "city": "יהוד-מונוסון",
+      "region": "center",
+      "address": "אלטלף 3",
+      "current_rank": 262,
+      "current_score": 74.2
+    },
+    {
+      "platform_id": "שווארמה_השלום_עכו",
+      "name": "שווארמה השלום",
+      "city": "עכו",
+      "region": "north",
+      "address": "דרך הארבעה 20",
+      "current_rank": 263,
+      "current_score": 74.1
+    },
+    {
+      "platform_id": "אגבבה_שווארמה_כפר_סבא",
+      "name": "אגבבה שווארמה",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "address": "אנגל 78",
+      "current_rank": 264,
+      "current_score": 74.0
+    },
+    {
+      "platform_id": "שווארמה_סהרה_בת_ים",
+      "name": "שווארמה סהרה",
+      "city": "בת ים",
+      "region": "center",
+      "address": "דרך בן גוריון 73",
+      "current_rank": 265,
+      "current_score": 73.9
+    },
+    {
+      "platform_id": "השווארמיה_נתניה",
+      "name": "השווארמיה",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "כביש החוף (מתחם פז מחלף נתניה)",
+      "current_rank": 266,
+      "current_score": 73.9
+    },
+    {
+      "platform_id": "שווארמה_גרבולי_כרמי_גת_קרית_גת",
+      "name": "שווארמה גרבולי כרמי גת",
+      "city": "קרית גת",
+      "region": "south",
+      "address": "שדרות אבני החושן 1",
+      "current_rank": 267,
+      "current_score": 73.9
+    },
+    {
+      "platform_id": "ארקדש_דונר_רמת_גן",
+      "name": "ארקדש דונר",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "עוזיאל 55",
+      "current_rank": 268,
+      "current_score": 73.8
+    },
+    {
+      "platform_id": "שווארמה_מיקס_יהוד-מונוסון",
+      "name": "שווארמה מיקס",
+      "city": "יהוד-מונוסון",
+      "region": "center",
+      "address": "אלטלף 8",
+      "current_rank": 269,
+      "current_score": 73.7
+    },
+    {
+      "platform_id": "שווארמה_שמעוני_אשדוד",
+      "name": "שווארמה שמעוני",
+      "city": "אשדוד",
+      "region": "south",
+      "address": "דרך ניר גלים (אזה\"ת עד הלום)",
+      "current_rank": 270,
+      "current_score": 73.5
+    },
+    {
+      "platform_id": "הטורקיה_והכבש_תל_אביב",
+      "name": "הטורקיה והכבש",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "אבן גבירול 92",
+      "current_rank": 271,
+      "current_score": 73.4
+    },
+    {
+      "platform_id": "שווארמה_בוחניק_(הרצל_2)_ראשון_לציון",
+      "name": "שווארמה בוחניק (הרצל 2)",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "הרצל 2",
+      "current_rank": 272,
+      "current_score": 73.2
+    },
+    {
+      "platform_id": "טובי_שווארמה_ירושלים",
+      "name": "טובי שווארמה",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "אליהו קורן 29",
+      "current_rank": 273,
+      "current_score": 73.2
+    },
+    {
+      "platform_id": "שווארמה_אדיר_כפר_יונה",
+      "name": "שווארמה אדיר",
+      "city": "כפר יונה",
+      "region": "sharon",
+      "address": "הרצל 9",
+      "current_rank": 274,
+      "current_score": 73.1
+    },
+    {
+      "platform_id": "שווארמה_בלב_ראש_העין",
+      "name": "שווארמה בלב",
+      "city": "ראש העין",
+      "region": "center",
+      "address": "הזית 6",
+      "current_rank": 275,
+      "current_score": 73.1
+    },
+    {
+      "platform_id": "שווארמה_שמעוני_פארק_המדע_רחובות",
+      "name": "שווארמה שמעוני פארק המדע",
+      "city": "רחובות",
+      "region": "shfela",
+      "address": "אופנהיימר 10",
+      "current_rank": 276,
+      "current_score": 73.1
+    },
+    {
+      "platform_id": "מפגש_השרון_ג'מיל_הרצליה",
+      "name": "מפגש השרון ג'מיל",
+      "city": "הרצליה",
+      "region": "sharon",
+      "address": "סוקולוב 20",
+      "current_rank": 277,
+      "current_score": 72.7
+    },
+    {
+      "platform_id": "יאשקה_שווארמה_כפר_סבא",
+      "name": "יאשקה שווארמה",
+      "city": "כפר סבא",
+      "region": "sharon",
+      "address": "גלגלי הפלדה 4",
+      "current_rank": 278,
+      "current_score": 72.7
+    },
+    {
+      "platform_id": "שווארמה_שמעוני_אור_יהודה",
+      "name": "שווארמה שמעוני",
+      "city": "אור יהודה",
+      "region": "center",
+      "address": "הכרמל 1",
+      "current_rank": 279,
+      "current_score": 72.7
+    },
+    {
+      "platform_id": "שווארמה_דבוש_אזור_אזור",
+      "name": "שווארמה דבוש אזור",
+      "city": "אזור",
+      "region": "center",
+      "address": "דרך השבעה 20",
+      "current_rank": 280,
+      "current_score": 72.3
+    },
+    {
+      "platform_id": "שאולי_אקספרס_פרדס_חנה-כרכור",
+      "name": "שאולי אקספרס",
+      "city": "פרדס חנה-כרכור",
+      "region": "sharon",
+      "address": "הגלעד 1 (מתחם תבורי)",
+      "current_rank": 281,
+      "current_score": 72.0
+    },
+    {
+      "platform_id": "שווארמה_שמש_רמת_גן",
+      "name": "שווארמה שמש",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "ז'בוטינסקי 85",
+      "current_rank": 282,
+      "current_score": 71.9
+    },
+    {
+      "platform_id": "Walla_Shawarma_(וואלה_שווארמה)_שפרעם",
+      "name": "Walla Shawarma (וואלה שווארמה)",
+      "city": "שפרעם",
+      "region": "north",
+      "address": "וואדי אל-ג'מאל (ליד משרד הרישוי)",
+      "current_rank": 283,
+      "current_score": 71.9
+    },
+    {
+      "platform_id": "דבוש_שווארמה_אבן_גבירול_תל_אביב",
+      "name": "דבוש שווארמה אבן גבירול",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "אבן גבירול 64",
+      "current_rank": 284,
+      "current_score": 71.7
+    },
+    {
+      "platform_id": "שווארמה_שמש_ראש_העין",
+      "name": "שווארמה שמש",
+      "city": "ראש העין",
+      "region": "center",
+      "address": "ניסים אלוני 4",
+      "current_rank": 285,
+      "current_score": 71.7
+    },
+    {
+      "platform_id": "הגלגל_של_שרדר_באר_שבע",
+      "name": "הגלגל של שרדר",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "דרך מצדה 266",
+      "current_rank": 286,
+      "current_score": 71.6
+    },
+    {
+      "platform_id": "Shawarma_Stop_(שווארמה_סטופ)_ירושלים",
+      "name": "Shawarma Stop (שווארמה סטופ)",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "דרך בית חנינא 61",
+      "current_rank": 287,
+      "current_score": 71.5
+    },
+    {
+      "platform_id": "יאשקה_שווארמה_רעננה",
+      "name": "יאשקה שווארמה",
+      "city": "רעננה",
+      "region": "sharon",
+      "address": "סשה ארגוב 23 (נווה זמר)",
+      "current_rank": 288,
+      "current_score": 71.3
+    },
+    {
+      "platform_id": "שווארמה_ג'ניה_תל_אביב",
+      "name": "שווארמה ג'ניה",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "שלבים 6",
+      "current_rank": 289,
+      "current_score": 70.4
+    },
+    {
+      "platform_id": "השמן_מודיעין_מודיעין",
+      "name": "השמן מודיעין",
+      "city": "מודיעין",
+      "region": "shfela",
+      "address": "שדרות המלאכה 15 (ישפרו סנטר)",
+      "current_rank": 290,
+      "current_score": 70.3
+    },
+    {
+      "platform_id": "שווארמה_סטריט_ראשון_לציון",
+      "name": "שווארמה סטריט",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "רוטשילד 39",
+      "current_rank": 291,
+      "current_score": 70.1
+    },
+    {
+      "platform_id": "שווארמה_אליהו_צפון_ת\"א_תל_אביב",
+      "name": "שווארמה אליהו צפון ת\"א",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "בית אל 12",
+      "current_rank": 292,
+      "current_score": 70.1
+    },
+    {
+      "platform_id": "שווארמה_עאוני_תל_אביב",
+      "name": "שווארמה עאוני",
+      "city": "תל אביב",
+      "region": "center",
+      "address": "יפת 7",
+      "current_rank": 293,
+      "current_score": 69.9
+    },
+    {
+      "platform_id": "שווארמה_אורן_באר_שבע",
+      "name": "שווארמה אורן",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "יוהנה ז'בוטינסקי 13",
+      "current_rank": 294,
+      "current_score": 69.9
+    },
+    {
+      "platform_id": "שווארמאתי_דאלית_אל-כרמל",
+      "name": "שווארמאתי",
+      "city": "דאלית אל-כרמל",
+      "region": "north",
+      "address": "כביש 672",
+      "current_rank": 295,
+      "current_score": 69.7
+    },
+    {
+      "platform_id": "מקס_שווארמה_באר_שבע",
+      "name": "מקס שווארמה",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "דרך חברון 21",
+      "current_rank": 296,
+      "current_score": 69.4
+    },
+    {
+      "platform_id": "בבאגריל_שווארמה_ירושלים",
+      "name": "בבאגריל שווארמה",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "יפו 30",
+      "current_rank": 297,
+      "current_score": 68.9
+    },
+    {
+      "platform_id": "שווארמה_שמעוני_ראשון_לציון",
+      "name": "שווארמה שמעוני",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "לח\"י 2",
+      "current_rank": 298,
+      "current_score": 68.6
+    },
+    {
+      "platform_id": "מלך_השווארמה_קניון_הזהב_ראשון_לציון",
+      "name": "מלך השווארמה קניון הזהב",
+      "city": "ראשון לציון",
+      "region": "shfela",
+      "address": "דוד סחרוב 21",
+      "current_rank": 299,
+      "current_score": 68.6
+    },
+    {
+      "platform_id": "שווארמה_נונה_נתניה",
+      "name": "שווארמה נונה",
+      "city": "נתניה",
+      "region": "sharon",
+      "address": "סמילנסקי 5",
+      "current_rank": 300,
+      "current_score": 68.2
+    },
+    {
+      "platform_id": "שווארמה_ג'ירוסוס_באר_שבע",
+      "name": "שווארמה ג'ירוסוס",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "יצחק בן צבי 4",
+      "current_rank": 301,
+      "current_score": 67.2
+    },
+    {
+      "platform_id": "שווארמה_הקצבים_מחנה_יהודה_ירושלים",
+      "name": "שווארמה הקצבים מחנה יהודה",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "אגריפס 48",
+      "current_rank": 302,
+      "current_score": 67.1
+    },
+    {
+      "platform_id": "השווארמה_של_כחלון_נתיבות",
+      "name": "השווארמה של כחלון",
+      "city": "נתיבות",
+      "region": "south",
+      "address": "יוסף סמלו 9",
+      "current_rank": 303,
+      "current_score": 67.1
+    },
+    {
+      "platform_id": "שווארמה_העגלה_קרית_ביאליק",
+      "name": "שווארמה העגלה",
+      "city": "קרית ביאליק",
+      "region": "north",
+      "address": "דרך עכו 192",
+      "current_rank": 304,
+      "current_score": 66.5
+    },
+    {
+      "platform_id": "שווארמה_הטורקי_ירושלים",
+      "name": "שווארמה הטורקי",
+      "city": "ירושלים",
+      "region": "center",
+      "address": "בן יהודה 2",
+      "current_rank": 305,
+      "current_score": 66.3
+    },
+    {
+      "platform_id": "השווארמיה_מאבו_גוש_עפולה",
+      "name": "השווארמיה מאבו גוש",
+      "city": "עפולה",
+      "region": "north",
+      "address": "שפרינצק 2",
+      "current_rank": 306,
+      "current_score": 66.2
+    },
+    {
+      "platform_id": "מפגש_שמש_שווארמה_רמת_גן",
+      "name": "מפגש שמש שווארמה",
+      "city": "רמת גן",
+      "region": "center",
+      "address": "ז'בוטינסקי 155",
+      "current_rank": 307,
+      "current_score": 65.9
+    },
+    {
+      "platform_id": "שווארמה_בכיכר_חיפה",
+      "name": "שווארמה בכיכר",
+      "city": "חיפה",
+      "region": "north",
+      "address": "כיכר מאירהוף 6",
+      "current_rank": 308,
+      "current_score": 65.7
+    },
+    {
+      "platform_id": "שווארמה_כיד_המלך_דימונה",
+      "name": "שווארמה כיד המלך",
+      "city": "דימונה",
+      "region": "south",
+      "address": "פרץ סנטר",
+      "current_rank": 309,
+      "current_score": 65.5
+    },
+    {
+      "platform_id": "שווארמה_הכוכבים_לב_המפרץ_חיפה",
+      "name": "שווארמה הכוכבים לב המפרץ",
+      "city": "חיפה",
+      "region": "north",
+      "address": "שדרות ההסתדרות 55",
+      "current_rank": 310,
+      "current_score": 62.4
+    },
+    {
+      "platform_id": "שווארמה_בנדורה_באר_שבע",
+      "name": "שווארמה בנדורה",
+      "city": "באר שבע",
+      "region": "south",
+      "address": "שדרות דוד טוביהו 125 (גרנד קניון)",
+      "current_rank": 311,
+      "current_score": 51.5
+    }
+  ]
+}
