@@ -10,6 +10,8 @@ export interface BannerItem {
   altText: string;
   /** Link URL (e.g. Google Business page) */
   linkUrl: string;
+  /** Optional custom CTA caption below image banner (pass '' to hide) */
+  ctaText?: string;
 }
 
 interface AdBannerProps {
@@ -17,22 +19,24 @@ interface AdBannerProps {
   banners: BannerItem[];
   /** Rotation interval in milliseconds (default: 5000ms) */
   rotationInterval?: number;
+  /** Compact vertical spacing for embedding inside tighter views such as the game page */
+  compact?: boolean;
 }
 
-const AdBanner: React.FC<AdBannerProps> = ({ banners, rotationInterval = 5000 }) => {
+const AdBanner: React.FC<AdBannerProps> = ({ banners, rotationInterval = 5000, compact = false }) => {
   const { t, i18n } = useTranslation();
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
 
   useEffect(() => {
     if (banners.length <= 1) return;
-    
+
     const interval = setInterval(() => {
       setIsTransitioning(true);
       setTimeout(() => {
         setCurrentIndex((prev) => (prev + 1) % banners.length);
         setIsTransitioning(false);
-      }, 400); // fade-out duration
+      }, 400);
     }, rotationInterval);
 
     return () => clearInterval(interval);
@@ -40,10 +44,25 @@ const AdBanner: React.FC<AdBannerProps> = ({ banners, rotationInterval = 5000 })
 
   if (banners.length === 0) return null;
 
-  const currentBanner = banners[currentIndex];
+  const safeIndex = currentIndex % banners.length;
+  const currentBanner = banners[safeIndex];
+  const resolvedCta =
+    currentBanner.ctaText !== undefined ? currentBanner.ctaText : t('banner_cta');
+
+  const handleSelectDot = (idx: number) => {
+    if (idx === safeIndex) return;
+    setIsTransitioning(true);
+    setTimeout(() => {
+      setCurrentIndex(idx);
+      setIsTransitioning(false);
+    }, 180);
+  };
 
   return (
-    <div className="ad-banner-wrapper" dir={i18n.language === 'he' ? 'rtl' : 'ltr'}>
+    <div
+      className={`ad-banner-wrapper ${compact ? 'ad-banner-compact' : ''}`}
+      dir={i18n.language === 'he' ? 'rtl' : 'ltr'}
+    >
       <a
         href={currentBanner.linkUrl}
         target="_blank"
@@ -70,13 +89,18 @@ const AdBanner: React.FC<AdBannerProps> = ({ banners, rotationInterval = 5000 })
           </div>
         )}
       </a>
-      {currentBanner.imageUrl && <p className="ad-banner-cta">{t('banner_cta')}</p>}
+      {currentBanner.imageUrl && resolvedCta && <p className="ad-banner-cta">{resolvedCta}</p>}
       {banners.length > 1 && (
-        <div className="ad-banner-dots">
-          {banners.map((_, idx) => (
-            <span
+        <div className="ad-banner-dots" role="tablist" aria-label="Banners">
+          {banners.map((b, idx) => (
+            <button
               key={idx}
-              className={`ad-banner-dot ${idx === currentIndex ? 'active' : ''}`}
+              type="button"
+              role="tab"
+              aria-selected={idx === safeIndex}
+              aria-label={b.altText}
+              className={`ad-banner-dot ${idx === safeIndex ? 'active' : ''}`}
+              onClick={() => handleSelectDot(idx)}
             />
           ))}
         </div>

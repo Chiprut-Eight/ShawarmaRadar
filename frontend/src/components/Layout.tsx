@@ -6,6 +6,7 @@ import AdBanner from './AdBanner';
 import NavigationModal from './NavigationModal';
 import SpotSpotlightModal from './SpotSpotlightModal';
 import SeoFooterSection from './SeoFooterSection';
+import { BOTTOM_ADVERTISER_BANNERS, TOP_ADVERTISER_BANNERS } from '../data/banners';
 import './Layout.css';
 
 import { getAllRankedRestaurants, searchRestaurantLocal, type Restaurant } from '../services/firebase';
@@ -129,26 +130,9 @@ const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 
   const whatsappAdUrl = `https://wa.me/972523445081?text=${encodeURIComponent(t('whatsapp_ad_prefill'))}`;
 
-  // Advertiser Banner Slot 1 (Above Business Search — Bon Ta'am paused for now; asset kept at /banners/bon-taam-tlv.jpg)
-  const topAdvertiserBanners = [
-    // {
-    //   imageUrl: '/banners/bon-taam-tlv.jpg',
-    //   altText: 'שווארמה בון טעם - אלנבי 56, תל אביב',
-    //   linkUrl: 'https://www.google.com/maps/search/?api=1&query=%D7%A9%D7%95%D7%95%D7%90%D7%A8%D7%9E%D7%94+%D7%91%D7%95%D7%9F+%D7%98%D7%A2%D7%9D+%D7%90%D7%9C%D7%A0%D7%91%D7%99+56+%D7%AA%D7%9C+%D7%90%D7%91%D7%99%D7%91',
-    // },
-    {
-      altText: t('banner_demo_text'),
-      linkUrl: whatsappAdUrl,
-    },
-  ];
+  const topAdvertiserBanners = TOP_ADVERTISER_BANNERS;
 
-  // Available Banner Slot 2 (Below WhatsApp button - open for next advertiser)
-  const demoBanners = [
-    {
-      altText: t('banner_demo_text'),
-      linkUrl: whatsappAdUrl,
-    },
-  ];
+  const demoBanners = BOTTOM_ADVERTISER_BANNERS;
 
   useEffect(() => {
     const handleBeforeInstallPrompt = (e: Event) => {

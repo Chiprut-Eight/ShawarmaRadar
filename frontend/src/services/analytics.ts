@@ -295,6 +295,9 @@ export async function trackUserAction(
     | 'banner_click'
     | 'nav_waze'
     | 'nav_gmaps'
+    | 'rate_google'
+    | 'rate_wolt'
+    | 'rate_10bis'
     | 'search'
     | 'game_start'
     | 'game_complete'
@@ -305,6 +308,8 @@ export async function trackUserAction(
   if (typeof window !== 'undefined' && window.location.pathname.startsWith('/admin')) return;
   if (action === 'radar_network_click') {
     sendGtagEvent('radar_network_click', { target_radar: bannerKey || 'sushiradar' });
+  } else if (action === 'rate_google' || action === 'rate_wolt' || action === 'rate_10bis') {
+    sendGtagEvent(action, bannerKey ? { restaurant_name: bannerKey } : undefined);
   } else {
     sendGtagEvent(action, bannerKey ? { banner_name: bannerKey } : undefined);
   }
@@ -345,6 +350,22 @@ export async function trackUserAction(
         { merge: true }
       );
       await setDoc(dailyRef, { date: today, nav_clicks: increment(1) }, { merge: true });
+    } else if (action === 'rate_google' || action === 'rate_wolt' || action === 'rate_10bis') {
+      const rateField =
+        action === 'rate_google'
+          ? 'rate_google_clicks'
+          : action === 'rate_wolt'
+          ? 'rate_wolt_clicks'
+          : 'rate_10bis_clicks';
+      await setDoc(
+        globalRef,
+        {
+          rate_clicks: increment(1),
+          [rateField]: increment(1),
+        },
+        { merge: true }
+      );
+      await setDoc(dailyRef, { date: today, rate_clicks: increment(1) }, { merge: true });
     } else if (action === 'search') {
       await setDoc(globalRef, { searches: increment(1) }, { merge: true });
       await setDoc(dailyRef, { date: today, searches: increment(1) }, { merge: true });
