@@ -7,6 +7,7 @@ import { getRegionalRankings, getBundledRegionalRankings, type Restaurant } from
 import { buildRestaurantListJsonLd, usePageSeo } from '../utils/seo';
 import NavigationModal from '../components/NavigationModal';
 import OpeningHoursLine from '../components/OpeningHoursLine';
+import { RateRowChip } from '../components/RateBusinessButton';
 import AdBanner, { type BannerItem } from '../components/AdBanner';
 import { REGIONAL_DEFAULT_BANNERS } from '../data/banners';
 
@@ -126,6 +127,7 @@ const RegionalDashboard: React.FC = () => {
               <Navigation size={14} />
               <span>{t('click_to_navigate')}</span>
             </div>
+            <RateRowChip restaurant={localKing} variant="radar" />
           </div>
         ) : (
           <div className="radar-display">
@@ -178,10 +180,13 @@ const RegionalDashboard: React.FC = () => {
                 <div className="signal-score">
                    {place.bayesian_average.toFixed(1)}%
                 </div>
-                <span className="nav-chip">
-                  <Navigation size={12} />
-                  <span>{t('navigate_btn')}</span>
-                </span>
+                <div className="signal-row-actions">
+                  <RateRowChip restaurant={place} />
+                  <span className="nav-chip">
+                    <Navigation size={12} />
+                    <span>{t('navigate_btn')}</span>
+                  </span>
+                </div>
               </div>
             </div>
           ))}

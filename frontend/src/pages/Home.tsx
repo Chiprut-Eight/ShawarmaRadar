@@ -13,6 +13,7 @@ import {
 import { SHAWARMA_FAQ_EN, SHAWARMA_FAQ_HE } from '../utils/shawarmaFaq';
 import NavigationModal from '../components/NavigationModal';
 import OpeningHoursLine from '../components/OpeningHoursLine';
+import { RateRowChip } from '../components/RateBusinessButton';
 
 const Home: React.FC = () => {
   const { t, i18n } = useTranslation();
@@ -120,6 +121,7 @@ const Home: React.FC = () => {
               <Navigation size={14} />
               <span>{t('click_to_navigate')}</span>
             </div>
+            <RateRowChip restaurant={nationalKing} variant="radar" />
           </div>
         ) : (
           <div className="radar-display">
@@ -178,10 +180,13 @@ const Home: React.FC = () => {
 
             <div className="signal-end-col">
               <div className="signal-score">{place.bayesian_average.toFixed(1)}%</div>
-              <span className="nav-chip">
-                <Navigation size={12} />
-                <span>{t('navigate_btn')}</span>
-              </span>
+              <div className="signal-row-actions">
+                <RateRowChip restaurant={place} />
+                <span className="nav-chip">
+                  <Navigation size={12} />
+                  <span>{t('navigate_btn')}</span>
+                </span>
+              </div>
             </div>
           </div>
         ))}
