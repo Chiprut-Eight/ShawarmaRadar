@@ -489,6 +489,14 @@ def run_daily_scan_sync() -> None:
 
             rest.last_score = ai.calculate_net_sentiment_score(all_revs)
             rest.total_reviews = len(all_revs)
+            social_buzz_data: Optional[dict[str, Any]] = None
+            if rest.social_buzz_json:
+                try:
+                    parsed_buzz = json.loads(rest.social_buzz_json)
+                    if isinstance(parsed_buzz, dict):
+                        social_buzz_data = parsed_buzz
+                except (TypeError, json.JSONDecodeError):
+                    social_buzz_data = None
             rest.bayesian_average = ai.calculate_final_radar_score(
                 google_rating=eff_g_rating,
                 google_ratings_total=eff_g_total,
@@ -496,6 +504,7 @@ def run_daily_scan_sync() -> None:
                 wolt_rating=eff_wolt,
                 tenbis_rating=eff_tenbis,
                 social_volume=len(all_revs),
+                social_buzz=social_buzz_data,
             )
             rest.updated_at = datetime.now(timezone.utc)
             success_count += 1

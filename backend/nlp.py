@@ -143,6 +143,62 @@ class RankingEngine:
         decay_factor = math.exp(-(age_hours - 24) / 8760)
         return max(0.25, decay_factor)
 
+    def calculate_social_buzz_score(
+        self,
+        social_buzz: Optional[dict],
+        platform_score: float,
+    ) -> float:
+        """
+        Calculates a calibrated 0-100 social buzz score using Bayesian shrinkage
+        toward a platform-calibrated prior so venues without network buzz are not penalized.
+        """
+        prior = 0.55 * platform_score + 0.45 * 78.0
+        if not social_buzz or not isinstance(social_buzz, dict):
+            return prior
+
+        distinct_posts = int(social_buzz.get("distinct_posts") or 0)
+        if distinct_posts <= 0:
+            return prior
+
+        capped_pos = float(social_buzz.get("capped_pos") or 0.0)
+        capped_neg = float(social_buzz.get("capped_neg") or 0.0)
+        rec_pos = float(social_buzz.get("rec_pos") or 0.0)
+        old_pos = float(social_buzz.get("old_pos") or 0.0)
+        rec_neg = float(social_buzz.get("rec_neg") or 0.0)
+        old_neg = float(social_buzz.get("old_neg") or 0.0)
+        distinct_pos_posts = float(social_buzz.get("distinct_pos_posts") or 0.0)
+        top3_share = float(social_buzz.get("top3_share") or 0.0)
+
+        tot_p = rec_pos + old_pos
+        rec_p_mult = (rec_pos + 0.5 * old_pos) / tot_p if tot_p > 0 else 0.75
+        tot_n = rec_neg + old_neg
+        rec_n_mult = (rec_neg + 0.5 * old_neg) / tot_n if tot_n > 0 else 0.75
+
+        pos_w = capped_pos * rec_p_mult
+        neg_w = capped_neg * rec_n_mult
+        eff_distinct_pos_posts = distinct_pos_posts
+
+        # Anti-spam concentration damping
+        if top3_share > 0.65 and distinct_pos_posts <= 5:
+            pos_w *= 0.7
+            eff_distinct_pos_posts *= 0.7
+
+        pos_ratio = (pos_w + 1.0) / (pos_w + neg_w + 1.5)
+        if pos_ratio >= 0.80:
+            ratio_score = 79.0 + ((pos_ratio - 0.80) / 0.20) * 14.0
+        else:
+            ratio_score = max(35.0, 79.0 - ((0.80 - pos_ratio) / 0.80) * 55.0)
+
+        buzz_bonus = (
+            7.0 * min(1.0, math.log1p(eff_distinct_pos_posts) / math.log1p(60))
+            if pos_ratio >= 0.80
+            else 0.0
+        )
+        observed_score = min(100.0, ratio_score + buzz_bonus)
+
+        evidence_weight = distinct_posts / (distinct_posts + 8.0)
+        return (1.0 - evidence_weight) * prior + evidence_weight * observed_score
+
     def calculate_final_radar_score(
         self,
         google_rating: float,
@@ -150,14 +206,17 @@ class RankingEngine:
         recent_reviews: list,
         wolt_rating: float = 0.0,
         tenbis_rating: float = 0.0,
-        social_volume: int = 0
+        social_volume: int = 0,
+        social_buzz: Optional[dict] = None,
     ) -> float:
         """
         Calculates the Final Radar Score (0-100%):
-        - 40% Official Google rating (Bayesian anchored by total review count)
-        - 30% Wolt delivery rating (regression-calibrated fallback if absent)
-        - 15% 10Bis customer review rating (regression-calibrated fallback if absent)
-        - 15% Bayesian-smoothed review sentiment (real Google + 10Bis customer reviews)
+        - 60% Platform Quality Score:
+          - 24% Official Google rating (Bayesian anchored by total review count)
+          - 18% Wolt delivery rating (regression-calibrated fallback if absent)
+          - 9% 10Bis customer review rating (regression-calibrated fallback if absent)
+          - 9% Bayesian-smoothed review sentiment (real Google + 10Bis customer reviews)
+        - 40% Calibrated Network/Community Buzz Score (Bayesian shrinkage to calibrated prior)
         """
         if not google_rating:
             google_rating = 3.5
@@ -201,7 +260,9 @@ class RankingEngine:
                 smoothed_sentiment = weighted_sentiment / (total_weight + prior_weight)
                 sentiment_points = ((smoothed_sentiment + 1.0) / 2.0) * 15.0
 
-        final_score = google_score + wolt_score + tenbis_score + sentiment_points
+        platform_score = google_score + wolt_score + tenbis_score + sentiment_points
+        buzz_score = self.calculate_social_buzz_score(social_buzz, platform_score)
+        final_score = 0.60 * platform_score + 0.40 * buzz_score
         return round(min(100.0, max(0.0, final_score)), 1)
 
     def calculate_net_sentiment_score(self, reviews: list) -> float:

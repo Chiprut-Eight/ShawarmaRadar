@@ -24,6 +24,14 @@ REGIONS = {
     "כפר כנא": "north", "מע'אר": "north", "מג'אר": "north", "מעאר": "north", "מגאר": "north", "עראבה": "north", "כפר מנדא": "north", "מג'ד אל כרום": "north",
     "דיר אל אסד": "north", "דיר אל-אסד": "north", "גדיידה מכר": "north", "ג'דיידה-מכר": "north", "כפר קרע": "north",
     "בענה": "north", "ביענה": "north", "אל בענה": "north", "bi'ina": "north", "biina": "north",
+    "זרזיר": "north", "zarzir": "north",
+    "רמת ישי": "north", "ramat yishai": "north",
+    "מעיליא": "north", "מיעיליא": "north", "miilya": "north",
+    "טורעאן": "north", "תורעאן": "north", "turan": "north",
+    "עילבון": "north", "eilabun": "north",
+    "שלומי": "north", "shlomi": "north",
+    "קצרין": "north", "katzrin": "north",
+    "גוליס": "north", "ג'וליס": "north", "julis": "north",
     
     # מרכז (Center)
     "תל אביב": "center", "תל אביב-יפו": "center", "tel aviv": "center", "tel aviv-yafo": "center", "tlv": "center",
@@ -57,6 +65,8 @@ REGIONS = {
     "אבן יהודה": "sharon", "even yehuda": "sharon",
     "בני דרור": "sharon", "bnei dror": "sharon",
     "באקה אל גרביה": "sharon", "באקה אל ערביה": "sharon", "באקה אל-ע'רביה": "sharon",
+    "באקה אל גרבייה": "sharon", "באקה אל ערבייה": "sharon", "baqa al gharbiyye": "sharon",
+    "צורן": "sharon", "קדימה צורן": "sharon", "tzoran": "sharon", "kadima tzoran": "sharon",
     "גלגוליה": "sharon", "ג'לג'וליה": "sharon", "משמר השרון": "sharon",
     
     # השפלה (Shfela)
@@ -83,7 +93,8 @@ REGIONS = {
     "ערד": "south", "arad": "south",
     "קרית גת": "south", "kiryat gat": "south",
     "דימונה": "south", "dimona": "south",
-    "אופקים": "south", "ofakim": "south"
+    "אופקים": "south", "ofakim": "south",
+    "ירוחם": "south", "yeruham": "south"
 }
 
 from typing import Optional

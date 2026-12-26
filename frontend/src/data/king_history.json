@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T11:19:14.297068+00:00",
+  "last_updated": "2026-12-26T19:47:55.101541+00:00",
   "reigns": [
     {
       "platform_id": "שווארמה_סמי_דאלית_אל-כרמל",
@@ -19,11 +19,23 @@
       "city": "חיפה",
       "address": "החלוץ 32",
       "started_at": "2026-12-22T11:35:14.127829+00:00",
-      "ended_at": null,
+      "ended_at": "2026-12-26T18:14:50.856475+00:00",
       "score_at_start": 90.8,
       "current_score": 90.8,
       "peak_score": 90.8,
-      "duration_seconds": 344640
+      "duration_seconds": 369576
+    },
+    {
+      "platform_id": "שווארמה_ובס_דאלית_אל-כרמל",
+      "name": "שווארמה ובס",
+      "city": "דאלית אל-כרמל",
+      "address": "כביש 672 (מול מרכז מסחרי)",
+      "started_at": "2026-12-26T18:14:50.856475+00:00",
+      "ended_at": null,
+      "score_at_start": 92.0,
+      "current_score": 92.0,
+      "peak_score": 92.0,
+      "duration_seconds": 5584
     }
   ]
 }

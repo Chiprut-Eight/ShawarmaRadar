@@ -33,6 +33,7 @@ class Restaurant(Base):
     tenbis_rating: Mapped[Optional[float]] = mapped_column(Float, nullable=True)
     opening_hours_json: Mapped[Optional[str]] = mapped_column(String, nullable=True)
     google_meta_json: Mapped[Optional[str]] = mapped_column(String, nullable=True)
+    social_buzz_json: Mapped[Optional[str]] = mapped_column(String, nullable=True)
     google_synced_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
 
     created_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), server_default=func.now())
@@ -70,6 +71,7 @@ def ensure_schema_columns(engine: Engine) -> None:
         "tenbis_rating": "REAL",
         "opening_hours_json": "TEXT",
         "google_meta_json": "TEXT",
+        "social_buzz_json": "TEXT",
         "google_synced_at": "DATETIME",
     }
     with engine.begin() as conn:
