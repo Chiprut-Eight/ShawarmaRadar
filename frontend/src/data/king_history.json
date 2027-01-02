@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T12:51:34.507906+00:00",
+  "last_updated": "2027-01-02T11:30:38.660153+00:00",
   "reigns": [
     {
       "platform_id": "שווארמה_סמי_דאלית_אל-כרמל",
@@ -35,7 +35,7 @@
       "score_at_start": 92.0,
       "current_score": 91.9,
       "peak_score": 92.0,
-      "duration_seconds": 499003
+      "duration_seconds": 580547
     }
   ]
 }

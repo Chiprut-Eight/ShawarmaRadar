@@ -10,11 +10,11 @@
     "get_place_enterprise": 252
   },
   "_meta": {
-    "last_run_ymd": 20270101
+    "last_run_ymd": 20270102
   },
   "2027-01": {
-    "get_place_atmosphere": 12,
-    "get_place_enterprise": 12,
+    "get_place_atmosphere": 24,
+    "get_place_enterprise": 24,
     "search_text": 0
   }
 }
